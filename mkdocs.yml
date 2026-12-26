@@ -1,0 +1,48 @@
+site_name: Computer Science with Python – CBSE Class XII
+site_url: https://ag999git.github.io/003-cbse-cs-class-12/
+repo_url: https://github.com/ag999git/003-cbse-cs-class-12
+docs_dir: book
+copyright: © 2026 Anurag Gupta · Computer Science with Python, CBSE Class XII · Online companion
+use_directory_urls: true
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: deep orange
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      primary: deep orange
+      accent: deep orange
+      toggle: {icon: material/brightness-4, name: Light mode}
+  features: [navigation.indexes, navigation.sections, navigation.top, search.suggest, content.code.copy]
+extra:
+  generator: false
+  status:
+    syllabus: "In syllabus"
+    sometimes: "Sometimes asked: read if time allows"
+    further: "Not in syllabus: further study"
+    setup: "Setup: for practical work"
+extra_css:
+  - assets/stylesheets/extra.css
+  - assets/stylesheets/syllabus-markers.css
+extra_javascript:
+  - assets/javascripts/syllabus-markers.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.arithmatex: {generic: true}
+hooks:
+  - hooks/syllabus_markers.py
+plugins:
+  - search
+  - awesome-pages
+  - redirects:
+      redirect_maps: {}

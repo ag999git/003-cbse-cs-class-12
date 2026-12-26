@@ -1,0 +1,327 @@
+/* Book website: fixes for dark mode (the slate scheme). */
+
+/* Flashcards keep their pale card, so their text must stay dark in both modes. */
+.fc { color: #262626; }
+
+/* Circuits and other drawings have see-through backgrounds and black lines:
+   give every picture a white card in dark mode so the lines stay visible. */
+[data-md-color-scheme="slate"] .md-typeset img {
+  background: #ffffff;
+  padding: 0.4rem;
+  border-radius: 0.3rem;
+}
+
+/* Chapter 4 interactive pages (26 Nov 2026): converter, trays and meter, letters to bytes. */
+.c4box { border: 2px solid #C55A11; border-radius: .5rem; padding: .8rem 1rem; margin: 1rem 0; }
+.c4box input, .c4box select, .c4box button { font-size: .8rem; padding: .25rem .5rem; margin: .2rem .3rem .2rem 0;
+  border: 1px solid #888; border-radius: .3rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.c4box button { background: #C55A11; color: #fff; border-color: #C55A11; cursor: pointer; }
+.c4box button.c4light { background: transparent; color: #C55A11; }
+.c4err { color: #c00; font-weight: bold; }
+.c4mono, .c4grp { font-family: Consolas, monospace; }
+.c4grp { display: inline-block; text-align: center; border-bottom: 2px solid #C55A11; margin: 0 .25rem; padding: 0 .15rem; }
+.c4pad { color: #C55A11; }
+.c4ans { font-size: 1.05rem; }
+table.c4 td, table.c4 th { padding: .2rem .6rem; }
+.c4trays { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .5rem; }
+.c4tray { cursor: pointer; text-align: center; border: 2px solid #888; border-radius: .4rem; padding: .3rem; min-width: 3.2rem; }
+.c4tray.on { border-color: #C55A11; background: #FDF1E9; color: #262626; }
+.c4dots { display: grid; gap: 2px; justify-content: center; margin: .2rem auto; }
+.c4dot { width: .45rem; height: .45rem; border-radius: 50%; border: 1px dashed #999; }
+.c4tray.on .c4dot { background: #C55A11; border: 1px solid #262626; }
+.c4wheel { display: inline-block; font: bold 1.6rem Consolas, monospace; width: 2rem; text-align: center; margin: 0 .1rem;
+  background: #fff; color: #262626; border: 2px solid #262626; border-radius: .3rem; }
+.c4wheel.changed { background: #F8CBAD; }
+.c4byte { display: inline-block; font-family: Consolas, monospace; border: 1px solid #262626; padding: 0 .2rem; margin: 1px;
+  background: #F8CBAD; color: #262626; }
+.c4byte.zero { background: #fff; color: #888; }
+
+/* Chapter 5 (27 Nov 2026): pseudocode and Python side by side; one column on a phone */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.2em; }
+@media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+.grid2 pre { margin-top: 0.3em; }
+
+/* Chapter 5 dry-run player: the flowchart beside the walk-through; stacked on a phone */
+.dryrun-grid { display: grid; grid-template-columns: 1fr; gap: 0.5em; }
+@media (max-width: 900px) { .dryrun-grid { grid-template-columns: 1fr; } }
+.dryrun #dr-picture img { background: #fff; }
+.dryrun table { font-size: 0.72rem; }
+.dryrun input, .dryrun select { font-size: 0.8rem; padding: 0.2em 0.4em; border: 1px solid #C55A11; border-radius: 4px; }
+
+/* Chapter 6 "See it" pages (27 Nov 2026): token explorer, identifier checker, interactive or script, names and objects.
+   Colours use the theme's variables, or a fixed fill with dark text, so both light and dark modes stay readable. */
+.c6box { border: 2px solid #C55A11; border-radius: .5rem; padding: .8rem 1rem; margin: 1rem 0; }
+.c6box input, .c6box select { font-size: .8rem; padding: .3rem .5rem; margin: .2rem .3rem .2rem 0; min-width: 16rem;
+  border: 1px solid #888; border-radius: .3rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color);
+  font-family: var(--md-code-font-family); }
+.c6box button { font-size: .75rem; padding: .25rem .6rem; margin: .2rem .3rem .2rem 0; border-radius: .3rem;
+  background: #C55A11; color: #fff; border: 1px solid #C55A11; cursor: pointer; }
+.c6box button.c6light { background: transparent; color: #C55A11; }
+.ch06-tokens { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0; }
+.ch06-tok { display: inline-flex; flex-direction: column; align-items: center; padding: .25rem .45rem;
+  border-radius: .3rem; border: 1px solid #888; color: #262626; }
+.ch06-tok small { font-size: .6rem; margin-top: .15rem; }
+.ch06-keyword { background: #C55A11; color: #fff; } .ch06-keyword code { color: #fff; background: transparent; }
+.ch06-identifier { background: #F8CBAD; } .ch06-literal { background: #FDF1E9; }
+.ch06-operator { background: #ffffff; } .ch06-punctuator { background: #E7E6E6; }
+.ch06-comment { background: transparent; border-style: dashed; color: var(--md-default-fg-color--light); }
+.ch06-tok code { background: transparent; color: inherit; }
+.ch06-good { color: #2e7d32; } .ch06-bad { color: #c62828; } .ch06-note { color: var(--md-default-fg-color--light); }
+[data-md-color-scheme="slate"] .ch06-good { color: #81c784; } [data-md-color-scheme="slate"] .ch06-bad { color: #ef9a9a; }
+.ch06-pre { font-family: var(--md-code-font-family); font-size: .75rem; white-space: pre-wrap; background: var(--md-code-bg-color);
+  padding: .5rem .7rem; border-radius: .3rem; min-height: 2.5rem; }
+.ch06-prompt { color: #7F7F7F; font-weight: bold; } .ch06-out { color: #C55A11; }
+.ch06-ln { color: #A6A6A6; display: inline-block; width: 1.4rem; text-align: right; }
+.ch06-now { background: rgba(197, 90, 17, .18); display: inline-block; width: 100%; }
+.ch06-twocol { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+@media (max-width: 600px) { .ch06-twocol { grid-template-columns: 1fr; } }
+.ch06-obj { fill: #FDF1E9; stroke: #262626; stroke-width: 1.5; } .ch06-orphan { fill: #ffffff; stroke: #B0B0B0; stroke-dasharray: 4 3; }
+.ch06-tag { fill: #F8CBAD; stroke: #262626; stroke-width: 1.5; }
+.ch06-objtext, .ch06-tagtext { font-family: var(--md-code-font-family); font-size: 14px; font-weight: bold; fill: #262626; }
+.ch06-type { font-size: 11px; fill: #7F7F7F; } .ch06-arrow { stroke: #262626; stroke-width: 1.5; } .ch06-head { fill: #262626; }
+[data-md-color-scheme="slate"] .ch06-type { fill: #bdbdbd; } [data-md-color-scheme="slate"] .ch06-arrow { stroke: #e0e0e0; }
+[data-md-color-scheme="slate"] .ch06-head { fill: #e0e0e0; }
+
+/* Chapter maps online (P1, 29 Nov 2026): section -> concepts -> details, left to right; stacked on a phone */
+.cm-map { display: flex; align-items: center; gap: 0; margin: 0.6rem 0 1.4rem; }
+.cm-section { flex: 0 0 7rem; background: #F8CBAD; color: #262626; border: 1.5px solid #262626; border-radius: 6px;
+  padding: 0.5rem 0.6rem; font-weight: 700; position: relative; margin-right: 1.4rem; }
+.cm-section::after { content: ""; position: absolute; right: -1.45rem; top: 50%; width: 1.4rem; border-top: 1.5px solid #262626; }
+.cm-list { flex: 1; border-left: 1.5px solid #262626; padding-left: 1rem; }
+.cm-row { display: flex; align-items: flex-start; gap: 0.8rem; margin: 0.5rem 0; position: relative; }
+.cm-row::before { content: ""; position: absolute; left: -1rem; top: 1rem; width: 1rem; border-top: 1.5px solid #262626; }
+.cm-concept { flex: 0 0 8.5rem; border: 1.5px solid #262626; border-radius: 6px; padding: 0.4rem 0.6rem; font-weight: 700;
+  background: #fff; color: #262626; }
+.cm-detail { flex: 1; font-size: 0.88em; border: 1px solid #C55A11; border-radius: 6px; padding: 0.3rem 0.8rem; background: #FDF1E9; color: #262626; }
+.cm-detail p, .cm-detail ul { margin: 0.3rem 0; }
+.cm-idea { font-weight: 600; }
+.cm-more { font-size: 0.9em; }
+.cm-tag { display: inline-block; width: 1.3em; height: 1.3em; line-height: 1.3em; border-radius: 50%; text-align: center;
+  font-weight: 700; color: #fff; font-size: 0.85em; }
+.cm-a { background: #C55A11; } .cm-p { background: #262626; }
+[data-md-color-scheme="slate"] .cm-detail { background: #2b2420; color: #eee; }
+[data-md-color-scheme="slate"] .cm-concept { background: #1e1e1e; color: #eee; border-color: #ccc; }
+[data-md-color-scheme="slate"] .cm-list, [data-md-color-scheme="slate"] .cm-row::before,
+[data-md-color-scheme="slate"] .cm-section::after { border-color: #ccc; }
+@media (max-width: 700px) {
+  .cm-map, .cm-row { display: block; }
+  .cm-section { margin: 0 0 0.5rem; } .cm-section::after, .cm-row::before { display: none; }
+  .cm-list { border-left: none; padding-left: 0; } .cm-concept { margin-bottom: 0.3rem; }
+}
+
+/* Chapter 7: Type detective (tools/ch07_seeit.py) */
+.c6box label { margin-right: 1rem; font-size: .8rem; }
+.c7-table { font-size: .8rem; margin-top: .6rem; }
+.c7-table th { text-align: left; padding-right: 1rem; font-weight: 600; }
+.c7-error code { color: #B71C1C; }
+.c7-refused { color: #B71C1C; font-weight: 600; }
+[data-md-color-scheme="slate"] .c7-error code, [data-md-color-scheme="slate"] .c7-refused { color: #FF8A80; }
+.c6box input[type="radio"] { min-width: 0; margin: 0 .3rem 0 0; }
+
+/* Chapter 8: the Expression stepper (1 Dec 2026) */
+.ch08-step-box { border: 1px solid #C55A11; border-radius: 6px; padding: 0.8em 1em; margin: 1em 0; }
+.ch08-step-box input { width: 100%; font-family: Consolas, monospace; font-size: 1.05em; padding: 0.4em; border: 1px solid #999; border-radius: 4px; }
+.ch08-step-box button { margin: 0.4em 0.4em 0 0; padding: 0.3em 0.8em; border: 1px solid #C55A11; border-radius: 4px; background: #FBE5D6; color: #262626; cursor: pointer; font-family: Consolas, monospace; }
+.ch08-step-box button#ch08-step-go { background: #C55A11; color: #fff; font-family: inherit; font-weight: bold; }
+.ch08-step-list li { margin-bottom: 0.5em; }
+.ch08-step-note { color: #555; font-size: 0.9em; }
+.ch08-step-value { font-weight: bold; }
+.ch08-step-error { color: #b00020; font-weight: bold; }
+[data-md-color-scheme="slate"] .ch08-step-box button { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .ch08-step-note { color: #bbb; }
+[data-md-color-scheme="slate"] .ch08-step-error { color: #ff8a80; }
+
+/* Chapter 9 "Which branch runs?" (2 Dec 2026): flowchart left, program right; the line of the box that runs next is
+   orange, lines that have run are shaded. Fixed fills with dark text, so light and dark modes stay readable. */
+.ch09-branch select, .ch09-branch input { font-size: .8rem; padding: .2em .4em; border: 1px solid #C55A11; border-radius: 4px;
+  background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.ch09-in { display: inline-block; margin: .2em 1em .2em 0; }
+.ch09-in input { width: 8rem; }
+.ch09-where { font-size: .75rem; opacity: .8; margin-left: .5em; }
+.ch09-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; align-items: start; }
+@media (max-width: 900px) { .ch09-grid { grid-template-columns: 1fr; } }
+.ch09-branch #br-picture img { background: #fff; }
+.ch09-code { font-size: .72rem; margin: 0; }
+.ch09-code > code { display: block; padding: .5em; }
+.ch09-ln { opacity: .55; }
+.ch09-line-run { background: rgba(197, 90, 17, .16); display: inline-block; width: 100%; }
+.ch09-line-now { background: #F4B183; color: #1a1a1a; font-weight: bold; display: inline-block; width: 100%; }
+.ch09-branch table { font-size: .72rem; }
+.ch09-row-now { background: rgba(197, 90, 17, .18); }
+
+/* Chapter 11 "Which kind of error?" (3 Dec 2026): the program, four buttons, Python's real screen and message. */
+.ch11-kind select { font-size: .8rem; padding: .2em .4em; border: 1px solid #C55A11; border-radius: 4px; max-width: 100%; }
+.ch11-kind-score { margin-left: .8em; font-size: .8rem; }
+.ch11-kind-purpose { font-size: .85rem; }
+.ch11-kind-code, .ch11-kind-screen, .ch11-kind-error { font-size: .72rem; margin: .4em 0; }
+.ch11-kind-code > code, .ch11-kind-screen > code, .ch11-kind-error > code { display: block; padding: .5em; }
+.ch11-kind-error > code { color: #b00020; }
+.ch11-kind-line { background: #F4B183; color: #1a1a1a; font-weight: bold; display: inline-block; width: 100%; }
+.ch11-kind-right { color: #2e7d32; }
+.ch11-kind-wrong { color: #b00020; }
+.ch11-kind-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; }
+@media (max-width: 700px) { .ch11-kind-pair { grid-template-columns: 1fr; } }
+[data-md-color-scheme="slate"] .ch11-kind-error > code, [data-md-color-scheme="slate"] .ch11-kind-wrong { color: #ff8a80; }
+[data-md-color-scheme="slate"] .ch11-kind-right { color: #81c784; }
+/* Chapter 12 (4 Dec 2026): the Slice explorer and the Method lab */
+.ch12-lab select { font-size: .8rem; padding: .2em .4em; border: 1px solid #C55A11; border-radius: 4px; max-width: 100%; margin-right: .6em; }
+.ch12-lab label { white-space: nowrap; }
+.ch12-expr { font-size: .9rem; }
+.md-typeset table.ch12-boxes { border-collapse: collapse; font-family: var(--md-code-font-family); font-size: .8rem; margin: .4em 0; display: table; }
+.md-typeset table.ch12-boxes td { border: 1px solid #bbb; text-align: center; min-width: 1.8em; padding: .15em .2em; }
+.md-typeset table.ch12-boxes tr.ch12-fwd td, .md-typeset table.ch12-boxes tr.ch12-back td { border: none; color: #888; font-size: .65rem; }
+.md-typeset table.ch12-boxes tr.ch12-chars td { font-weight: bold; background: #f4f4f4; }
+.md-typeset table.ch12-boxes tr.ch12-chars td.ch12-on { background: #F8CBAD; border-color: #C55A11; }
+.md-typeset table.ch12-boxes sup { color: #C55A11; font-size: .55rem; margin-left: .1em; }
+.ch12-how { font-size: .8rem; }
+.ch12-type, .ch12-note { color: #666; font-size: .8rem; }
+.ch12-error > code { color: #b00020; display: block; padding: .5em; font-size: .75rem; }
+[data-md-color-scheme="slate"] .md-typeset table.ch12-boxes tr.ch12-chars td { background: #2a2a2a; color: #eee; }
+[data-md-color-scheme="slate"] .md-typeset table.ch12-boxes tr.ch12-chars td.ch12-on { background: #7a3a10; color: #fff; }
+[data-md-color-scheme="slate"] .ch12-type, [data-md-color-scheme="slate"] .ch12-note { color: #bbb; }
+[data-md-color-scheme="slate"] .ch12-error > code { color: #ff8a80; }
+/* Chapter 13 (4 Dec 2026): Two names or a copy? (the List lab uses the Chapter 12 lab styles) */
+.ch13-names button { font-size: .8rem; padding: .2em .6em; border: 1px solid #C55A11; border-radius: 4px; background: #FBE5D6; cursor: pointer; margin-right: .3em; }
+.md-typeset table.ch13-prog, .md-typeset table.ch13-state { display: table; font-size: .8rem; margin: .4em 0; }
+.md-typeset table.ch13-prog td { padding: .1em .5em; border: none; }
+.md-typeset table.ch13-prog tr.ch13-now td { background: #F8CBAD; font-weight: bold; }
+.md-typeset table.ch13-prog tr.ch13-later td { color: #aaa; }
+.md-typeset table.ch13-state th { background: #FBE5D6; }
+.md-typeset table.ch13-state th, .md-typeset table.ch13-state td { padding: .2em .7em; }
+[data-md-color-scheme="slate"] .ch13-names button { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .md-typeset table.ch13-prog tr.ch13-now td { background: #7a3a10; color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset table.ch13-state th { background: #3a2a20; color: #eee; }
+/* Chapter 14 (4 Dec 2026): Choose a row and a column (the other two See-it pages use the Chapter 12 and 13 styles) */
+.md-typeset table.ch14-grid { display: table; border-collapse: collapse; font-size: .8rem; margin: .4em 0; }
+.md-typeset table.ch14-grid th { color: #888; font-weight: normal; font-size: .7rem; padding: .15em .4em; background: none; }
+.md-typeset table.ch14-grid td { border: 1px solid #bbb; padding: .2em .5em; text-align: center; }
+.md-typeset table.ch14-grid tr.ch14-row td { background: #FBE5D6; }
+.md-typeset table.ch14-grid td.ch14-cell { outline: 3px solid #C55A11; outline-offset: -3px; font-weight: bold; }
+.md-typeset table.ch14-grid td.ch14-none { border: none; background: none; }
+[data-md-color-scheme="slate"] .md-typeset table.ch14-grid tr.ch14-row td { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .md-typeset table.ch14-grid td.ch14-cell { outline-color: #F4B183; }
+/* Chapter 15: Dictionary lab and Count as you go */
+.md-typeset table.ch15-map { display: table; border-collapse: collapse; font-size: .8rem; margin: .4em 0; }
+.md-typeset table.ch15-map th { background: #FBE5D6; padding: .2em .7em; }
+.md-typeset table.ch15-map td { border: 1px solid #ddd; padding: .2em .7em; }
+.md-typeset table.ch15-map td.ch15-arrow { border: none; color: #888; }
+.md-typeset table.ch15-map tr.ch15-new td, .md-typeset table.ch15-map td.ch15-changed { background: #FBE5D6; font-weight: bold; }
+.md-typeset table.ch15-map tr.ch15-read td { outline: 2px solid #2E8B57; outline-offset: -2px; }
+.md-typeset table.ch15-map tr.ch15-removed td { color: #999; text-decoration: line-through; }
+.ch15-mark { font-size: .7rem; color: #C55A11; font-weight: bold; }
+.ch15-word { font-family: var(--md-code-font-family); font-size: .9rem; letter-spacing: .15em; }
+.ch15-word span.ch15-now { background: #C55A11; color: #fff; border-radius: 3px; }
+.ch15-word span.ch15-done { color: #999; }
+[data-md-color-scheme="slate"] .md-typeset table.ch15-map tr.ch15-new td,
+[data-md-color-scheme="slate"] .md-typeset table.ch15-map td.ch15-changed { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .ch15-mark { color: #F4B183; }
+/* Chapter 16 (5 Dec 2026): Import visualiser, Random lab, Possible outputs explorer, Mean-median-mode (the lab styles of Chapter 12 too) */
+.ch16-names { font-size: .85rem; }
+.ch16-name { display: inline-block; border: 2px solid #C55A11; border-radius: 4px; background: #FBE5D6; padding: .1em .6em; margin: .1em .3em .1em 0; font-family: var(--md-code-font-family); font-weight: bold; }
+button.ch16-try { font-size: .75rem; padding: .15em .5em; border: 1px solid #C55A11; border-radius: 4px; background: #fff; cursor: pointer; margin: .15em .2em .15em 0; }
+.ch16-lab { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; }
+@media (max-width: 760px) { .ch16-lab { grid-template-columns: 1fr; } }
+.md-typeset table.ch16-bars { display: table; width: 100%; border-collapse: collapse; font-size: .75rem; margin: .3em 0; }
+.md-typeset table.ch16-bars td { border: none; padding: .1em .3em; }
+.md-typeset table.ch16-bars td.ch16-face { width: 1.5em; font-weight: bold; text-align: right; }
+.md-typeset table.ch16-bars td.ch16-count { width: 3em; color: #555; }
+.ch16-bar { display: inline-block; height: .9em; background: #E8730C; border-radius: 2px; min-width: 1px; }
+.md-typeset table.ch16-bars tr.ch16-never td { color: #b00020; }
+.md-typeset table.ch16-out { display: table; border-collapse: collapse; font-size: .8rem; margin: .4em 0; }
+.md-typeset table.ch16-out th { background: #FBE5D6; padding: .2em .6em; }
+.md-typeset table.ch16-out td { border: 1px solid #ddd; padding: .2em .6em; text-align: center; }
+.ch16-many code { display: inline-block; margin: .1em .3em .1em 0; font-size: .72rem; }
+.ch16-opt { font-size: .85rem; cursor: pointer; }
+ul.ch16-verdicts { font-size: .85rem; }
+.ch16-right { color: #2e7d32; }
+.ch16-wrong { color: #b00020; }
+.ch16-mid { background: #C55A11; color: #fff; border-radius: 3px; padding: 0 .3em; font-weight: bold; }
+#p16-code { font-size: .78rem; }
+[data-md-color-scheme="slate"] .ch16-name { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] button.ch16-try { background: #2a2a2a; color: #eee; }
+[data-md-color-scheme="slate"] .md-typeset table.ch16-out th { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .md-typeset table.ch16-bars td.ch16-count { color: #bbb; }
+[data-md-color-scheme="slate"] .ch16-right { color: #81c784; }
+[data-md-color-scheme="slate"] .ch16-wrong, [data-md-color-scheme="slate"] .md-typeset table.ch16-bars tr.ch16-never td { color: #ff8a80; }
+/* Chapter 16: the typed list of Mean, median, mode (6 Dec 2026) */
+#s16-typed { font-family: Consolas, monospace; font-size: .85rem; padding: .3em .5em; border: 1px solid #999; border-radius: 4px; min-width: 18rem; }
+[data-md-color-scheme="slate"] #s16-typed { background: #2b2b2b; color: #eee; border-color: #777; }
+
+/* Chapter 17 See-it pages (6 Dec 2026) */
+.md-typeset table.ch17-packet, .md-typeset table.ch17-see { display: table; border-collapse: collapse; font-size: .8rem; margin: .5em 0; }
+.md-typeset table.ch17-packet th, .md-typeset table.ch17-see th { background: #FBE5D6; padding: .2em .7em; font-weight: normal; color: #555; }
+.md-typeset table.ch17-packet td { border: 1px solid #222; padding: .3em .8em; text-align: center; font-family: var(--md-code-font-family); font-weight: bold; min-width: 9em; }
+.md-typeset table.ch17-see td { border: 1px solid #ddd; padding: .25em .6em; vertical-align: top; }
+.md-typeset table.ch17-see td code { word-break: break-all; }
+.ch17-you { color: #2F6DB5; }
+.ch17-srv { color: #E8730C; }
+.ch17-empty { color: #aaa; font-weight: normal; }
+.ch17-log { font-size: .75rem; }
+.ch17-steps { margin: .3em 0; }
+.ch17-dot { display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; text-align: center; margin-right: .3em; background: #eee; color: #555; font-weight: bold; font-size: .75rem; }
+.ch17-dot--done { background: #FDE6CF; color: #C55A11; }
+.ch17-dot--on { background: #E8730C; color: #fff; }
+.ch17-item { font-size: .95rem; font-weight: bold; border-left: 4px solid #E8730C; padding: .3em .7em; background: #FFF8F2; }
+button.ch17-choice { font-size: .8rem; padding: .3em .8em; border: 1px solid #C55A11; border-radius: 4px; background: #fff; cursor: pointer; margin: .2em .3em .2em 0; }
+button.ch17-choice:disabled { opacity: .5; cursor: default; }
+[data-md-color-scheme="slate"] .md-typeset table.ch17-packet th, [data-md-color-scheme="slate"] .md-typeset table.ch17-see th { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .md-typeset table.ch17-packet td { border-color: #bbb; }
+[data-md-color-scheme="slate"] .ch17-item { background: #2a2420; }
+[data-md-color-scheme="slate"] button.ch17-choice { background: #2a2a2a; color: #eee; }
+[data-md-color-scheme="slate"] .ch17-you { color: #8ab4f8; }
+[data-md-color-scheme="slate"] .ch17-dot { background: #333; color: #ccc; }
+
+/* Chapter 19: Spot the phish, a message card (7 Dec 2026) */
+.ch19-msg { max-width: 34rem; border: 1px solid #bbb; border-radius: 12px; padding: .5em .9em; background: #F4F7FB; }
+.ch19-msg__head { font-size: .8rem; color: #555; margin: 0 0 .3em 0; }
+.ch19-msg__body { font-size: .95rem; margin: 0; }
+[data-md-color-scheme="slate"] .ch19-msg { background: #23272e; border-color: #555; }
+[data-md-color-scheme="slate"] .ch19-msg__head { color: #bbb; }
+/* Chapter 19: How strong is this password?, the text box (Material removes the browser's own border) */
+#pw19-input { font-family: Consolas, monospace; font-size: 1rem; padding: .35em .5em; min-width: 18rem;
+  border: 1px solid #C55A11; border-radius: 4px; background: #fff; color: #222; }
+[data-md-color-scheme="slate"] #pw19-input { background: #2a2a2a; color: #eee; border-color: #E8730C; }
+/* Chapter 20 See-it pages */
+.md-typeset img.ch20-screen { max-width: 18rem; width: 100%; border: 1px solid #bbb; border-radius: 10px; background: #fff; }
+.ch20-passage { font-size: 1.05rem; line-height: 1.7; max-width: 40rem; }
+.ch20-word { padding: 0 .08em; border-radius: 3px; }
+.ch20-word--on { background: #FBD9BF; color: #222; }
+.ch20-mock { max-width: 24rem; border: 1px solid #bbb; border-radius: 12px; padding: .5em .9em; margin: .8em 0; background: #F7F7F7; }
+.ch20-mock__title { font-weight: bold; margin: 0 0 .3em 0; }
+.ch20-mock__item { margin: 0 0 .4em 0; }
+.ch20-mockbtn { display: inline-block; min-width: 2.4em; padding: .3em .8em; margin-right: .6em; border-radius: 6px; background: #C55A11; color: #fff; text-align: center; }
+.ch20-mockbtn--icon { border-radius: 50%; padding: .3em .6em; }
+.ch20-mockbtn--ok { background: #2E7D32; }
+.ch20-mockbtn--no { background: #C62828; }
+[data-md-color-scheme="slate"] .ch20-word--on { background: #7a3d10; color: #fff; }
+[data-md-color-scheme="slate"] .ch20-mock { background: #23272e; border-color: #555; }
+/* Chapter 3 (10 Dec 2026): the five See-it pages (switches and rows, gate player, staircase, truth-table maker, Venn) */
+.md-typeset table.ch03-tt { display: table; border-collapse: collapse; font-size: .8rem; margin: .5em 0; }
+.md-typeset table.ch03-tt th, .md-typeset table.ch03-tt td { border: 1px solid #bbb; text-align: center; padding: .2em .6em; min-width: 1.8em; }
+.md-typeset table.ch03-tt th { background: #FBE5D6; font-weight: bold; white-space: nowrap; }
+.md-typeset table.ch03-tt td.ch03-out, .md-typeset table.ch03-tt th.ch03-out { font-weight: bold; }
+.md-typeset table.ch03-tt tr.ch03-on td { background: #F8CBAD; }
+.md-typeset table.ch03-tt tr.ch03-bad td { background: #FFD6D6; }
+.md-typeset table.ch03-tt tr.ch03-bad td.ch03-out { color: #b00020; }
+.ch03-switch { display: inline-block; border: 2px solid #C55A11; border-radius: 6px; padding: .2em .8em; margin-right: .3em; font-weight: bold; }
+button.ch03-in { font-size: .85rem; padding: .35em .9em; border: 2px solid #C55A11; border-radius: 6px; cursor: pointer; margin: .2em .3em .2em 0; }
+button.ch03-in--0 { background: #fff; color: #333; }
+button.ch03-in--1 { background: #C55A11; color: #fff; }
+.ch03-lamp { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 50%; border: 2px solid #333; vertical-align: middle; margin-right: .4em; }
+.ch03-lamp--0 { background: #ddd; }
+.ch03-lamp--1 { background: #FFD966; box-shadow: 0 0 .6em #FFC000; }
+.ch03-big { font-size: 1rem; }
+.ch03-count, .ch03-bits { font-family: var(--md-code-font-family); font-size: 1rem; }
+.ch03-bits { letter-spacing: .3em; font-weight: bold; }
+input.ch03-input { font-family: var(--md-code-font-family); font-size: .85rem; padding: .25em .4em; border: 1px solid #C55A11; border-radius: 4px; }
+.ch03-error { color: #b00020; font-size: .8rem; }
+.ch03-venn-pic { max-width: 100%; background: #fff; }
+.ch03-venn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; }
+.ch03-venn-pair canvas { max-width: 100%; border-radius: 4px; }
+@media (max-width: 700px) { .ch03-venn-pair { grid-template-columns: 1fr; } }
+[data-md-color-scheme="slate"] .md-typeset table.ch03-tt th { background: #5a2a0a; color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset table.ch03-tt tr.ch03-on td { background: #7a3a10; color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset table.ch03-tt tr.ch03-bad td { background: #6a1010; color: #fff; }
+[data-md-color-scheme="slate"] button.ch03-in--0 { background: #2a2a2a; color: #eee; }
+[data-md-color-scheme="slate"] input.ch03-input { background: #2a2a2a; color: #eee; }
+[data-md-color-scheme="slate"] .ch03-error { color: #ff8a80; }
