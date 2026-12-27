@@ -29,6 +29,7 @@ extra_css:
   - assets/stylesheets/syllabus-markers.css
 extra_javascript:
   - assets/javascripts/syllabus-markers.js
+  - assets/javascripts/ch03-functions.js
 markdown_extensions:
   - admonition
   - attr_list

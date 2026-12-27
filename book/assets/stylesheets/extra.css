@@ -325,3 +325,28 @@ input.ch03-input { font-family: var(--md-code-font-family); font-size: .85rem; p
 [data-md-color-scheme="slate"] button.ch03-in--0 { background: #2a2a2a; color: #eee; }
 [data-md-color-scheme="slate"] input.ch03-input { background: #2a2a2a; color: #eee; }
 [data-md-color-scheme="slate"] .ch03-error { color: #ff8a80; }
+
+/* Chapter 3 Functions: the See it pages (step through, function lab). Theme variables, so both modes stay readable. */
+.ch03-lab { border: 1px solid #C55A11; border-radius: 6px; padding: .6em .9em; margin: 1em 0; }
+.ch03-lab select { font-size: .8rem; padding: .2em .4em; border: 1px solid #C55A11; border-radius: 4px; max-width: 100%;
+  margin-right: .6em; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.ch03-lab label { white-space: nowrap; }
+.ch03-lab button { font-size: .8rem; padding: .2em .7em; margin-right: .3em; border: 1px solid #C55A11; border-radius: 4px;
+  background: var(--md-default-bg-color); color: var(--md-default-fg-color); cursor: pointer; }
+.ch03-lab button:hover { background: #C55A11; color: #fff; }
+.md-typeset table.ch03-prog, .md-typeset table.ch03-names { display: table; border-collapse: collapse; font-size: .78rem;
+  margin: .4em 0; }
+.md-typeset table.ch03-prog td { border: none; padding: .05em .5em; }
+.md-typeset table.ch03-prog td code { white-space: pre; background: transparent; }
+.md-typeset table.ch03-prog td.ch03-num { color: #888; text-align: right; font-family: var(--md-code-font-family); }
+.md-typeset table.ch03-prog tr.ch03-now td { background: #F8CBAD; color: #262626; }
+.md-typeset table.ch03-prog tr.ch03-now td code { background: transparent; color: #262626; }
+.md-typeset table.ch03-names td { border: 1px solid #bbb; padding: .1em .5em; }
+.ch03-scopes { display: flex; flex-wrap: wrap; gap: .6em; margin: .4em 0; }
+.ch03-scope { border: 2px solid #5b7fa6; border-radius: 6px; padding: .2em .6em; min-width: 9em; }
+.ch03-scope.ch03-call { border-color: #C55A11; }
+.ch03-cap { font-size: .75rem; font-weight: bold; margin: .3em 0 .1em; }
+.ch03-step { font-size: .85rem; }
+.ch03-note { font-size: .8rem; font-style: italic; }
+.ch03-empty { color: #888; font-size: .75rem; font-style: italic; }
+.md-typeset pre.ch03-screen, .md-typeset pre.ch03-def { margin: .2em 0 .6em; }

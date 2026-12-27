@@ -35,7 +35,14 @@ for folder, title in UNITS.items():
     u += 1
     put(BOOK / folder, f'title: "{title}"\n')
     for ch in sorted(p for p in (BOOK / folder).iterdir() if p.is_dir()):
-        put(ch, f'title: "{h1(ch / "index.md")}"\n')
+        # 27 Dec 2026: the menu follows the order of the pages in the chapter's own table (index.md), so that
+        # 3.10 comes after 3.9, not after 3.1; pages not in the table follow at the end
+        idx = (ch / 'index.md').read_text(encoding='utf-8')
+        order = list(dict.fromkeys(m.split('/')[0] for m in re.findall(r'\]\(([^)#]+\.md)\)', idx)
+                                   if (ch / m).exists()))
+        put(ch, f'title: "{h1(ch / "index.md")}"\nnav:\n    - index.md\n'
+                + ''.join(f'    - {o}\n' for o in order if o != 'questions') + '    - questions\n    - ...\n'
+                if (ch / 'questions').is_dir() else f'title: "{h1(ch / "index.md")}"\n')
         n += 1
         if (ch / 'questions').is_dir():
             put(ch / 'questions', 'title: "Questions with answers"\n')
