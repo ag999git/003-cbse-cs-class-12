@@ -126,15 +126,15 @@ def bytes_page():
 FLOWS = [('p1', 'Program 1: add up the positives'), ('p2', 'Program 2: capital first letters'),
          ('p3', 'Program 3: the average length of words'), ('p4', 'Program 4: search a dictionary of prices'),
          ('q23', 'Q23'), ('q24', 'Q24'), ('q25', 'Q25'), ('q26', 'Q26'), ('q27', 'Q27'), ('q28', 'Q28'),
-         ('q29', 'Q29'), ('q34', 'Q34'), ('q35', 'Q35'), ('q36', 'Q36')]
+         ('q29', 'Q29'), ('q34', 'Q34'), ('q35', 'Q35'), ('q37', 'Q37'), ('q38', 'Q38')]
 
 
 def flowcharts():
     from ch03_flow import TEXT_FLOWS
     text = [(k, v[2]) for k, v in TEXT_FLOWS.items() if k != 'q34']
     md = ('# Chapter 3: Functions: flowcharts of the programs\n\n*Chapter 3 · Practise. The flowchart of every program '
-          f'of the book that has an `if` or a loop: the four programs of section 3.11, the questions Q23 to Q29 and Q34 '
-          f'to Q36, and the {len(text)} programs of the chapter text, {len(FLOWS) + len(text)} in all. Each was drawn by '
+          f'of the book that has an `if` or a loop: the four programs of section 3.11, the questions Q23 to Q29, Q34, '
+          f'Q35, Q37 and Q38, and the {len(text)} programs of the chapter text, {len(FLOWS) + len(text)} in all. Each was drawn by '
           'a program from the code itself and checked: walking the chart gives the same output as running the code. '
           'The path of the example in the book is drawn in orange.*\n\nRead a function\'s chart from its **Start** box, which '
           'shows its header, to its **Return** box or its **End**. Try drawing one yourself before you look.\n\n')

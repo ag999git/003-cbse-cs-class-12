@@ -239,10 +239,13 @@ def items():
         {'stock': {'Cap': 5}, 'item': 'Belt', 'qty': 8}, 'Q28')
     add('q29', 'Q29: count_even_pairs(pairs)', defs_only(block('Q29')), 'count_even_pairs',
         {'pairs': ((2, 5), (4, 2), (9, 8), (12, 10))}, 'Q29')
-    add('q35', 'Q35: show_grades(marks)', defs_only(block('Q35')), 'show_grades',
-        {'marks': {'Riya': [92, 86, 64], 'Aman': [65, 42, 43], 'Kabir': [92, 90, 88]}}, 'Q35')
-    add('q36', 'Q36: checkout(cart, rate)', defs_only(block('Q36')), 'checkout',
-        {'cart': [(299, 1), (149, 2)], 'rate': 10}, 'Q36')
+    # book v10 (27 Dec): Q35 is new (correct the code: its corrected function is drawn); Section C is Q37 and Q38
+    add('q35', 'Q35: strip_ends(code)', defs_only(block('Q35 corrected').replace('⟦', '').replace('⟧', '')),
+        'strip_ends', {'code': '#TS1042#'}, 'Q35')
+    add('q37', 'Q37: show_grades(marks)', defs_only(block('Q37')), 'show_grades',
+        {'marks': {'Riya': [92, 86, 64], 'Aman': [65, 42, 43], 'Kabir': [92, 90, 88]}}, 'Q37')
+    add('q38', 'Q38: checkout(cart, rate)', defs_only(block('Q38')), 'checkout',
+        {'cart': [(299, 1), (149, 2)], 'rate': 10}, 'Q38')
     # Q25 drawn with a flag: the same answers as the printed function, for every example
     g1, g2 = {}, {}
     exec(defs_only(block('Q25')), g1)

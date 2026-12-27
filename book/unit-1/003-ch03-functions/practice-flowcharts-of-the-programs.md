@@ -1,6 +1,6 @@
 # Chapter 3: Functions: flowcharts of the programs
 
-*Chapter 3 · Practise. The flowchart of every program of the book that has an `if` or a loop: the four programs of section 3.11, the questions Q23 to Q29 and Q34 to Q36, and the 7 programs of the chapter text, 21 in all. Each was drawn by a program from the code itself and checked: walking the chart gives the same output as running the code. The path of the example in the book is drawn in orange.*
+*Chapter 3 · Practise. The flowchart of every program of the book that has an `if` or a loop: the four programs of section 3.11, the questions Q23 to Q29, Q34, Q35, Q37 and Q38, and the 7 programs of the chapter text, 22 in all. Each was drawn by a program from the code itself and checked: walking the chart gives the same output as running the code. The path of the example in the book is drawn in orange.*
 
 Read a function's chart from its **Start** box, which shows its header, to its **Return** box or its **End**. Try drawing one yourself before you look.
 
@@ -102,19 +102,27 @@ The function below should return the **highest** price above the limit.
 
 ## Q35
 
-A dictionary `marks` holds each student's name as the key and a list of three marks as the value.
+The function below should return a product code without its first and last characters:
 
 ![Flowchart of Q35](../../assets/images/ch03/c03-flow-q35.png){ width="420" }
 
 *Q35: its flowchart.*
 
-## Q36
+## Q37
+
+A dictionary `marks` holds each student's name as the key and a list of three marks as the value.
+
+![Flowchart of Q37](../../assets/images/ch03/c03-flow-q37.png){ width="420" }
+
+*Q37: its flowchart.*
+
+## Q38
 
 Write a program with two functions for the store's checkout:
 
-![Flowchart of Q36](../../assets/images/ch03/c03-flow-q36.png){ width="420" }
+![Flowchart of Q38](../../assets/images/ch03/c03-flow-q38.png){ width="420" }
 
-*Q36: its flowchart.*
+*Q38: its flowchart.*
 
 ## The programs of the chapter text
 

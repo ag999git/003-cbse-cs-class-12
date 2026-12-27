@@ -26,10 +26,10 @@
 
 **10.** *(the questions)* **A default is worked out once.** A default is calculated when the `def` line runs, not at each call. For a number this never matters. For a list, `def add(item, cart=[])`, every call that leaves out `cart` shares **the same list**, which keeps growing; write `cart=None` instead (online for 3.6).
 
-**11.** *(the questions)* **Underline every correction.** A "correct the code" question gives ½ mark for each correction, so write the whole corrected code and underline (or list) every change.
+**11.** *(the questions)* **Returns or displays?** "Returns" in a question asks for a `return` statement; "displays" or "prints" asks for `print()`. A function that does the other loses that part of the marks.
 
-**12.** *(the questions)* **Small functions first.** In a longer program, write and test each small function before the one that uses it: `line_total()` before `checkout()`.
+**12.** *(the questions)* **Never remove from a list while looping over it.** `for x in L: L.remove(x)` skips items, because the positions move. Loop over a copy: `for x in L[:]:`.
 
-**13.** *(the questions)* **Returns or displays?** "Returns" in a question asks for a `return` statement; "displays" or "prints" asks for `print()`. A function that does the other loses that part of the marks.
+**13.** *(the questions)* **Underline every correction.** A "correct the code" question gives ½ mark for each correction, so write the whole corrected code and underline (or list) every change.
 
-**14.** *(the questions)* **Never remove from a list while looping over it.** `for x in L: L.remove(x)` skips items, because the positions move. Loop over a copy: `for x in L[:]:`.
+**14.** *(the questions)* **Small functions first.** In a longer program, write and test each small function before the one that uses it: `line_total()` before `checkout()`.

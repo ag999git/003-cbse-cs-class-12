@@ -156,7 +156,7 @@ The screens are the same, but the functions are not. The first gives the count b
 
 ## Explained: Twenty papers' functions
 
-Almost every "write a function" question of the papers since 2023 has one of a few shapes: go through a list, a string, a tuple or a dictionary; count, add up, pick out or build; then return or display. Here are twenty, each based on a question of the CBSE sample papers and board papers, rewritten in the store and solved. The questions of the book (Q23 to Q29, Q35, Programs 1 to 3) are different instances of some of the same shapes. Questions 13 to 20 are asked in the papers with a **text file**; here the text is a string, and Chapter 5 adds the lines that read it from the file.
+Almost every "write a function" question of the papers since 2023 has one of a few shapes: go through a list, a string, a tuple or a dictionary; count, add up, pick out or build; then return or display. Here are twenty, each based on a question of the CBSE sample papers and board papers, rewritten in the store and solved. The questions of the book (Q23 to Q29, Q37, Programs 1 to 3) are different instances of some of the same shapes. Questions 13 to 20 are asked in the papers with a **text file**; here the text is a string, and Chapter 5 adds the lines that read it from the file.
 
 ### 1. Long names in capitals
 

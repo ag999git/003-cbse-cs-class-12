@@ -22,7 +22,7 @@ def norm(s):
 
 def main():
     total = 0
-    paras = re.findall(r'^\*\*Online for (3\.[\d]+(?: and 3\.\d+)?)\.\*\* (\w+) items?\. (.+)$', MD, re.M)
+    paras = re.findall(r'^(?:\{qr:\d+\} )?\*\*Online for (3\.[\d]+(?: and 3\.\d+)?)\.\*\* (\w+) items?\. (.+)$', MD, re.M)
     ok(len(paras) == 10, len(paras))
     for sec, word, text in paras:
         page = (D / PAGE[sec]).read_text(encoding='utf-8')
