@@ -326,6 +326,8 @@ def page_34():
         md += f'*Why:* {why}\n\n'
         md += fig(name, f'Question {k} with its steps', f'Question {k}: each disc is a step; a full orange disc is a '
                   'calling line.')
+    from ch03_trace import section_34
+    md += section_34()
     md += explained('The flowchart of a function call')
     F.callchart('c03-callchart.png')
     md += ('A flowchart shows a call with a box with **double sides**, the flowchart sign of a process that is described '

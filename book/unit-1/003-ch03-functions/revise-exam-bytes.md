@@ -30,6 +30,6 @@
 
 **12.** *(the questions)* **Never remove from a list while looping over it.** `for x in L: L.remove(x)` skips items, because the positions move. Loop over a copy: `for x in L[:]:`.
 
-**13.** *(the questions)* **Underline every correction.** A "correct the code" question gives ½ mark for each correction, so write the whole corrected code and underline (or list) every change.
+**13.** *(the questions)* **Small functions first.** In a longer program, write and test each small function before the one that uses it: `line_total()` before `checkout()`.
 
-**14.** *(the questions)* **Small functions first.** In a longer program, write and test each small function before the one that uses it: `line_total()` before `checkout()`.
+**14.** *(the questions)* **Underline every correction.** A "correct the code" question gives ½ mark for each correction, so write the whole corrected code and underline (or list) every change.

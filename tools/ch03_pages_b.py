@@ -4,7 +4,7 @@ import re
 
 import ch03_figures as F
 from ch03_common import checks
-from ch03_pagekit import (flows_here, flow_in_fold, beyond, block, c, evals, explained, fig, head, know_more, lined, ok, run, screen_of, shown,
+from ch03_pagekit import (book_fig, flows_here, flow_in_fold, beyond, block, c, evals, explained, fig, head, know_more, lined, ok, run, screen_of, shown,
                           table, write)
 
 
@@ -152,6 +152,8 @@ def page_37():
     md += fig('c03-trip-3.png', 'A call inside a call', f'The inner call runs first and is replaced by {v3a}; only '
               f'then can the outer call run. The line becomes `bill = {v3}`.')
     md += explained('`return` and `print()`')
+    md += book_fig('c03-print-return-v11.png', 'A function that prints and a function that returns, called with the same values',
+                   'In the book, section 3.7: the same call `(499, 2)`. `print()` sends 998 to the screen and `x` gets `None`; `return` sends 998 back to `x`, and nothing appears on the screen.')
     both = ('# the same job, written two ways\ndef total_r(price, qty):\n    return price * qty  # sends it back\n'
             'def total_p(price, qty):\n    print(price * qty)   # shows it, sends back None\na = total_r(499, 2)\n'
             'b = total_p(499, 2)\nprint("a =", a, "| b =", b)\nprint(total_r(299, 1) + 1)\nprint(total_p(299, 1) + 1)\n')
@@ -208,6 +210,8 @@ def page_37():
     md += ('With square brackets, `return [low, high]` would return a **list** of two items; it can be unpacked in the '
            'same way. Without brackets, the commas make a tuple.\n\n')
     md += explained('An early `return`')
+    md += book_fig('c03-price-tags-v11.png', 'The price tags of first_costly(prices, 999)',
+                   'In the book, section 3.7: the loop checks 299 and 499, returns 1299, and never looks at 1999.')
     good = ('# the position of the first item with this name, or -1\ndef position_of(items, wanted):\n'
             '    for i in range(len(items)):\n        if items[i] == wanted:\n            return i  # found: stop at once\n'
             '    return -1             # the loop ended: not there\ncart = ["Shirt", "Cap", "Belt", "Cap"]\n'
@@ -248,6 +252,8 @@ def page_38():
               'program of the section, tries six bodies that read or change a global name, and goes on to LEGB and '
               'closures.')
     md += explained('Scopes')
+    md += book_fig('c03-scope-time-v11.png', 'The same name before, during and after the call',
+                   'In the book, section 3.8: the local `rate` of `festival_sale()` is made by the call and gone when the call ends; the global `rate` stays 10.')
     md += ('For each program of the section: the program at the left; at the right the outer scope with the global '
            'names (their values when the program ends), and one box for each call with its local names (their values '
            'when the call ended).\n\n')

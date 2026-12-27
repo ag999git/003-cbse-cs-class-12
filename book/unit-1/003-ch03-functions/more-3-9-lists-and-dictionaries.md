@@ -122,6 +122,10 @@ print(shop)
 
 ## Explained: Change or assign?
 
+![change(items) step by step](../../assets/images/ch03/c03-change-assign-v11.png){ width="680" }
+
+*In the book, section 3.9: `L[0] = "Shirt"` writes on the shared sheet; `L = L + ["Belt"]` makes a new sheet, and only `L` moves to it.*
+
 Each line below was the whole body of `def f(L):`, called as `f(M)` with `M = [3, 1, 2]`; the last column is what `print(M)` showed after the call.
 
 | The line in the body | What it does | `M` after the call |

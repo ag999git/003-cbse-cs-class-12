@@ -20,6 +20,10 @@ In each figure the call is boxed in orange. The value goes in, the body works, a
 
 ## Explained: `return` and `print()`
 
+![A function that prints and a function that returns, called with the same values](../../assets/images/ch03/c03-print-return-v11.png){ width="680" }
+
+*In the book, section 3.7: the same call `(499, 2)`. `print()` sends 998 to the screen and `x` gets `None`; `return` sends 998 back to `x`, and nothing appears on the screen.*
+
 Both functions work out price × quantity. Only one of them gives the answer back.
 
 ```python linenums="1"
@@ -130,6 +134,10 @@ From 299 to 1299
 With square brackets, `return [low, high]` would return a **list** of two items; it can be unpacked in the same way. Without brackets, the commas make a tuple.
 
 ## Explained: An early `return`
+
+![The price tags of first_costly(prices, 999)](../../assets/images/ch03/c03-price-tags-v11.png){ width="680" }
+
+*In the book, section 3.7: the loop checks 299 and 499, returns 1299, and never looks at 1999.*
 
 A `return` inside a loop ends the loop and the function together. That is exactly what a search needs: stop at the first match.
 

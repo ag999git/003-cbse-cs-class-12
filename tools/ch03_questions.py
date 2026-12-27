@@ -507,7 +507,8 @@ def index(counts):
              ('03-true-false.md', 'True or false'), ('04-assertion-reason.md', 'Assertion and reason'),
              ('05-short-answer.md', 'Short-answer questions'), ('06-long-answer.md', 'Long-answer and case-based'),
              ('07-predict-the-output.md', 'Predict the output'), ('08-flow-of-execution.md', 'Flow of execution'),
-             ('09-find-the-errors.md', 'Find and correct the errors'), ('10-write-the-function.md', 'Write the function')]
+             ('09-find-the-errors.md', 'Find and correct the errors'), ('10-write-the-function.md', 'Write the function'),
+             ('11-trace-it-yourself.md', 'Trace it yourself')]
     rows = [[f'[{t}]({f})', n] for (f, t), n in zip(names, counts)] + [['**All**', f'**{sum(counts)}**']]
     md = ('# Chapter 3: Functions: questions\n\n*Chapter 3 · Questions (online). '
           f'{sum(counts)} questions with answers, by type: "More are online, sorted by type", as the book says before its '
@@ -520,6 +521,8 @@ def index(counts):
 if __name__ == '__main__':
     counts = [mcq(), fill(), true_false(), assertion_reason(), short(), long_answer(), predict(), flow(),
               find_errors(), write_fn()]
-    ok(counts == [12, 8, 8, 8, 8, 4, 15, 6, 8, 10] and sum(counts) == 87, counts)
+    from ch03_trace import practice   # book v11 (V11-1): ten programs to trace
+    counts.append(practice())
+    ok(counts == [12, 8, 8, 8, 8, 4, 15, 6, 8, 10, 10] and sum(counts) == 97, counts)
     index(counts)
     print(sum(counts), 'questions;', checks[0], 'checks passed')

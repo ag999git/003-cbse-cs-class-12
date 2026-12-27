@@ -36,7 +36,7 @@ def main():
             want = f'{HEAD.get(lab, lab)}: {n}'
             ok(want in heads, (sec, want, sorted(heads)))
             total += 1
-    ok(total == 41, total)
+    ok(total == 42, total)   # book v11: 3.4 has a fourth item, Trace it yourself
     end = re.search(r'^\*\*Practise and revise online:\*\* (.+)$', MD, re.M).group(1)
     for words, f in (('more questions with answers', 'questions/index.md'),
                      ('a one-page summary', 'revise-one-page-summary.md'), ('flashcards', 'flashcards.md'),

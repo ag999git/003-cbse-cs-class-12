@@ -3,7 +3,7 @@ Run:  py -3.12 tools/ch03_pages_c.py   (from the repository folder). Every progr
 import ch03_figures as F
 from ch03_common import checks
 from ch03_flow import has_control
-from ch03_pagekit import (flows_here, flow_in_fold, block, c, code, explained, fig, head, know_more, lined, ok, out_box, run, screen_of, see,
+from ch03_pagekit import (book_fig, flows_here, flow_in_fold, block, c, code, explained, fig, head, know_more, lined, ok, out_box, run, screen_of, see,
                           shown, table, write)
 
 
@@ -120,6 +120,8 @@ def page_39():
               'write on Meera\'s own.')
 
     md += explained('Change or assign?')
+    md += book_fig('c03-change-assign-v11.png', 'change(items) step by step',
+                   'In the book, section 3.9: `L[0] = "Shirt"` writes on the shared sheet; `L = L + ["Belt"]` makes a new sheet, and only `L` moves to it.')
     lines = ['L.append(4)', 'L[0] = 9', 'L = L + [4]', 'L += [4]', 'L.extend([4])', 'L.sort()', 'L = sorted(L)',
              'del L[0]', 'L = []', 'L.clear()']
     rows, kinds = [], []
@@ -183,6 +185,8 @@ def page_310():
               'The book has `store.py` and `checkout.py`; this page runs them, shows `__name__` at work, and compares '
               'the ways of importing.')
     md += explained("The store's module")
+    md += book_fig('c03-two-files-v11.png', 'store.py and checkout.py in one folder',
+                   'In the book, section 3.10: each call `store.name()` in `checkout.py` runs that function of `store.py`; the program prints `Pay 769`.')
     md += ('Save the two files in **one folder**. The first only defines; running it prints nothing.\n\n')
     md += f'```python linenums="1" title="store.py"\n{store.rstrip()}\n```\n\n'
     body, msg = screen_of(store)

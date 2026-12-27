@@ -4,6 +4,10 @@
 
 ## Explained: The store's module
 
+![store.py and checkout.py in one folder](../../assets/images/ch03/c03-two-files-v11.png){ width="680" }
+
+*In the book, section 3.10: each call `store.name()` in `checkout.py` runs that function of `store.py`; the program prints `Pay 769`.*
+
 Save the two files in **one folder**. The first only defines; running it prints nothing.
 
 ```python linenums="1" title="store.py"

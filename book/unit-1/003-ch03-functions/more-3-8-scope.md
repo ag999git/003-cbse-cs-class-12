@@ -4,6 +4,10 @@
 
 ## Explained: Scopes
 
+![The same name before, during and after the call](../../assets/images/ch03/c03-scope-time-v11.png){ width="680" }
+
+*In the book, section 3.8: the local `rate` of `festival_sale()` is made by the call and gone when the call ends; the global `rate` stays 10.*
+
 For each program of the section: the program at the left; at the right the outer scope with the global names (their values when the program ends), and one box for each call with its local names (their values when the call ended).
 
 ### A local name

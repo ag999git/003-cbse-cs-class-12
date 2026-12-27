@@ -113,3 +113,13 @@ def colour(name, width=680):
         im.save(out, quality=88)
     ok(out.exists(), name)
     return fig(name, alt, cap, width=width)
+
+
+def book_fig(png, alt, caption, width=680):
+    """A figure of the printed book (v11), copied from the chapter's images folder."""
+    import shutil
+    from ch03_common import CH, IMG
+    src = CH / 'images' / png
+    ok(src.exists(), png)
+    shutil.copy2(src, IMG / png)
+    return fig(png, alt, caption, width)

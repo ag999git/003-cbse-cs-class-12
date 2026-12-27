@@ -1,6 +1,6 @@
 # Chapter 3: Functions: questions
 
-*Chapter 3 · Questions (online). 87 questions with answers, by type: "More are online, sorted by type", as the book says before its own questions. None repeats a question printed in the book.*
+*Chapter 3 · Questions (online). 97 questions with answers, by type: "More are online, sorted by type", as the book says before its own questions. None repeats a question printed in the book.*
 
 | Page | Questions |
 | --- | :-: |
@@ -14,7 +14,8 @@
 | [Flow of execution](08-flow-of-execution.md) | 6 |
 | [Find and correct the errors](09-find-the-errors.md) | 8 |
 | [Write the function](10-write-the-function.md) | 10 |
-| **All** | **87** |
+| [Trace it yourself](11-trace-it-yourself.md) | 10 |
+| **All** | **97** |
 
 In the pages of programs, the answer is folded: write yours first, then open it.
 
