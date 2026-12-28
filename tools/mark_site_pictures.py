@@ -1,4 +1,5 @@
-"""Mark the website pictures of Chapters 1 and 3 and the Class XI figures of Chapter 1 with "© Anurag Gupta"
+"""Mark the website pictures of Chapters 1 and 3, the Class XI figures of Chapter 1 and the five get-started flowcharts
+with "© Anurag Gupta"
 (28 Dec 2026; Anurag: "yes, mark them and push"; W-1 to W-5, W-4: the website pictures in one pass).
 
 - Only pictures not yet marked are marked, so the script can be run again at any time: run it after any
@@ -22,7 +23,10 @@ from watermark_v1 import TEXT, OWNER, mark, verify  # noqa: E402
 
 IMG = ROOT / 'book' / 'assets' / 'images'
 KEEP = ROOT / 'clean-images'
-FOLDERS = ['ch01', 'ch03', 'class-xi']
+FOLDERS = ['ch01', 'ch03', 'class-xi', 'get-started']
+# which pictures of each folder are ours to mark; get-started: only the five drawn flowcharts and their grey copies
+# (Anurag, 28 Dec 2026: "yes please"); its screenshots of installers and other programs are not marked
+WHICH = {'get-started': 'gs-flow-*'}
 EXIF_ARTIST, EXIF_COPYRIGHT = 0x013B, 0x8298
 JPG_COPYRIGHT = '(c) ' + OWNER          # EXIF text is ASCII only: the sign would become '?'
 checks = 0
@@ -71,7 +75,7 @@ def main():
     for f in FOLDERS:
         keep = KEEP / f
         keep.mkdir(parents=True, exist_ok=True)
-        for p in sorted((IMG / f).glob('*')):
+        for p in sorted((IMG / f).glob(WHICH.get(f, '*'))):
             if p.suffix.lower() not in ('.png', '.jpg', '.jpeg'):
                 continue
             if is_marked(p):
@@ -93,7 +97,7 @@ def main():
             except PermissionError:                   # OneDrive may hold the empty folder; git never commits it
                 pass
     for f in FOLDERS:
-        for p in (IMG / f).glob('*'):
+        for p in (IMG / f).glob(WHICH.get(f, '*')):
             if p.suffix.lower() in ('.png', '.jpg', '.jpeg'):
                 ok(is_marked(p), ('unmarked', p))
         ok(not (IMG / f / 'clean').exists() or not any((IMG / f / 'clean').iterdir()), f)
