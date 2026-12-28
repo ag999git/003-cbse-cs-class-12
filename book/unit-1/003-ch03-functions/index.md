@@ -25,7 +25,7 @@ Every page is for the examination unless a box on it says otherwise: a **Know mo
 
 | Online page | Tag | In the book |
 |---|---|---|
-| [87 questions with answers, by type](questions/index.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [98 questions with answers, by type](questions/index.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
 
 ## Practise and revise
 

@@ -27,7 +27,7 @@ PAGES = [
                                   'functions', '3.11'),
         ('see-it-function-lab.md', 'See it: the function lab', '3.11')]),
     ('Questions', [
-        ('questions/index.md', '87 questions with answers, by type', 'the whole chapter')]),
+        ('questions/index.md', '98 questions with answers, by type', 'the whole chapter')]),
     ('Practise and revise', [
         ('revise-one-page-summary.md', 'One-page summary', 'the whole chapter'),
         ('revise-exam-bytes.md', 'The 14 Exam Bytes in one place', 'the whole chapter'),

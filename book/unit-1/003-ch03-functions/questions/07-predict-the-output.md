@@ -1,4 +1,4 @@
-# Chapter 3: Functions: Predict the output (15)
+# Chapter 3: Functions: Predict the output (16)
 
 *Chapter 3 · Questions (online). One to three marks each. Write the output before you open the answer. Try each one first. The difficulty (E easy, M medium, H hard) and the section of the book are given in brackets. None repeats a question printed in the book.*
 
@@ -300,6 +300,31 @@ print("End")
 
 
     *Why:* `sep=":"` puts a colon between the two values, and `end="|"` a bar instead of the new line, so both calls print on one line; the empty `print()` ends that line.
+
+**Q16.** What is the output? *(M · 3.6 · Based on: CBSE sample paper 2023–24)*
+
+```python linenums="1"
+def share(P, Q=10):
+    P = P / Q
+    Q = P % Q
+    return P
+A = 300
+B = 30
+A = share(A, B)
+print(A, B, sep="$")
+B = share(B)
+print(A, B, sep="$", end="###")
+```
+
+??? success "Answer"
+
+    ```text title="Output"
+    10.0$30
+    10.0$3.0###
+    ```
+
+
+    *Why:* The first call divides 300 by the 30 passed for `Q`: 10.0, a `float` because `/` always gives one. `B` is not changed by the call: the `Q = P % Q` inside changes only the local `Q`. The second call passes only `P`, so `Q` takes its default 10: 30 / 10 is 3.0. The last `print()` ends with `###` instead of a new line.
 
 ---
 

@@ -305,7 +305,7 @@ def long_answer():
     return len(qs)
 
 
-# ------------------------------------------------------------------ 07 predict the output (15)
+# ------------------------------------------------------------------ 07 predict the output (16)
 PREDICT = [
     ('def greet(name, msg="Hi"):\n    print(msg, name)\ngreet("Riya")\ngreet("Aman", "Hello")\n',
      'The first call uses the default message; the second replaces it.', 'E · 3.6'),
@@ -342,6 +342,13 @@ PREDICT = [
      'print("End")\n',
      '`sep=":"` puts a colon between the two values, and `end="|"` a bar instead of the new line, so both calls print '
      'on one line; the empty `print()` ends that line.', 'M · 3.11'),
+    # O2-8 (Anurag, 28 Dec 2026): SQP 2023-24 Q25, moved here from Chapter 1 (moved-to-later-chapters-v1.md), rewritten
+    ('def share(P, Q=10):\n    P = P / Q\n    Q = P % Q\n    return P\nA = 300\nB = 30\nA = share(A, B)\n'
+     'print(A, B, sep="$")\nB = share(B)\nprint(A, B, sep="$", end="###")\n',
+     'The first call divides 300 by the 30 passed for `Q`: 10.0, a `float` because `/` always gives one. `B` is not '
+     'changed by the call: the `Q = P % Q` inside changes only the local `Q`. The second call passes only `P`, so `Q` '
+     'takes its default 10: 30 / 10 is 3.0. The last `print()` ends with `###` instead of a new line.',
+     'M · 3.6 · Based on: CBSE sample paper 2023–24'),
 ]
 
 
@@ -355,7 +362,7 @@ def predict():
         md += f'**Q{k}.** What is the output? *({tag})*\n\n' + lined(src) + '\n'
         md += '??? success "Answer"\n\n' + ''.join('    ' + ln + '\n' if ln else '\n' for ln in out_box(body).split('\n'))
         md += f'\n    *Why:* {why}\n\n'
-    ok(len(PREDICT) == 15)
+    ok(len(PREDICT) == 16)
     write('questions/07-predict-the-output.md', md)
     return len(PREDICT)
 
@@ -523,6 +530,6 @@ if __name__ == '__main__':
               find_errors(), write_fn()]
     from ch03_trace import practice   # book v11 (V11-1): ten programs to trace
     counts.append(practice())
-    ok(counts == [12, 8, 8, 8, 8, 4, 15, 6, 8, 10, 10] and sum(counts) == 97, counts)
+    ok(counts == [12, 8, 8, 8, 8, 4, 16, 6, 8, 10, 10] and sum(counts) == 98, counts)
     index(counts)
     print(sum(counts), 'questions;', checks[0], 'checks passed')

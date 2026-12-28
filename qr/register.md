@@ -1,4 +1,4 @@
-# QR register, Class XII (v3, 28 Dec 2026: Chapter 1, codes 0102-0110; Chapter 3, codes 0301-0311)
+# QR register, Class XII (v4, 28 Dec 2026: Chapter 1, codes 0102-0110; Chapter 2, codes 0201-0207; Chapter 3, codes 0301-0311)
 
 One row per printed QR code. A code's address `https://ag999git.github.io/003-cbse-cs-class-12/q/ID/` never changes;
 to move a page change only "Opens" and add the old target to `moved.md`. IDs are never reused.
@@ -15,6 +15,13 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0108 | Online | More on 1.8 | 1.8 | **Online for 1.8.** | unit-1/001-ch01-python-revision-1/more-1-8-conditions.md |
 | 0109 | Online | More on 1.9 | 1.9 | **Online for 1.9.** | unit-1/001-ch01-python-revision-1/more-1-9-loops.md |
 | 0110 | Online | More on 1.10 | 1.10 | **Online for 1.10.** | unit-1/001-ch01-python-revision-1/more-1-10-kinds-of-error.md |
+| 0201 | Online | More on 2.1 | 2.1 | **Online for 2.1.** | unit-1/002-ch02-python-revision-2/more-2-1-positions-and-slices.md |
+| 0202 | Online | More on 2.2 | 2.2 | **Online for 2.2.** | unit-1/002-ch02-python-revision-2/more-2-2-strings.md |
+| 0203 | Online | More on 2.3 | 2.3 | **Online for 2.3.** | unit-1/002-ch02-python-revision-2/more-2-3-lists.md |
+| 0204 | Online | More on 2.4 | 2.4 | **Online for 2.4.** | unit-1/002-ch02-python-revision-2/more-2-4-tuples.md |
+| 0205 | Online | More on 2.5 | 2.5 | **Online for 2.5.** | unit-1/002-ch02-python-revision-2/more-2-5-dictionaries.md |
+| 0206 | Online | More on 2.6 | 2.6 | **Online for 2.6.** | unit-1/002-ch02-python-revision-2/more-2-6-modules.md |
+| 0207 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/002-ch02-python-revision-2/questions/index.md |
 | 0301 | Online | More on 3.1 and 3.2 | 3.1, 3.2 | **Online for 3.1 and 3.2.** | unit-1/003-ch03-functions/more-3-1-why-and-types.md |
 | 0302 | Online | More on 3.3 | 3.3 | **Online for 3.3.** | unit-1/003-ch03-functions/more-3-3-creating-and-calling.md |
 | 0303 | Online | More on 3.4 | 3.4 | **Online for 3.4.** | unit-1/003-ch03-functions/more-3-4-flow-of-execution.md |
