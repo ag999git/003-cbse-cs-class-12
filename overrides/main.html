@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{#- X1-6 (28 Dec 2026): a page whose header says "robots: noindex" (the pages copied from the Class XI book) asks
+    search engines not to list it. The page still opens from its links, the menu and the QR codes. -#}
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.meta and page.meta.robots %}<meta name="robots" content="{{ page.meta.robots }}">{% endif %}
+{% endblock %}

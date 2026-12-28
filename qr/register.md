@@ -1,4 +1,4 @@
-# QR register, Class XII (v2, 27 Dec 2026: Chapter 3, codes 0301-0311)
+# QR register, Class XII (v3, 28 Dec 2026: Chapter 1, codes 0102-0110; Chapter 3, codes 0301-0311)
 
 One row per printed QR code. A code's address `https://ag999git.github.io/003-cbse-cs-class-12/q/ID/` never changes;
 to move a page change only "Opens" and add the old target to `moved.md`. IDs are never reused.
@@ -6,6 +6,15 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 
 | ID | Kind | Name | Section | Beside the paragraph that starts with | Opens |
 |---|---|---|---|---|---|
+| 0102 | Online | More on 1.2 | 1.2 | **Online for 1.2.** | unit-1/001-ch01-python-revision-1/more-1-2-tokens.md |
+| 0103 | Online | More on 1.3 | 1.3 | **Online for 1.3.** | unit-1/001-ch01-python-revision-1/more-1-3-types-input-output.md |
+| 0104 | Online | More on 1.4 | 1.4 | **Online for 1.4.** | unit-1/001-ch01-python-revision-1/more-1-4-names-and-objects.md |
+| 0105 | Online | More on 1.5 | 1.5 | **Online for 1.5.** | unit-1/001-ch01-python-revision-1/more-1-5-type-conversion.md |
+| 0106 | Online | More on 1.6 | 1.6 | **Online for 1.6.** | unit-1/001-ch01-python-revision-1/more-1-6-operators.md |
+| 0107 | Online | More on 1.7 | 1.7 | **Online for 1.7.** | unit-1/001-ch01-python-revision-1/more-1-7-precedence.md |
+| 0108 | Online | More on 1.8 | 1.8 | **Online for 1.8.** | unit-1/001-ch01-python-revision-1/more-1-8-conditions.md |
+| 0109 | Online | More on 1.9 | 1.9 | **Online for 1.9.** | unit-1/001-ch01-python-revision-1/more-1-9-loops.md |
+| 0110 | Online | More on 1.10 | 1.10 | **Online for 1.10.** | unit-1/001-ch01-python-revision-1/more-1-10-kinds-of-error.md |
 | 0301 | Online | More on 3.1 and 3.2 | 3.1, 3.2 | **Online for 3.1 and 3.2.** | unit-1/003-ch03-functions/more-3-1-why-and-types.md |
 | 0302 | Online | More on 3.3 | 3.3 | **Online for 3.3.** | unit-1/003-ch03-functions/more-3-3-creating-and-calling.md |
 | 0303 | Online | More on 3.4 | 3.4 | **Online for 3.4.** | unit-1/003-ch03-functions/more-3-4-flow-of-execution.md |

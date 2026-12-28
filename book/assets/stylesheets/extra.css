@@ -350,3 +350,31 @@ input.ch03-input { font-family: var(--md-code-font-family); font-size: .85rem; p
 .ch03-note { font-size: .8rem; font-style: italic; }
 .ch03-empty { color: #888; font-size: .75rem; font-style: italic; }
 .md-typeset pre.ch03-screen, .md-typeset pre.ch03-def { margin: .2em 0 .6em; }
+
+/* Chapter 1 (Class XII, 28 Dec 2026): the staircase of 1.7 (the part being worked out underlined), the operator lab
+   and "trace it yourself". Fixed fills keep dark text, so both light and dark modes stay readable. */
+.c1u { text-decoration: underline; text-decoration-color: #C55A11; text-decoration-thickness: 2px;
+  text-underline-offset: 3px; color: #C55A11; font-weight: bold; }
+pre.c1stair code { display: block; white-space: pre; }
+.c1lab-box, .c1tr { border: 2px solid #C55A11; border-radius: .5rem; padding: .8rem 1rem; margin: 1rem 0; }
+.c1lab-box input { width: 100%; font-family: var(--md-code-font-family); font-size: .85rem; padding: .4em; border: 1px solid #999;
+  border-radius: 4px; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.c1lab-box button, .c1tr button { margin: .4em .4em 0 0; padding: .25em .7em; border: 1px solid #C55A11; border-radius: 4px;
+  background: #FBE5D6; color: #262626; cursor: pointer; font-family: var(--md-code-font-family); font-size: .75rem; }
+#c1lab-go, #c1tr-check { background: #C55A11; color: #fff; font-family: inherit; font-weight: bold; }
+.c1tr button.c1light { background: transparent; color: #C55A11; font-family: inherit; }
+table.c1lab-steps td { padding: .2rem .5rem; vertical-align: top; border: none; }
+.c1lab-eq { color: #7F7F7F; font-family: var(--md-code-font-family); }
+.c1lab-note { color: var(--md-default-fg-color--light); font-size: .85em; }
+.c1lab-error { color: #b00020; font-weight: bold; }
+[data-md-color-scheme="slate"] .c1lab-error { color: #ef9a9a; }
+[data-md-color-scheme="slate"] .c1lab-box button:not(#c1lab-go) { background: #3a2a20; color: #eee; }
+.c1tr select { font-size: .8rem; padding: .2rem .4rem; border: 1px solid #C55A11; border-radius: 4px;
+  background: var(--md-default-bg-color); color: var(--md-default-fg-color); max-width: 100%; }
+pre.c1tr-code { font-family: var(--md-code-font-family); font-size: .75rem; background: var(--md-code-bg-color);
+  padding: .5rem .7rem; border-radius: .3rem; white-space: pre; overflow-x: auto; }
+table.c1tr-tab input { width: 5.5rem; font-family: var(--md-code-font-family); font-size: .75rem; padding: .15rem .3rem;
+  border: 1px solid #999; border-radius: 3px; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+table.c1tr-tab input.ok { background: #E2EFDA; color: #262626; border-color: #548235; }
+table.c1tr-tab input.bad { background: #F8D7DA; color: #262626; border-color: #b00020; }
+table.c1tr-tab td, table.c1tr-tab th { padding: .15rem .3rem; }
