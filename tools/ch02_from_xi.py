@@ -255,9 +255,12 @@ def figures():
             src = XI / CHAPTERS[int(ch)][0] / 'images' / f
             ok(src.exists(), src)
             shutil.copy2(src, out / f)
-            if not verify(out / f)[0]:
-                mark(out / f, dpi=300)
+            mark(out / f, dpi=300)                     # the copy just made is the clean Class XI picture
             ok(verify(out / f)[0], ('not marked', f))
+            # 28 Dec 2026: the clean copy goes out of the published folder, to clean-images/class-xi/ (git ignores it)
+            keep = out.parents[3] / 'clean-images' / 'class-xi'
+            keep.mkdir(parents=True, exist_ok=True)
+            (out / 'clean' / f).replace(keep / f)
             text = (XI / CHAPTERS[int(ch)][0] / f'{CHAPTERS[int(ch)][0]}-v51.md').read_text(encoding='utf-8')
             xi_title = re.search(rf'^## {re.escape(xsec)} (.+)$', text, re.M).group(1)
             m = re.search(re.escape(f) + r'\)\{width=([\d.]+)in\}', text)
