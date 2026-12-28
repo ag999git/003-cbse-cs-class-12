@@ -47,7 +47,16 @@ def new_words():
 def glossary_and_cards():
     words = sorted(new_words(), key=lambda w: w[0].replace('`', '').lower())
     ok(len(words) >= 25, len(words))
-    rows = [[f'**{t}**' + (f' ({e})' if e else ''), m, n] for t, e, m, n in words]
+    # K1-2e (Anurag, 28 Dec 2026): the other names the Class XI book gives; no paper uses them, so online only
+    also = {'implicit conversion': 'coercion', 'explicit conversion': 'type casting', 'logical error': 'semantic error',
+            'block': 'suite'}
+    keys = {t.strip('`').lower() for t, _, _, _ in words}
+    ok(set(also) <= keys, set(also) - keys)
+    rows = [[f'**{t}**' + (f' ({e})' if e else ''),
+             m + (f' The Class XI book also calls it a *{also[t.strip("`").lower()]}*.'
+                  if also.get(t.strip('`').lower()) in ('semantic error', 'suite') else
+                  f' The Class XI book also calls it *{also[t.strip("`").lower()]}*.'
+                  if t.strip('`').lower() in also else ''), n] for t, e, m, n in words]
     md = ('# Chapter 1: Python revision 1: glossary\n\n*Chapter 1 · Practise and revise. Every word of the "New words" '
           f'lists of the chapter, {len(words)} in all, in alphabetical order, with the section that teaches it.*\n\n')
     write('glossary.md', md + table(['Word', 'Meaning', 'Section'], rows, 'llc'))
