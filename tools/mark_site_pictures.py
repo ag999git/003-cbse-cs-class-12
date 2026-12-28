@@ -26,7 +26,7 @@ KEEP = ROOT / 'clean-images'
 FOLDERS = ['ch01', 'ch03', 'class-xi', 'get-started']
 # which pictures of each folder are ours to mark; get-started: only the five drawn flowcharts and their grey copies
 # (Anurag, 28 Dec 2026: "yes please"); its screenshots of installers and other programs are not marked
-WHICH = {'get-started': 'gs-flow-*'}
+WHICH = {'get-started': ['gs-flow-*', 'where-code-runs.png']}   # + where-code-runs (Anurag, 28 Dec: "yes, mark where-code-runs")
 EXIF_ARTIST, EXIF_COPYRIGHT = 0x013B, 0x8298
 JPG_COPYRIGHT = '(c) ' + OWNER          # EXIF text is ASCII only: the sign would become '?'
 checks = 0
@@ -36,6 +36,10 @@ def ok(cond, what):
     global checks
     assert cond, what
     checks += 1
+
+
+def pictures(f):
+    return sorted({p for pat in WHICH.get(f, ['*']) for p in (IMG / f).glob(pat)})
 
 
 def is_marked(p):
@@ -75,7 +79,7 @@ def main():
     for f in FOLDERS:
         keep = KEEP / f
         keep.mkdir(parents=True, exist_ok=True)
-        for p in sorted((IMG / f).glob(WHICH.get(f, '*'))):
+        for p in pictures(f):
             if p.suffix.lower() not in ('.png', '.jpg', '.jpeg'):
                 continue
             if is_marked(p):
@@ -97,7 +101,7 @@ def main():
             except PermissionError:                   # OneDrive may hold the empty folder; git never commits it
                 pass
     for f in FOLDERS:
-        for p in (IMG / f).glob(WHICH.get(f, '*')):
+        for p in pictures(f):
             if p.suffix.lower() in ('.png', '.jpg', '.jpeg'):
                 ok(is_marked(p), ('unmarked', p))
         ok(not (IMG / f / 'clean').exists() or not any((IMG / f / 'clean').iterdir()), f)
