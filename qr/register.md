@@ -33,5 +33,10 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0309 | Online | More on 3.10 | 3.10 | **Online for 3.10.** | unit-1/003-ch03-functions/more-3-10-modules.md |
 | 0310 | Online | More on 3.11 | 3.11 | **Online for 3.11.** | unit-1/003-ch03-functions/more-3-11-programs.md |
 | 0311 | Practice | Program flowcharts | Questions | **Flowcharts online.** | unit-1/003-ch03-functions/practice-flowcharts-of-the-programs.md |
+| 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
+| 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
+| 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |
+| 1004 | Online | More on 10.4 | 10.4 | **Online for 10.4.** | unit-3/010-ch10-database-concepts/more-10-4-when-the-table-changes.md |
+| 1005 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/010-ch10-database-concepts/questions/index.md |
 
 Retired: none.
