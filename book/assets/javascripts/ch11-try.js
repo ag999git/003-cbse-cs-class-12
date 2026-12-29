@@ -1,4 +1,5 @@
-/* Chapter 11 "Try a SELECT query" (29 Dec 2026): the box, the examples and the answer. The work is done by ch11-select.js. */
+/* Chapter 11 "Try a SELECT query" (29 Dec 2026): the box, the examples and the answer. The work is done by ch11-select.js.
+   Also used by Chapter 12: data-level="12" and data-start (the first query in the box). */
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   var box = document.getElementById("c11-try"); if (!box) { return; }
@@ -6,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) { e.className = cls; } if (text !== undefined) { e.textContent = text; } return e; }
   box.textContent = "";
   var ta = el("textarea"), run = el("button", "", "Run (Ctrl+Enter)"), clear = el("button", "light", "Clear"), say = el("p", "c11say", "Loading \u2026"), out = el("pre", "c11out");
-  ta.value = "SELECT PName, Price FROM PRODUCT\nWHERE Price < 700;"; ta.spellcheck = false; ta.setAttribute("aria-label", "Your query"); ta.setAttribute("autocapitalize", "off"); ta.setAttribute("autocomplete", "off");
+  ta.value = box.dataset.start || "SELECT PName, Price FROM PRODUCT\nWHERE Price < 700;"; ta.spellcheck = false; ta.setAttribute("aria-label", "Your query"); ta.setAttribute("autocapitalize", "off"); ta.setAttribute("autocomplete", "off");
   run.type = clear.type = "button"; run.disabled = true; out.hidden = true; say.setAttribute("aria-live", "polite"); out.tabIndex = 0;
   [ta, run, clear, say, out].forEach(function (x) { box.appendChild(x); });
   var ask = null;
@@ -28,6 +29,6 @@ document.addEventListener("DOMContentLoaded", function () {
     b.addEventListener("click", function () { ta.value = b.dataset.q; go(); box.scrollIntoView({ block: "center" }); });
   });
   initSqlJs({ locateFile: function (f) { return base + "sqljs/" + f; } }).then(function (SQL) {
-    ask = window.Ch11Select.open(SQL, data); run.disabled = false; say.textContent = "Ready. Press Run."; if (/[?&]run/.test(location.search)) { go(); }
+    ask = window.Ch11Select.open(SQL, data, +box.dataset.level || 11); run.disabled = false; say.textContent = "Ready. Press Run."; if (/[?&]run/.test(location.search)) { go(); }
   }).catch(function () { say.textContent = "The page could not load its database program. Check the internet connection and load the page again."; });
 });
