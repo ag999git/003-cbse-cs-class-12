@@ -66,5 +66,13 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 1110 | Online | More on 11.10 | 11.10 | **Online for 11.10.** | unit-3/020-ch11-sql-1/more-11-10-order-by.md |
 | 1111 | Online | More on 11.11 | 11.11 | **Online for 11.11.** | unit-3/020-ch11-sql-1/more-11-11-update-and-delete.md |
 | 1112 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/020-ch11-sql-1/questions/index.md |
+| 1201 | Online | More on 12.1 | 12.1 | **Online for 12.1.** | unit-3/030-ch12-sql-2/more-12-1-aggregate-functions.md |
+| 1202 | Online | More on 12.2 | 12.2 | **Online for 12.2.** | unit-3/030-ch12-sql-2/more-12-2-group-by.md |
+| 1203 | Online | More on 12.3 | 12.3 | **Online for 12.3.** | unit-3/030-ch12-sql-2/more-12-3-having.md |
+| 1204 | Online | More on 12.4 | 12.4 | **Online for 12.4.** | unit-3/030-ch12-sql-2/more-12-4-cartesian-product.md |
+| 1205 | Online | More on 12.5 | 12.5 | **Online for 12.5.** | unit-3/030-ch12-sql-2/more-12-5-equi-join.md |
+| 1206 | Online | More on 12.6 | 12.6 | **Online for 12.6.** | unit-3/030-ch12-sql-2/more-12-6-natural-join.md |
+| 1207 | Online | More on 12.7 | 12.7 | **Online for 12.7.** | unit-3/030-ch12-sql-2/more-12-7-two-tables.md |
+| 1208 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/030-ch12-sql-2/index.md#practise-and-revise |
 
 Retired: none.

@@ -26,7 +26,7 @@ def register():
 
 def redirects(rows):
     for r in rows:
-        assert (ROOT / 'book' / r['target']).exists(), f"{r['id']}: target page missing: {r['target']}"
+        assert (ROOT / 'book' / r['target'].split('#')[0]).exists(), f"{r['id']}: target page missing: {r['target']}"
     block = '  - redirects:\n      redirect_maps:\n' + ''.join(f"        'q/{r['id']}.md': '{r['target']}'\n" for r in rows)
     # 28 Nov: pages that moved (qr/moved.md: | old page | new page |) keep their old address working
     moved = ROOT / 'qr' / 'moved.md'
