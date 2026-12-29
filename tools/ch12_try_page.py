@@ -112,6 +112,15 @@ def index_page():
     have = {p.relative_to(D).as_posix() for p in D.rglob('*.md')} - {'index.md'}
     have = {f for f in have if not f.startswith('questions/')} | ({'questions/index.md'} & have)
     ok(have == {f for _, f, _ in SEC} | {f for f, _ in more} | {'try-groups-and-joins.md'}, have)
+    if len(more) == 4:                                        # the promise at the end of the chapter
+        end = MD.split('**Practise and revise online:**')[1].split('\n')[0]
+        for w in ('more questions with answers, sorted by type', 'five sets of queries on two tables for your report file', 'a one-page summary', 'flashcards'):
+            ok(w in end, w)
+        qs = [(p.name, p.read_text(encoding='utf-8')) for p in sorted((D / 'questions').glob('0*.md'))]
+        ok(len(qs) == 8 and sum(len(re.findall(r'^\*\*Q\d+\.\*\*', x, re.M)) for _, x in qs) == 60 == sum(x.count('??? success "Answer"') for _, x in qs), [n for n, _ in qs])
+        sets = (D / 'report-file-sets.md').read_text(encoding='utf-8')
+        ok(len(re.findall(r'^## Set ', sets, re.M)) == 5 and sets.count('??? success "Answer"') == 40)
+        ok((D / 'flashcards.md').read_text(encoding='utf-8').count('class="fc"') == 25)
     for p in D.rglob('*.md'):
         x = p.read_text(encoding='utf-8')
         ok(not re.search(r'O12-|Q12-\d|\bB2[456]s?-Q|\bS2[4567]-Q|LIMIT|LEFT JOIN|UNION|GROUP_CONCAT', x) and Path.home().name.lower() not in x.lower(), p.name)

@@ -1,0 +1,25 @@
+Show the highest price in PRODUCT,SELECT MAX(Price) FROM PRODUCT; (12.1)
+How many rows has CUSTOMER?,SELECT COUNT(*) FROM CUSTOMER; (12.1)
+How many customers have given an e-mail address?,SELECT COUNT(Email) FROM CUSTOMER; (12.1)
+In how many different cities do the customers live?,SELECT COUNT(DISTINCT City) FROM CUSTOMER; (12.1)
+Show the number of products in each category,"SELECT Category, COUNT(*) FROM PRODUCT GROUP BY Category; (12.2)"
+Show how many pieces of each product code were ordered,"SELECT PCode, SUM(Qty) FROM ORDERS GROUP BY PCode; (12.2)"
+Keep only the groups with more than one row,HAVING COUNT(*) > 1 (12.3)
+The order of the six clauses,"SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY (12.3)"
+Show the cartesian product of CUSTOMER and ORDERS,"SELECT * FROM CUSTOMER, ORDERS; (12.4)"
+The size of a cartesian product,"Rows are multiplied, columns are added (12.4)"
+The join condition for CUSTOMER and ORDERS,WHERE CUSTOMER.CustID = ORDERS.CustID (12.5)
+"The same join, with the short names C and O","FROM CUSTOMER C, ORDERS O WHERE C.CustID = O.CustID (12.5)"
+"The same join, written with JOIN",FROM CUSTOMER C JOIN ORDERS O ON C.CustID = O.CustID (12.5)
+The natural join of CUSTOMER and ORDERS,FROM CUSTOMER NATURAL JOIN ORDERS (12.6)
+How often does SELECT * show the common column?,Equi-join: twice. Natural join: once (12.6)
+Function,a ready-made piece of work with a name; you give it values in brackets (12.1)
+Aggregate function,a function that takes the values of many rows and gives one answer (12.1)
+Group,the rows that have the same value in a column (12.2)
+GROUP BY,"makes the groups, so that a function gives one answer for each of them (12.2)"
+HAVING,keeps the groups for which its condition is true (12.3)
+Condition on a group,"a test of the whole group, such as COUNT(*) > 1 (12.3)"
+Cartesian product of two tables,every row of the first table joined to every row of the second (12.4)
+Join,a query that puts together rows of two tables (12.4)
+Join condition,the condition that finds the pairs which belong together (12.5)
+Equi-join,a join whose condition says that two columns are equal (12.5)

@@ -1,1 +1,16 @@
 title: "Chapter 12: SQL 2, aggregates, grouping and joins"
+nav:
+    - index.md
+    - more-12-1-aggregate-functions.md
+    - more-12-2-group-by.md
+    - more-12-3-having.md
+    - more-12-4-cartesian-product.md
+    - more-12-5-equi-join.md
+    - more-12-6-natural-join.md
+    - more-12-7-two-tables.md
+    - try-groups-and-joins.md
+    - report-file-sets.md
+    - revise-one-page-summary.md
+    - flashcards.md
+    - questions
+    - ...

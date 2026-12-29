@@ -23,6 +23,15 @@ Every page here is for the examination; there is nothing beyond the syllabus. **
 | [Try a query with groups and joins](try-groups-and-joins.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | 12.1 to 12.7 |
 | [See every pair of two tables](more-12-4-cartesian-product.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | 12.4 and 12.5 |
 
+## Practise and revise
+
+| Online page | Tag | In the book |
+| --- | --- | --- |
+| [60 questions with answers, by type](questions/index.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [Five sets on two tables for the report file](report-file-sets.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [One-page summary](revise-one-page-summary.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [Flashcards](flashcards.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+
 ## What to read when
 
 - **After a section of the book:** its page here. Write your answer first, then open ours.
