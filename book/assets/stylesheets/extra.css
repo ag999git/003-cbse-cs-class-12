@@ -378,3 +378,22 @@ table.c1tr-tab input { width: 5.5rem; font-family: var(--md-code-font-family); f
 table.c1tr-tab input.ok { background: #E2EFDA; color: #262626; border-color: #548235; }
 table.c1tr-tab input.bad { background: #F8D7DA; color: #262626; border-color: #b00020; }
 table.c1tr-tab td, table.c1tr-tab th { padding: .15rem .3rem; }
+
+/* Chapter 4 Exception handling (28 Dec 2026): See it, which blocks run. The line that threw in red; the path
+   pictures shown one at a time. Fixed fills keep dark text, so both modes stay readable. */
+.md-typeset table.ch03-prog tr.c04-throw td { background: #F4B6B6; color: #262626; }
+.md-typeset table.ch03-prog tr.c04-throw td code { background: transparent; color: #262626; }
+.c04-pic { display: none; }
+.c04-stepno { display: inline-block; min-width: 1.4em; padding: 0 .3em; border-radius: 1em; background: #C55A11;
+  color: #fff; font-weight: bold; text-align: center; font-size: .75rem; }
+.md-typeset table.c04-blocks { display: table; border-collapse: collapse; font-size: .78rem; margin: .3em 0; }
+.md-typeset table.c04-blocks th, .md-typeset table.c04-blocks td { border: 1px solid #bbb; padding: .15em .6em;
+  text-align: center; }
+.md-typeset table.c04-blocks th { background: #FBE5D6; color: #262626; }
+[data-md-color-scheme="slate"] .md-typeset table.c04-blocks th { background: #5a2a0a; color: #fff; }
+.md-typeset table.c04-blocks th code { white-space: nowrap; }
+.md-typeset table.c04-blocks td code { white-space: nowrap; }
+
+/* T4-1 (Anurag, 28 Dec 2026): code in a table cell breaks only at a space, never inside a name ("ZeroDivisionE|rror"); a
+   table too wide for the page scrolls sideways, as Material already lets it. */
+.md-typeset table:not([class]) td code, .md-typeset table:not([class]) th code { word-break: normal; overflow-wrap: normal; }

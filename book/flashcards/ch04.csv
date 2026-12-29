@@ -1,0 +1,22 @@
+Catch (handle) an exception,"receive a thrown exception in an except block and do something sensible, so that the program goes on. (4.1)"
+else block,the lines that run only when no line of the try block failed. (4.5)
+EOFError,"raised when input() finds the end of the input, with nothing to read (4.2)"
+except block,the lines that run when the try block throws the exception named after except. (4.3)
+Exception,a run-time error: Python's signal that a line could not be carried out. (4.1)
+Exception handling,writing the code that catches the exceptions a program can meet. (4.1)
+FileNotFoundError,raised when a file that is opened for reading is not there (a kind of OSError) (4.2)
+finally block,"the lines that run at the end of the try statement in every case: with an error, without one, when no except matches it, and even after return. (4.5)"
+ImportError,"raised when a module, or a name in it, cannot be imported (4.2)"
+IndentationError,raised when a block is not indented as it should be (a kind of SyntaxError) (4.2)
+IndexError,"raised when a position is outside a list, tuple or string (4.2)"
+IOError,raised when a file cannot be read or written; Python 3 calls it OSError (4.2)
+KeyboardInterrupt,raised when the user stops a running program with Ctrl+C (4.2)
+KeyError,raised when a key is not in a dictionary (4.2)
+NameError,"raised when a name has no value yet, or is misspelt (4.2)"
+OverflowError,"raised when a decimal result is too large to be stored (a whole number never is: 2  10000, 3011 digits, is printed in full) (4.2)"
+SyntaxError,raised when the code breaks a rule of Python (4.2)
+Throw (raise) an exception,what Python does at a line that fails: it stops the line and sends out an exception that names what went wrong. (4.1)
+try block,"the lines that may throw an exception, written under try:. (4.3)"
+TypeError,raised when a value of the wrong type is used (4.2)
+ValueError,"raised when the type is right, but the value is not (4.2)"
+ZeroDivisionError,"raised when a number is divided by 0 (with /, // or %) (4.2)"

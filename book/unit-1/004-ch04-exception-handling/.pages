@@ -1,0 +1,18 @@
+title: "Chapter 4: Exception handling"
+nav:
+    - index.md
+    - more-4-1-when-a-program-stops.md
+    - more-4-2-built-in-exceptions.md
+    - more-4-3-try-and-except.md
+    - more-4-4-more-than-one-except.md
+    - more-4-5-else-and-finally.md
+    - see-it-which-blocks-run.md
+    - more-4-6-putting-it-together.md
+    - revise-one-page-summary.md
+    - revise-exam-bytes.md
+    - practice-trace-it-yourself.md
+    - practice-colab-notebook.md
+    - flashcards.md
+    - glossary.md
+    - questions
+    - ...

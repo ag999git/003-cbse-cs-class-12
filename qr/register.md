@@ -33,6 +33,13 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0309 | Online | More on 3.10 | 3.10 | **Online for 3.10.** | unit-1/003-ch03-functions/more-3-10-modules.md |
 | 0310 | Online | More on 3.11 | 3.11 | **Online for 3.11.** | unit-1/003-ch03-functions/more-3-11-programs.md |
 | 0311 | Practice | Program flowcharts | Questions | **Flowcharts online.** | unit-1/003-ch03-functions/practice-flowcharts-of-the-programs.md |
+| 0401 | Online | More on 4.1 | 4.1 | **Online for 4.1.** | unit-1/004-ch04-exception-handling/more-4-1-when-a-program-stops.md |
+| 0402 | Online | More on 4.2 | 4.2 | **Online for 4.2.** | unit-1/004-ch04-exception-handling/more-4-2-built-in-exceptions.md |
+| 0403 | Online | More on 4.3 | 4.3 | **Online for 4.3.** | unit-1/004-ch04-exception-handling/more-4-3-try-and-except.md |
+| 0404 | Online | More on 4.4 | 4.4 | **Online for 4.4.** | unit-1/004-ch04-exception-handling/more-4-4-more-than-one-except.md |
+| 0405 | Online | More on 4.5 | 4.5 | **Online for 4.5.** | unit-1/004-ch04-exception-handling/more-4-5-else-and-finally.md |
+| 0406 | Online | More on 4.6 | 4.6 | **Online for 4.6.** | unit-1/004-ch04-exception-handling/more-4-6-putting-it-together.md |
+| 0407 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/004-ch04-exception-handling/questions/index.md |
 | 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
 | 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |

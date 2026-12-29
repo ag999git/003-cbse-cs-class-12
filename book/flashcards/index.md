@@ -7,4 +7,5 @@ The flashcards of every chapter, as files for Anki or Quizlet: one card a line, 
 | [ch01.csv](ch01.csv) | Chapter 1 |
 | [ch02.csv](ch02.csv) | Chapter 2 |
 | [ch03.csv](ch03.csv) | Chapter 3 |
+| [ch04.csv](ch04.csv) | Chapter 4 |
 | [ch10.csv](ch10.csv) | Chapter 10 |
