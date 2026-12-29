@@ -1,0 +1,20 @@
+title: "Chapter 11: SQL 1, commands and simple queries"
+nav:
+    - index.md
+    - more-11-1-sql-and-mysql.md
+    - more-11-2-data-types-and-constraints.md
+    - more-11-3-database-commands.md
+    - more-11-4-table-commands.md
+    - more-11-5-insert.md
+    - more-11-6-select.md
+    - more-11-7-where.md
+    - more-11-8-in-between-like.md
+    - more-11-9-null.md
+    - more-11-10-order-by.md
+    - more-11-11-update-and-delete.md
+    - try-a-select-query.md
+    - report-file-sets.md
+    - revise-one-page-summary.md
+    - flashcards.md
+    - questions
+    - ...

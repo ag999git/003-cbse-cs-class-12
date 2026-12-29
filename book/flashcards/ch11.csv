@@ -1,0 +1,43 @@
+Make a database School,CREATE DATABASE School; (11.3)
+See the names of all the databases,SHOW DATABASES; (11.3)
+Go into the database School,USE School; (11.3)
+Remove the database School,DROP DATABASE School; (11.3)
+"Make a table STUDENT: RollNo a whole number and the key, SName up to 20 characters","CREATE TABLE STUDENT (RollNo INT PRIMARY KEY, SName VARCHAR(20)); (11.4)"
+See the names of all the tables,SHOW TABLES; (11.4)
+See the columns of STUDENT,DESCRIBE STUDENT; (11.4)
+Add a column DOB for a date to STUDENT,ALTER TABLE STUDENT ADD DOB DATE; (11.4)
+Make the column SName hold up to 40 characters,ALTER TABLE STUDENT MODIFY SName VARCHAR(40); (11.4)
+Take the column DOB out of STUDENT,ALTER TABLE STUDENT DROP DOB; (11.4)
+Take the primary key away from STUDENT,ALTER TABLE STUDENT DROP PRIMARY KEY; (11.4)
+Make RollNo the primary key of STUDENT,ALTER TABLE STUDENT ADD PRIMARY KEY (RollNo); (11.4)
+"Add the student 12, Grace","INSERT INTO STUDENT VALUES (12, 'Grace'); (11.5)"
+Add only the roll number 13,INSERT INTO STUDENT (RollNo) VALUES (13); (11.5)
+Show everything in PRODUCT,SELECT * FROM PRODUCT; (11.6)
+"Show the half price of every product, with the heading Half",SELECT Price / 2 AS Half FROM PRODUCT; (11.6)
+Show each category only once,SELECT DISTINCT Category FROM PRODUCT; (11.6)
+Show the names of the products above ₹1000,SELECT PName FROM PRODUCT WHERE Price > 1000; (11.7)
+"The condition: size L or XL, as a list","WHERE Size IN ('L', 'XL') (11.8)"
+"The condition: price from 500 to 900, both included",WHERE Price BETWEEN 500 AND 900 (11.8)
+The condition: the name begins with S,WHERE PName LIKE 'S%' (11.8)
+The condition: the name has exactly four letters,WHERE PName LIKE '____' (11.8)
+The condition: the price is missing,WHERE Price IS NULL (11.9)
+The condition: the price is there,WHERE Price IS NOT NULL (11.9)
+"Show the products, the dearest first",SELECT * FROM PRODUCT ORDER BY Price DESC; (11.10)
+Change the name of student 12 to Heidi,UPDATE STUDENT SET SName = 'Heidi' WHERE RollNo = 12; (11.11)
+Remove student 13,DELETE FROM STUDENT WHERE RollNo = 13; (11.11)
+"Remove all the rows of STUDENT, keep the table",DELETE FROM STUDENT; (11.11)
+Remove the table STUDENT,DROP TABLE STUDENT; (11.4)
+SQL (Structured Query Language),"the language used to make a database, change its data and ask it questions (11.1)"
+Query,a question put to the database in SQL (11.1)
+Client,a program that sends requests to a server (11.1)
+Server,a program that answers requests (11.1)
+DDL (Data Definition Language),the commands that make or change the design of a table (11.1)
+DML (Data Manipulation Language),the commands that work with the data in it (11.1)
+Data type,"the kind of value a column can hold, such as a whole number or a date (11.2)"
+Constraint,"a rule for the values of a column, which the DBMS checks for every row (11.2)"
+Clause,"a part of a statement that begins with its own word, such as FROM or WHERE (11.6)"
+Alias,"another name for a column, used only in the result (11.6)"
+IN,tests whether a value is one of the values in a list (11.8)
+BETWEEN,tests whether a value lies in a range. Both ends of the range are included (11.8)
+LIKE,tests whether a text fits a pattern (11.8)
+Wildcard,a sign in a pattern that stands for other characters: % or _ (11.8)

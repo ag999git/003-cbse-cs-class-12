@@ -9,6 +9,7 @@ Every page gets its group from its file name, at build time, so no page generato
 The hook (1) sets the page status that Material shows beside the page name in the menu, (2) puts the tag or banner
 under the page title, (3) groups the sometimes-asked and further-study pages at the end of each chapter's menu.
 A page can override its group with front matter:  syllabus: further   (or syllabus, sometimes, setup, none).
+A page can give its own sentence for the banner:  syllabus_note: "..."   (29 Dec 2026, the MySQL guide).
 """
 import re
 
@@ -54,8 +55,9 @@ def page_group(page):
     return group_of(page.file.src_uri)
 
 
-def banner(g):
-    long = f'<span class="syl-long">{LONG[g]}</span>' if LONG[g] else ""
+def banner(g, note=None):
+    note = note or LONG[g]
+    long = f'<span class="syl-long">{note}</span>' if note else ""
     return (f'<div class="syl-banner syl-banner--{g}"><span class="syl-ico"></span>'
             f'<b class="syl-short">{SHORT[g]}</b>{long}</div>')
 
@@ -68,9 +70,9 @@ def on_page_markdown(markdown, page, config, files, **kw):
     page.meta["status"] = g
     m = re.search(r"^# .*$", markdown, flags=re.M)
     if not m:  # no title line: the banner goes first
-        return banner(g) + "\n\n" + markdown
+        return banner(g, page.meta.get("syllabus_note")) + "\n\n" + markdown
     # after the title: the page's first line must stay its "# title" (the menu takes the page name from it)
-    return markdown[:m.end()] + "\n\n" + banner(g) + "\n\n" + markdown[m.end():]
+    return markdown[:m.end()] + "\n\n" + banner(g, page.meta.get("syllabus_note")) + "\n\n" + markdown[m.end():]
 
 
 def _regroup(section):

@@ -8,3 +8,9 @@ nav:
     - jupyter.md
     - where-does-my-code-run.md
     - when-things-go-wrong.md
+    - where-will-i-type-sql.md
+    - install-mysql.md
+    - mysql-first-ten-minutes.md
+    - install-mysql-workbench.md
+    - mysql-workbench.md
+    - mysql-when-things-go-wrong.md
