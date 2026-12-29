@@ -417,3 +417,18 @@ table.c1tr-tab td, table.c1tr-tab th { padding: .15rem .3rem; }
 .c11box pre.c11out.error { white-space: pre-wrap; }
 .c11box pre.c11out[hidden] { display: none; }
 #c11-like input { width: 7.5rem; }
+
+/* Chapter 5 See it pages (29 Dec 2026, online plan O5-3): the strip of Stock.txt, one box a character, the byte where
+   each starts under it, the pointer as an orange bar before the box it stands at; the six path pictures of Figure 5.3 */
+.c05-pic { display: none; }
+.c05-strip { font-family: var(--md-code-font-family); font-size: .75rem; line-height: 1; margin: .6em 0; }
+.c05-cell { display: inline-block; text-align: center; min-width: 1.7em; margin: 0 1px 6px 0;
+  border: 1px solid #F8CBAD; border-left: 3px solid transparent; vertical-align: top; }
+.c05-ch { display: block; padding: .3em .15em; background: #FBE5D6; color: #262626; }
+.c05-byte { display: block; padding: .2em .1em; font-size: .6rem; color: #7F7F7F; }
+.c05-cell.c05-here { border-left-color: #C55A11; }
+.c05-cell.c05-here .c05-byte { color: #C55A11; font-weight: bold; }
+.c05-end .c05-ch { background: transparent; font-style: italic; }
+[data-md-color-scheme="slate"] .c05-ch { background: #3a2a20; color: #eee; }
+[data-md-color-scheme="slate"] .c05-byte { color: #bbb; }
+[data-md-color-scheme="slate"] .c05-end .c05-ch { background: transparent; }

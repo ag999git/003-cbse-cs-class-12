@@ -40,6 +40,15 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0405 | Online | More on 4.5 | 4.5 | **Online for 4.5.** | unit-1/004-ch04-exception-handling/more-4-5-else-and-finally.md |
 | 0406 | Online | More on 4.6 | 4.6 | **Online for 4.6.** | unit-1/004-ch04-exception-handling/more-4-6-putting-it-together.md |
 | 0407 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/004-ch04-exception-handling/questions/index.md |
+| 0501 | Online | More on 5.1 | 5.1 | **Online for 5.1.** | unit-1/005-ch05-text-files/more-5-1-why-files.md |
+| 0502 | Online | More on 5.2 | 5.2 | **Online for 5.2.** | unit-1/005-ch05-text-files/more-5-2-paths.md |
+| 0503 | Online | More on 5.3 | 5.3 | **Online for 5.3.** | unit-1/005-ch05-text-files/more-5-3-opening-and-closing.md |
+| 0504 | Online | More on 5.4 | 5.4 | **Online for 5.4.** | unit-1/005-ch05-text-files/more-5-4-the-six-modes.md |
+| 0505 | Online | More on 5.5 | 5.5 | **Online for 5.5.** | unit-1/005-ch05-text-files/more-5-5-writing.md |
+| 0506 | Online | More on 5.6 | 5.6 | **Online for 5.6.** | unit-1/005-ch05-text-files/more-5-6-reading.md |
+| 0507 | Online | More on 5.7 | 5.7 | **Online for 5.7.** | unit-1/005-ch05-text-files/more-5-7-seek-and-tell.md |
+| 0508 | Online | More on 5.8 | 5.8 | **Online for 5.8.** | unit-1/005-ch05-text-files/more-5-8-the-text-file-function.md |
+| 0509 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/005-ch05-text-files/questions/index.md |
 | 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
 | 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |

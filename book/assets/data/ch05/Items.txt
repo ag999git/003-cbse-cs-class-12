@@ -1,0 +1,5 @@
+Kurta M 12
+Shirt S 8
+Jeans L 5
+Top XL 7
+Cap S 20

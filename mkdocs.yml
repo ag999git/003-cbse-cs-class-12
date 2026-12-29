@@ -34,6 +34,7 @@ extra_javascript:
   - assets/javascripts/ch01-operator-lab.js
   - assets/javascripts/ch01-trace.js
   - assets/javascripts/ch04-blocks.js
+  - assets/javascripts/ch05-seeit.js
 markdown_extensions:
   - admonition
   - attr_list
@@ -85,6 +86,15 @@ plugins:
         'q/0405.md': 'unit-1/004-ch04-exception-handling/more-4-5-else-and-finally.md'
         'q/0406.md': 'unit-1/004-ch04-exception-handling/more-4-6-putting-it-together.md'
         'q/0407.md': 'unit-1/004-ch04-exception-handling/questions/index.md'
+        'q/0501.md': 'unit-1/005-ch05-text-files/more-5-1-why-files.md'
+        'q/0502.md': 'unit-1/005-ch05-text-files/more-5-2-paths.md'
+        'q/0503.md': 'unit-1/005-ch05-text-files/more-5-3-opening-and-closing.md'
+        'q/0504.md': 'unit-1/005-ch05-text-files/more-5-4-the-six-modes.md'
+        'q/0505.md': 'unit-1/005-ch05-text-files/more-5-5-writing.md'
+        'q/0506.md': 'unit-1/005-ch05-text-files/more-5-6-reading.md'
+        'q/0507.md': 'unit-1/005-ch05-text-files/more-5-7-seek-and-tell.md'
+        'q/0508.md': 'unit-1/005-ch05-text-files/more-5-8-the-text-file-function.md'
+        'q/0509.md': 'unit-1/005-ch05-text-files/questions/index.md'
         'q/1001.md': 'unit-3/010-ch10-database-concepts/more-10-1-why-databases.md'
         'q/1002.md': 'unit-3/010-ch10-database-concepts/more-10-2-relational-model.md'
         'q/1003.md': 'unit-3/010-ch10-database-concepts/more-10-3-keys.md'

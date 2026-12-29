@@ -1,7 +1,8 @@
 /* Chapter 1 "Trace it yourself" (28 Dec 2026; online plan 01-chapters/ch01-python-revision-1/ch01-online-plan-v1.md,
    O1-5). The tables were made by Python when the page was built (tools/ch01_trace.py) and are stored in the page as
    JSON; this script only shows a table with empty cells and compares what is typed with what Python gave.
-   Tested with every button pressed by tools/ch01_page_test.js. */
+   Tested with every button pressed by tools/ch01_page_test.js. 29 Dec 2026: a loop may name its first column
+   (L.head, e.g. 'Turn' in Chapter 5); without it the column is 'Line', as before. */
 (function () {
   'use strict';
   const norm = (s) => String(s).replace(/\s+/g, '').replace(/"/g, "'");
@@ -12,7 +13,7 @@
     same(typed, want) { return norm(typed) === norm(want); },
     tableHtml(L) {
       const n = L.names.length;
-      let h = '<table class="c1tr-tab"><thead><tr><th>Line</th>' + L.names.map((x) => `<th><code>${esc(x)}</code></th>`).join('') +
+      let h = '<table class="c1tr-tab"><thead><tr><th>' + esc(L.head || 'Line') + '</th>' + L.names.map((x) => `<th><code>${esc(x)}</code></th>`).join('') +
         '<th>Printed</th></tr></thead><tbody>';
       L.rows.forEach((r, i) => {
         h += `<tr><td>${r.line}</td>`;

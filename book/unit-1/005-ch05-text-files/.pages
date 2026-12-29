@@ -1,0 +1,22 @@
+title: "Chapter 5: Files and text files"
+nav:
+    - index.md
+    - data-files.md
+    - more-5-1-why-files.md
+    - more-5-2-paths.md
+    - more-5-3-opening-and-closing.md
+    - more-5-4-the-six-modes.md
+    - see-it-which-mode.md
+    - more-5-5-writing.md
+    - more-5-6-reading.md
+    - more-5-7-seek-and-tell.md
+    - see-it-the-file-pointer.md
+    - more-5-8-the-text-file-function.md
+    - revise-one-page-summary.md
+    - revise-exam-bytes.md
+    - practice-trace-it-yourself.md
+    - practice-colab-notebook.md
+    - flashcards.md
+    - glossary.md
+    - questions
+    - ...

@@ -1,0 +1,5 @@
+INFO: App started
+ERROR: Payment failed for order 1042
+WARNING: Low stock of jeans
+ERROR: Address not found
+Error count reset

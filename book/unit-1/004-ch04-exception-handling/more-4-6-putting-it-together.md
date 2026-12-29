@@ -369,6 +369,8 @@ ZeroDivisionError: float division by zero
 
 Chapters 5 and 6 read and write files, and a file brings exceptions of its own: it may not be there, it may hold something the program does not expect, or it may come to an end. Come back to this part when you reach those chapters.
 
+**Now that Chapter 5 is written,** the full programs, with the store's `Stock.txt`, are on its page [Online for 5.3: `try` with files](../005-ch05-text-files/more-5-3-opening-and-closing.md#explained-try-with-files). The short version stays here.
+
 ### A file that is not there
 
 The program of section 4.6, run twice: first with no `prices.txt` in the folder, then with one that holds two lines.

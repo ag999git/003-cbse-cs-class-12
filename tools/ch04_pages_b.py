@@ -348,6 +348,10 @@ def page_46():
     md += ('Chapters 5 and 6 read and write files, and a file brings exceptions of its own: it may not be there, it '
            'may hold something the program does not expect, or it may come to an end. Come back to this part when '
            'you reach those chapters.\n\n')
+    # 29 Dec 2026 (Chapter 5 online plan v1, O5-6): the full programs, with the store's Stock.txt, are on the 5.3 page
+    md += ('**Now that Chapter 5 is written,** the full programs, with the store\'s `Stock.txt`, are on its page '
+           '[Online for 5.3: `try` with files](../005-ch05-text-files/more-5-3-opening-and-closing.md'
+           '#explained-try-with-files). The short version stays here.\n\n')
     miss = block('A missing file')
     s_m = screen_of(miss)[0]
     s_h = screen_of(miss, files={'prices.txt': 'Tee 499\nCap 299\n'})[0]
