@@ -54,5 +54,17 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |
 | 1004 | Online | More on 10.4 | 10.4 | **Online for 10.4.** | unit-3/010-ch10-database-concepts/more-10-4-when-the-table-changes.md |
 | 1005 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/010-ch10-database-concepts/questions/index.md |
+| 1101 | Online | More on 11.1 | 11.1 | **Online for 11.1.** | unit-3/020-ch11-sql-1/more-11-1-sql-and-mysql.md |
+| 1102 | Online | More on 11.2 | 11.2 | **Online for 11.2.** | unit-3/020-ch11-sql-1/more-11-2-data-types-and-constraints.md |
+| 1103 | Online | More on 11.3 | 11.3 | **Online for 11.3.** | unit-3/020-ch11-sql-1/more-11-3-database-commands.md |
+| 1104 | Online | More on 11.4 | 11.4 | **Online for 11.4.** | unit-3/020-ch11-sql-1/more-11-4-table-commands.md |
+| 1105 | Online | More on 11.5 | 11.5 | **Online for 11.5.** | unit-3/020-ch11-sql-1/more-11-5-insert.md |
+| 1106 | Online | More on 11.6 | 11.6 | **Online for 11.6.** | unit-3/020-ch11-sql-1/more-11-6-select.md |
+| 1107 | Online | More on 11.7 | 11.7 | **Online for 11.7.** | unit-3/020-ch11-sql-1/more-11-7-where.md |
+| 1108 | Online | More on 11.8 | 11.8 | **Online for 11.8.** | unit-3/020-ch11-sql-1/more-11-8-in-between-like.md |
+| 1109 | Online | More on 11.9 | 11.9 | **Online for 11.9.** | unit-3/020-ch11-sql-1/more-11-9-null.md |
+| 1110 | Online | More on 11.10 | 11.10 | **Online for 11.10.** | unit-3/020-ch11-sql-1/more-11-10-order-by.md |
+| 1111 | Online | More on 11.11 | 11.11 | **Online for 11.11.** | unit-3/020-ch11-sql-1/more-11-11-update-and-delete.md |
+| 1112 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/020-ch11-sql-1/questions/index.md |
 
 Retired: none.
