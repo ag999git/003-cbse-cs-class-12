@@ -74,5 +74,12 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 1206 | Online | More on 12.6 | 12.6 | **Online for 12.6.** | unit-3/030-ch12-sql-2/more-12-6-natural-join.md |
 | 1207 | Online | More on 12.7 | 12.7 | **Online for 12.7.** | unit-3/030-ch12-sql-2/more-12-7-two-tables.md |
 | 1208 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/030-ch12-sql-2/index.md#practise-and-revise |
+| 1301 | Online | More on 13.1 | 13.1 | **Online for 13.1.** | unit-3/040-ch13-python-with-mysql/more-13-1-python-as-client.md |
+| 1302 | Online | More on 13.2 | 13.2 | **Online for 13.2.** | unit-3/040-ch13-python-with-mysql/more-13-2-connecting.md |
+| 1303 | Online | More on 13.3 | 13.3 | **Online for 13.3.** | unit-3/040-ch13-python-with-mysql/more-13-3-fetching.md |
+| 1304 | Online | More on 13.4 | 13.4 | **Online for 13.4.** | unit-3/040-ch13-python-with-mysql/more-13-4-commit.md |
+| 1305 | Online | More on 13.5 | 13.5 | **Online for 13.5.** | unit-3/040-ch13-python-with-mysql/more-13-5-values-from-the-user.md |
+| 1306 | Online | More on 13.6 | 13.6 | **Online for 13.6.** | unit-3/040-ch13-python-with-mysql/more-13-6-small-application.md |
+| 1307 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/040-ch13-python-with-mysql/index.md#practise-and-revise |
 
 Retired: none.
