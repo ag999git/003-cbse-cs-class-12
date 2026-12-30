@@ -35,6 +35,7 @@ extra_javascript:
   - assets/javascripts/ch01-trace.js
   - assets/javascripts/ch04-blocks.js
   - assets/javascripts/ch05-seeit.js
+  - assets/javascripts/ch06-seeit.js
 markdown_extensions:
   - admonition
   - attr_list
@@ -95,6 +96,14 @@ plugins:
         'q/0507.md': 'unit-1/005-ch05-text-files/more-5-7-seek-and-tell.md'
         'q/0508.md': 'unit-1/005-ch05-text-files/more-5-8-the-text-file-function.md'
         'q/0509.md': 'unit-1/005-ch05-text-files/questions/index.md'
+        'q/0601.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-1-binary-files-and-pickle.md'
+        'q/0602.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-2-dump-and-load.md'
+        'q/0603.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-3-create-add-show.md'
+        'q/0604.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-4-search.md'
+        'q/0605.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-5-update.md'
+        'q/0606.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-6-csv-and-writer.md'
+        'q/0607.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-7-csv-reader.md'
+        'q/0608.md': 'unit-1/006-ch06-binary-and-csv-files/questions/index.md'
         'q/1001.md': 'unit-3/010-ch10-database-concepts/more-10-1-why-databases.md'
         'q/1002.md': 'unit-3/010-ch10-database-concepts/more-10-2-relational-model.md'
         'q/1003.md': 'unit-3/010-ch10-database-concepts/more-10-3-keys.md'

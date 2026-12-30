@@ -452,3 +452,23 @@ table.c1tr-tab td, table.c1tr-tab th { padding: .15rem .3rem; }
 .c13two > div { flex: 1 1 15rem; min-width: 0; }
 .c13two pre.c11out { max-height: 15rem; overflow: auto; }
 #c13-windows pre.c11out, #c13-fetch pre.c11out { white-space: pre-wrap; }
+
+/* Chapter 6 See it pages (30 Dec 2026): the binary file drawn to scale, its bytes, and the CSV file read line by line */
+.c06-file { position: relative; font-family: var(--md-code-font-family); font-size: .7rem; white-space: nowrap;
+  margin: .4em 0 .8em; padding-top: 1.4em; overflow-x: auto; }
+.c06-rec { display: inline-block; position: relative; box-sizing: border-box; text-align: center; padding: .55em 0;
+  border: 1px solid #C55A11; color: #262626; overflow: visible; }
+.c06-rec0 { background: #FBE5D6; } .c06-rec1 { background: #F8CBAD; } .c06-rec2 { background: #FDF2EA; }
+.c06-start { position: absolute; left: 0; top: -1.5em; font-size: .6rem; color: #7F7F7F; }
+.c06-endno { position: relative; top: -1.5em; vertical-align: top; font-size: .6rem; color: #7F7F7F; margin-left: -.3em; }
+.c06-ptr { position: absolute; top: 1.1em; bottom: 0; width: 3px; margin-left: -1px; background: #C00000; }
+.c06-bytes { font-family: var(--md-code-font-family); font-size: .62rem; line-height: 1.9; margin: .3em 0 .8em; }
+.c06-b { display: inline-block; width: 1.9em; text-align: center; margin: 0 1px 1px 0; color: #262626; }
+.c06-b.c06-changed { background: #C55A11; color: #fff; font-weight: bold; }
+.c06-err { color: #C00000; font-size: .85rem; }
+.c06-csv { margin: .3em 0 .8em; font-size: .8rem; }
+.c06-line { padding: .05em .4em; color: #7F7F7F; }
+.c06-line.c06-read { color: inherit; background: #FDF2EA; }
+.c06-line.c06-cur { background: #F8CBAD; color: #262626; }
+.md-typeset table.c06-vars { margin: .3em 0; }
+[data-md-color-scheme="slate"] .c06-line.c06-read { background: #3a2a20; }

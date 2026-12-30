@@ -49,6 +49,14 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0507 | Online | More on 5.7 | 5.7 | **Online for 5.7.** | unit-1/005-ch05-text-files/more-5-7-seek-and-tell.md |
 | 0508 | Online | More on 5.8 | 5.8 | **Online for 5.8.** | unit-1/005-ch05-text-files/more-5-8-the-text-file-function.md |
 | 0509 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/005-ch05-text-files/questions/index.md |
+| 0601 | Online | More on 6.1 | 6.1 | **Online for 6.1.** | unit-1/006-ch06-binary-and-csv-files/more-6-1-binary-files-and-pickle.md |
+| 0602 | Online | More on 6.2 | 6.2 | **Online for 6.2.** | unit-1/006-ch06-binary-and-csv-files/more-6-2-dump-and-load.md |
+| 0603 | Online | More on 6.3 | 6.3 | **Online for 6.3.** | unit-1/006-ch06-binary-and-csv-files/more-6-3-create-add-show.md |
+| 0604 | Online | More on 6.4 | 6.4 | **Online for 6.4.** | unit-1/006-ch06-binary-and-csv-files/more-6-4-search.md |
+| 0605 | Online | More on 6.5 | 6.5 | **Online for 6.5.** | unit-1/006-ch06-binary-and-csv-files/more-6-5-update.md |
+| 0606 | Online | More on 6.6 | 6.6 | **Online for 6.6.** | unit-1/006-ch06-binary-and-csv-files/more-6-6-csv-and-writer.md |
+| 0607 | Online | More on 6.7 | 6.7 | **Online for 6.7.** | unit-1/006-ch06-binary-and-csv-files/more-6-7-csv-reader.md |
+| 0608 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/006-ch06-binary-and-csv-files/questions/index.md |
 | 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
 | 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |

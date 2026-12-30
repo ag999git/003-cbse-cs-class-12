@@ -1,0 +1,22 @@
+title: "Chapter 6: Binary files and CSV files"
+nav:
+    - index.md
+    - data-files.md
+    - more-6-1-binary-files-and-pickle.md
+    - more-6-2-dump-and-load.md
+    - more-6-3-create-add-show.md
+    - more-6-4-search.md
+    - more-6-5-update.md
+    - see-it-the-binary-file.md
+    - more-6-6-csv-and-writer.md
+    - more-6-7-csv-reader.md
+    - see-it-the-csv-reader.md
+    - more-6-8-text-binary-or-csv.md
+    - revise-one-page-summary.md
+    - revise-exam-bytes.md
+    - practice-trace-it-yourself.md
+    - practice-colab-notebook.md
+    - flashcards.md
+    - glossary.md
+    - questions
+    - ...

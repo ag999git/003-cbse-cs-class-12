@@ -23,7 +23,7 @@ from watermark_v1 import TEXT, OWNER, mark, verify  # noqa: E402
 
 IMG = ROOT / 'book' / 'assets' / 'images'
 KEEP = ROOT / 'clean-images'
-FOLDERS = ['ch01', 'ch03', 'ch04', 'ch05', 'class-xi', 'get-started']   # ch05: 29 Dec 2026 (Chapter 5 online plan, section 4)
+FOLDERS = ['ch01', 'ch03', 'ch04', 'ch05', 'ch06', 'class-xi', 'get-started']   # ch05: 29 Dec 2026 (Chapter 5 online plan, section 4); ch06: 30 Dec 2026 (Chapter 6 online plan, section 4)
 # which pictures of each folder are ours to mark; get-started: only the five drawn flowcharts and their grey copies
 # (Anurag, 28 Dec 2026: "yes please"); its screenshots of installers and other programs are not marked
 WHICH = {'get-started': ['gs-flow-*', 'where-code-runs.png']}   # + where-code-runs (Anurag, 28 Dec: "yes, mark where-code-runs")
