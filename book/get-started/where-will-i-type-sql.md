@@ -35,6 +35,7 @@ MySQL comes in two parts. First comes the **server**: the program that keeps the
 3. [Install MySQL Workbench](install-mysql-workbench.md): only if you want it
 4. [The window of MySQL Workbench](mysql-workbench.md): what every part is for
 5. [MySQL: when things go wrong](mysql-when-things-go-wrong.md): look up the message you see
+6. [Connect Python to MySQL](connect-python-to-mysql.md): for Chapter 13; not needed before
 
 ---
 

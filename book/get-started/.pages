@@ -14,3 +14,4 @@ nav:
     - install-mysql-workbench.md
     - mysql-workbench.md
     - mysql-when-things-go-wrong.md
+    - connect-python-to-mysql.md

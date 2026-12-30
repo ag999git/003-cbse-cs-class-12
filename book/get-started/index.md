@@ -13,7 +13,7 @@
 
 **Later, if you want more:** [VS Code](vs-code.md) for bigger projects · [Jupyter Notebook](jupyter.md) for notebooks without the internet · [Where does my code run?](where-does-my-code-run.md) · [When things go wrong](when-things-go-wrong.md).
 
-**For Chapters 11 to 13 you need MySQL too:** [Where will I type SQL?](where-will-i-type-sql.md)
+**For Chapters 11 to 13 you need MySQL too:** [Where will I type SQL?](where-will-i-type-sql.md) · **For Chapter 13, join the two:** [Connect Python to MySQL](connect-python-to-mysql.md)
 
 ## Which tool, for what? {#tools}
 
