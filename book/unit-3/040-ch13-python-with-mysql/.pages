@@ -1,1 +1,15 @@
 title: "Chapter 13: Python with MySQL"
+nav:
+    - index.md
+    - make-your-own-database.md
+    - more-13-1-python-as-client.md
+    - more-13-2-connecting.md
+    - more-13-3-fetching.md
+    - more-13-4-commit.md
+    - more-13-5-values-from-the-user.md
+    - more-13-6-small-application.md
+    - report-file-programs.md
+    - revise-one-page-summary.md
+    - flashcards.md
+    - questions
+    - ...

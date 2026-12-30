@@ -1,0 +1,12 @@
+-- The table CONCERT in the database TOWNHALL. All names and numbers are invented.
+DROP DATABASE IF EXISTS TOWNHALL;
+CREATE DATABASE TOWNHALL;
+USE TOWNHALL;
+CREATE TABLE CONCERT (
+  CNo INT PRIMARY KEY,
+  Artist VARCHAR(12),
+  CDate DATE,
+  Tickets INT);
+INSERT INTO CONCERT VALUES
+  (1, 'Grace', '2027-01-16', 250),
+  (2, 'Oscar', '2027-02-06', 180);

@@ -1,0 +1,25 @@
+Step 1: import the connector,import mysql.connector (13.1)
+What do you type to install the connector?,pip install mysql-connector-python (13.1)
+Step 2: connect to the database Store,"con = mysql.connector.connect(host=""localhost"", user=""root"", password=""your_password"", database=""Store"") (13.2)"
+Step 3: make the cursor,cur = con.cursor() (13.2)
+Step 8: end the connection,con.close() (13.2)
+Send the query to MySQL,cur.execute(query) (13.3)
+Bring all the rows,rows = cur.fetchall() (13.3)
+Bring one row,row = cur.fetchone() (13.3)
+No row is left: what do fetchone() and fetchall() give?,"fetchone() gives None; fetchall() gives an empty list, [] (13.3)"
+Make the changes permanent,con.commit() (13.4)
+How many rows did my UPDATE change?,cur.rowcount (13.4)
+Send a query with one %s; the value is in city,"cur.execute(query, (city,)) (13.5)"
+Send a query with one {}; the value is in city,cur.execute(query.format(city)) (13.5)
+Quotes round the mark of a text: with %s? With {}?,With %s never; with {} always (13.5)
+Catch what MySQL refuses,except mysql.connector.Error: (13.6)
+Connector,a module that lets a program in one language work with one kind of database (13.1)
+Cursor,the object that sends your queries to MySQL and brings the rows back (13.1)
+Connection object,what connect() gives back; this book calls it con (13.2)
+localhost,"""this computer"": the place of the server when it runs on your own computer (13.2)"
+Query,"here, the SQL statement, kept in a Python string (13.3)"
+Fetch,to bring the rows that a SELECT has found into your Python program (13.3)
+Commit,to make the changes of a program permanent (13.4)
+con.commit(),"the call that does it. It belongs to the connection, not to the cursor (13.4)"
+Placeholder,a mark in a query that keeps a place for a value (13.5)
+%s,the placeholder of the connector (its other name is format specifier) (13.5)

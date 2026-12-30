@@ -161,6 +161,10 @@ After the message the program ends, because `try` and `except` stand round the w
 4. Change the questions in `input()`, and use `int()` only for number columns.
 5. Test one choice at a time, and look at the table at the `mysql>` prompt after each.
 
+## Programs for your report file {#report-file}
+
+[Four connectivity programs](report-file-programs.md), each with its table, its output and five viva questions.
+
 ---
 
 *Every program on this page was run with Python 3.12 and MySQL 8.4, and every result is what they printed.*

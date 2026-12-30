@@ -41,7 +41,7 @@ for folder, title in UNITS.items():
         order = list(dict.fromkeys(m.split('/')[0] for m in re.findall(r'\]\(([^)#]+\.md)\)', idx)
                                    if (ch / m).exists()))
         put(ch, f'title: "{h1(ch / "index.md")}"\nnav:\n    - index.md\n'
-                + ''.join(f'    - {o}\n' for o in order if o != 'questions') + '    - questions\n    - ...\n'
+                + ''.join(f'    - {o}\n' for o in order if o not in ('questions', '..')) + '    - questions\n    - ...\n'
                 if (ch / 'questions').is_dir() else f'title: "{h1(ch / "index.md")}"\n')
         n += 1
         if (ch / 'questions').is_dir():

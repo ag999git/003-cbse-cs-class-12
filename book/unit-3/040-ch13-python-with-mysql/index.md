@@ -29,6 +29,15 @@ The programs of this chapter run on **your own computer**: a web page cannot rea
 | [Which rows are left? `fetchone()` and `fetchall()`](more-13-3-fetching.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | 13.3 |
 | [Two windows on one table: when does a change appear?](more-13-4-commit.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | 13.4 |
 
+## Practise and revise
+
+| Online page | Tag | In the book |
+| --- | --- | --- |
+| [60 questions with answers, by type](questions/index.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [Four programs for the report file](report-file-programs.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [One-page summary](revise-one-page-summary.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+| [Flashcards](flashcards.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | the whole chapter |
+
 ## What to read when
 
 - **Before the first program:** connect Python to MySQL, then the six mixed-up programs of 13.1.
