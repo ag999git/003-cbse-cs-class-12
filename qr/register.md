@@ -73,6 +73,12 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0808 | Online | More on 8.8 | 8.8 | **Online for 8.8.** | unit-2/010-ch08-networks-1/more-8-8-which-medium.md |
 | 0809 | Online | More on 8.9 | 8.9 | **Online for 8.9.** | unit-2/010-ch08-networks-1/more-8-9-which-device.md |
 | 0810 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-2/010-ch08-networks-1/index.md#practise-and-revise |
+| 0901 | Online | More on 9.1 | 9.1 | **Online for 9.1.** | unit-2/020-ch09-networks-2/more-9-1-pan-lan-man-wan.md |
+| 0902 | Online | More on 9.2 | 9.2 | **Online for 9.2.** | unit-2/020-ch09-networks-2/more-9-2-break-a-cable.md |
+| 0903 | Online | More on 9.3 | 9.3 | **Online for 9.3.** | unit-2/020-ch09-networks-2/more-9-3-which-protocol.md |
+| 0904 | Online | More on 9.4 | 9.4 | **Online for 9.4.** | unit-2/020-ch09-networks-2/more-9-4-take-a-url-apart.md |
+| 0905 | Online | More on 9.5 | 9.5 | **Online for 9.5.** | unit-2/020-ch09-networks-2/more-9-5-six-case-studies.md |
+| 0906 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-2/020-ch09-networks-2/index.md#practise-and-revise |
 | 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
 | 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |
