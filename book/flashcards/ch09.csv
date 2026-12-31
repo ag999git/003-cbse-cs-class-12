@@ -1,0 +1,32 @@
+PAN (personal area network),"joins the devices of one person, within about 10 metres (9.1)"
+LAN (local area network),"joins the devices of one building or campus, up to about 1 km (9.1)"
+MAN (metropolitan area network),"covers a city, up to 30 to 40 km (9.1)"
+WAN (wide area network),"covers a country, several countries or the world (9.1)"
+Topology,the shape in which the devices of a network are connected (9.2)
+Bus,all the devices are joined to one main cable (9.2)
+Backbone,the main cable that carries the data of the whole network (9.2)
+Star,"every device has its own cable to a central device, a switch or a hub (9.2)"
+Tree,"groups of stars, joined to one main cable (9.2)"
+WWW (World Wide Web),"all the web pages of the world, joined by links (9.4)"
+Website,"a group of web pages that belong together, under one domain name (9.4)"
+Web browser,the program that asks for web pages and shows them (9.4)
+Web server,the computer or program that stores web pages and sends them to browsers (9.4)
+Web hosting,"a service that puts a website on the Internet, on its web servers (9.4)"
+URL (Uniform Resource Locator),the unique address of a page or file on the web (9.4)
+Domain name,"the name of a website, such as example.com (9.4)"
+HTML (HyperText Markup Language),the language in which web pages are written (9.4)
+XML (eXtensible Markup Language),a language to store and transport data (9.4)
+HTTP: full form and job?,HyperText Transfer Protocol: brings web pages to the browser (9.3)
+HTTPS: full form and job?,"HyperText Transfer Protocol Secure: brings web pages, but encrypted (9.3)"
+FTP: full form and job?,File Transfer Protocol: copies files between computers (9.3)
+SMTP: full form and job?,Simple Mail Transfer Protocol: sends e-mails (9.3)
+POP3: full form and job?,Post Office Protocol 3: fetches e-mails from the mail server (9.3)
+TCP/IP: full form and job?,"Transmission Control Protocol / Internet Protocol: TCP puts the packets in order, IP finds the address (9.3)"
+PPP: full form and job?,Point-to-Point Protocol: direct connection between two devices (9.3)
+VoIP: full form and job?,Voice over Internet Protocol: calls over the Internet (9.3)
+TELNET: what is its job?,Works on a far-away computer (9.3)
+"Which part of a bus, a star and a tree is the weak point?",Bus: the main cable. Star: the switch. Tree: the main cable (backbone) (9.2)
+What does a DNS server do?,It turns the domain name into the IP address (9.4)
+Which two parts come in every case study?,The block for the server and the cable layout (9.5)
+Which block gets the server?,The one with the most computers. Always write this reason (9.5)
+Where is a repeater needed?,On each line of your drawing that is a copper cable longer than 100 m (9.5)

@@ -537,3 +537,18 @@ svg.c07-graph { display: block; width: 100%; max-width: 32rem; height: auto; bac
 [data-md-color-scheme="slate"] .c07-note { color: #F4B183; }
 [data-md-color-scheme="slate"] .c07-err, [data-md-color-scheme="slate"] .c07-err code { color: #ff8a80; }
 [data-md-color-scheme="slate"] .c07-base { border-top-color: #e0e0e0; }
+
+/* Chapter 9, Computer networks 2 (31 Dec 2026): break a cable, three messages, match the jobs (ch09-net.js) */
+.c09net .wire { stroke: #262626; stroke-width: 3; } .c09net .main { stroke: #1F5FA8; stroke-width: 8; } .c09net .hit { stroke: #fff; stroke-opacity: 0; stroke-width: 26; pointer-events: stroke; }
+.c09part { cursor: pointer; outline: none; } .c09part:hover .wire, .c09part:hover .main, .c09part:focus-visible .wire, .c09part:focus-visible .main { stroke: #B04E0C; } .c09part:hover .node, .c09part:focus-visible .node { stroke: #B04E0C; stroke-width: 4; }
+.c09part.bad .wire, .c09part.bad .main { stroke: #B71C1C; stroke-dasharray: 5 7; } .c09part.bad .node { fill: #fff; stroke: #B71C1C; stroke-dasharray: 5 4; }
+.c09net .pc.off { fill: #D0D0D0; stroke: #6E6E6E; stroke-dasharray: 4 3; } .c09net text.small { font-size: 13px; }
+.c09net .cross { paint-order: stroke; stroke: #fff; stroke-width: 5px; }
+.c09net .go { stroke-width: 4; } .c09net .go.call { stroke: #1F5FA8; } .c09net .go.mail { stroke: #B04E0C; } .c09net .go.web { stroke: #2E7D32; }
+.c09net .head.call, .c09net text.proto.call { fill: #1F5FA8; } .c09net .head.mail, .c09net text.proto.mail { fill: #B04E0C; } .c09net .head.web, .c09net text.proto.web { fill: #2E7D32; } .c09net text.proto { font-weight: bold; }
+.c09three { min-height: 7.5em; } .c09job[hidden], .c09job details[hidden], .c11box p[hidden] { display: none; } .c11box .c08pick button:disabled { cursor: default; }
+.c09net .bad { stroke: none; }
+.c11box label.c09type { display: block; } .c11box .c09type input { width: 100%; } .c09url { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; } .c09u { display: flex; flex-direction: column; padding: .35rem .6rem; border-radius: .3rem; color: #262626; border: 2px solid; max-width: 100%; }
+.c09u code { background: transparent; color: #262626; padding: 0; overflow-wrap: anywhere; font-size: .85rem; } .c09u span { font-size: .7rem; } .c09u.protocol { background: #FFF3C4; border-color: #8A6A00; } .c09u.domain { background: #D6E6F5; border-color: #1F5FA8; } .c09u.path { background: #DDEFDD; border-color: #2E7D32; }
+.c09say { min-height: 5em; } .c09net .maybe { stroke: #8A8A8A; stroke-width: 2; stroke-dasharray: 3 5; } .c09plan .wire { stroke: #1F5FA8; stroke-width: 5; } .c09part:hover .maybe, .c09part:focus-visible .maybe { stroke: #B04E0C; stroke-width: 4; }
+.c09plan .metres { font-size: 14px; paint-order: stroke; stroke: #fff; stroke-width: 6px; } .c09plan .metres.on { font-weight: bold; } .c09plan text { pointer-events: none; } .c09judge { min-height: 8em; }
