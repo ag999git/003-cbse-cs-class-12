@@ -111,5 +111,11 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 1305 | Online | More on 13.5 | 13.5 | **Online for 13.5.** | unit-3/040-ch13-python-with-mysql/more-13-5-values-from-the-user.md |
 | 1306 | Online | More on 13.6 | 13.6 | **Online for 13.6.** | unit-3/040-ch13-python-with-mysql/more-13-6-small-application.md |
 | 1307 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-3/040-ch13-python-with-mysql/index.md#practise-and-revise |
+| 1401 | Online | CBSE's guidelines | 14.1 | **Who conducts the examination.** | practical/014-practical-file/cbse-guidelines.md |
+| 1402 | Online | Practical workbook | 14.2 | **Online for 14.2.** | practical/014-practical-file/index.md |
+| 1403 | Online | File template | 14.4 | **Online for 14.4.** | practical/014-practical-file/file-template.md |
+| 1404 | Practice | Practice slips | 14.5 | **Online for 14.5.** | practical/014-practical-file/practice-slips/index.md |
+| 1501 | Online | The project online | 15.2 | **Online for 15.2.** | practical/015-project-guide/index.md |
+| 1601 | Practice | The viva bank | Chapter 16 | **Online for Chapter 16.** | practical/016-viva-bank/index.md |
 
 Retired: none.

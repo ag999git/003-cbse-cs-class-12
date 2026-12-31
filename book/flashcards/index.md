@@ -17,3 +17,4 @@ The flashcards of every chapter, as files for Anki or Quizlet: one card a line, 
 | [ch11.csv](ch11.csv) | Chapter 11 |
 | [ch12.csv](ch12.csv) | Chapter 12 |
 | [ch13.csv](ch13.csv) | Chapter 13 |
+| [ch16.csv](ch16.csv) | Chapter 16: the viva bank |

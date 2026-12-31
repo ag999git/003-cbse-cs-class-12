@@ -28,6 +28,8 @@ extra:
 extra_css:
   - assets/stylesheets/extra.css
   - assets/stylesheets/syllabus-markers.css
+  - assets/stylesheets/workbook.css
+  - assets/stylesheets/slips.css
 extra_javascript:
   - assets/javascripts/syllabus-markers.js
   - assets/javascripts/ch03-functions.js
@@ -37,6 +39,8 @@ extra_javascript:
   - assets/javascripts/ch05-seeit.js
   - assets/javascripts/ch06-seeit.js
   - assets/javascripts/ch07-seeit.js
+  - assets/javascripts/workbook.js
+  - assets/javascripts/slips.js
 markdown_extensions:
   - admonition
   - attr_list
@@ -159,3 +163,9 @@ plugins:
         'q/1305.md': 'unit-3/040-ch13-python-with-mysql/more-13-5-values-from-the-user.md'
         'q/1306.md': 'unit-3/040-ch13-python-with-mysql/more-13-6-small-application.md'
         'q/1307.md': 'unit-3/040-ch13-python-with-mysql/index.md#practise-and-revise'
+        'q/1401.md': 'practical/014-practical-file/cbse-guidelines.md'
+        'q/1402.md': 'practical/014-practical-file/index.md'
+        'q/1403.md': 'practical/014-practical-file/file-template.md'
+        'q/1404.md': 'practical/014-practical-file/practice-slips/index.md'
+        'q/1501.md': 'practical/015-project-guide/index.md'
+        'q/1601.md': 'practical/016-viva-bank/index.md'

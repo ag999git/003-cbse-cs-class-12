@@ -42,7 +42,10 @@ for folder, title in UNITS.items():
                                    if (ch / m).exists()))
         put(ch, f'title: "{h1(ch / "index.md")}"\nnav:\n    - index.md\n'
                 + ''.join(f'    - {o}\n' for o in order if o not in ('questions', '..')) + '    - questions\n    - ...\n'
-                if (ch / 'questions').is_dir() else f'title: "{h1(ch / "index.md")}"\n')
+                if (ch / 'questions').is_dir() else
+                # 31 Dec 2026: the chapters of Part D have no questions folder; their menu follows their index too
+                f'title: "{h1(ch / "index.md")}"\nnav:\n    - index.md\n' + ''.join(f'    - {o}\n' for o in order)
+                + '    - ...\n' if folder == 'practical' else f'title: "{h1(ch / "index.md")}"\n')
         n += 1
         if (ch / 'questions').is_dir():
             put(ch / 'questions', 'title: "Questions with answers"\n')
