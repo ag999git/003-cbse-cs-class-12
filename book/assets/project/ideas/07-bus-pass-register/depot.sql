@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS depot;
+USE depot;
+CREATE TABLE BUSPASS (PassNo CHAR(5) PRIMARY KEY,
+  Name VARCHAR(15) NOT NULL, RouteNo INT, Kind VARCHAR(8),
+  ValidTill DATE);
+INSERT INTO BUSPASS VALUES
+  ('BP101', 'Anya', 14, 'Student', '2027-03-31'),
+  ('BP102', 'Dev', 21, 'General', '2026-12-31');

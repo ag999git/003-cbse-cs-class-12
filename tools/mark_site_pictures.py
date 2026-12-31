@@ -23,7 +23,7 @@ from watermark_v1 import TEXT, OWNER, mark, verify  # noqa: E402
 
 IMG = ROOT / 'book' / 'assets' / 'images'
 KEEP = ROOT / 'clean-images'
-FOLDERS = ['ch01', 'ch03', 'ch04', 'ch05', 'ch06', 'ch07', 'ch14', 'class-xi', 'get-started']   # ch05: 29 Dec 2026 (Chapter 5 online plan, section 4); ch06: 30 Dec 2026 (Chapter 6 online plan, section 4); ch07: 31 Dec 2026 (Chapter 7 online plan, section 4); ch14: 31 Dec 2026 (Part D online plan, step 5b)
+FOLDERS = ['ch01', 'ch03', 'ch04', 'ch05', 'ch06', 'ch07', 'ch14', 'ch15', 'class-xi', 'get-started']   # ch05: 29 Dec 2026 (Chapter 5 online plan, section 4); ch06: 30 Dec 2026 (Chapter 6 online plan, section 4); ch07: 31 Dec 2026 (Chapter 7 online plan, section 4); ch14: 31 Dec 2026 (Part D online plan, step 5b); ch15: 31 Dec 2026 (Chapter 15 v4, P15-1 and P15-3)
 # which pictures of each folder are ours to mark; get-started: only the five drawn flowcharts and their grey copies
 # (Anurag, 28 Dec 2026: "yes please"); its screenshots of installers and other programs are not marked
 WHICH = {'get-started': ['gs-flow-*', 'where-code-runs.png']}   # + where-code-runs (Anurag, 28 Dec: "yes, mark where-code-runs")
@@ -86,7 +86,8 @@ def main():
                 skipped[f] += 1
                 continue
             if p.suffix.lower() == '.png':
-                mark(p, dpi=300)
+                dpi = round(Image.open(p).info.get('dpi', (300, 300))[0])   # 31 Dec: 600 for Chapter 15's charts
+                mark(p, dpi=dpi)
                 good, why = verify(p)
                 ok(good, (p.name, why))
                 (p.parent / 'clean' / p.name).replace(keep / p.name)

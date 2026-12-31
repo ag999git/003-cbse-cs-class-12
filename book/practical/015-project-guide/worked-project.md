@@ -92,6 +92,26 @@ while True:                                  # the menu
 1002,Jeans,Clothing,1,1499
 ```
 
+## The flowcharts
+
+One flowchart for each part of the program, drawn with the box numbers of the book's other flowcharts. Each one was checked by walking it box by box with the same typed values as the runs below: it prints what the program prints and leaves the same file.
+
+**The menu (the main part of the program).** Boxes 4, 6 and 8 test the choice one after another. After 5, 7 or 9 the line goes back up to box 2, so the menu is shown again; only `3` reaches box 10, where `break` ends the loop.
+
+![Flowchart: The menu (the main part of the program) of invoice.py](../../assets/images/ch15/c15-flow-menu.png){ width="640" }
+
+**`add_line()`.** Three tests guard the file: box 4 the category, boxes 7 and 9 the quantity and the price. A No at any of them ends the function at box 13 without writing; only the path through box 10 adds a row to `Orders.csv`. The grey boxes are the two messages of refusal.
+
+![Flowchart: add_line() of invoice.py](../../assets/images/ch15/c15-flow-add-line.png){ width="420" }
+
+**`lines_of(order)`.** Boxes 6 to 9 are the loop over the rows of the file: a row whose first field is the order number is kept (box 9). With no file at all, box 3 goes to box 11, and box 12 returns the empty list.
+
+![Flowchart: lines_of(order) of invoice.py](../../assets/images/ch15/c15-flow-lines-of.png){ width="420" }
+
+**`invoice()`.** Two loops, one after the other. Boxes 9 to 13 go over the lines of the order, print each one and add its amount to the total of its category. Boxes 16 to 19 go over the categories, add the GST of each and build `to_pay`, printed at box 20.
+
+![Flowchart: invoice() of invoice.py](../../assets/images/ch15/c15-flow-invoice.png){ width="420" }
+
 ## The run of the book
 
 The same eleven entries as section 15.2, one after another:

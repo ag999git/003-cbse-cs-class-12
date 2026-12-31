@@ -1,0 +1,14 @@
+title: "The twelve ideas: a start for each"
+nav:
+    - 01-library-returns.md
+    - 02-canteen-orders.md
+    - 03-report-cards.md
+    - 04-clinic-appointments.md
+    - 05-stock-and-reorder-list.md
+    - 06-quiz-with-a-leaderboard.md
+    - 07-bus-pass-register.md
+    - 08-expense-tracker.md
+    - 09-gym-members.md
+    - 10-room-booking.md
+    - 11-undo-for-notes.md
+    - 12-electricity-bills.md

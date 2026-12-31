@@ -190,6 +190,35 @@ def test_table(rows):
     return t + ''.join(f'| {a} | {b} | {c} |\n' for a, b, c in rows) + '\n'
 
 
+FLOW = ROOT / 'book' / 'assets' / 'images' / 'ch15'
+FLOWS = [  # (picture, what it shows, how to read it); drawn and walked against Python by tools/ch15_flow.py
+    ('c15-flow-menu.png', 'The menu (the main part of the program)', 'Boxes 4, 6 and 8 test the choice one after '
+     'another. After 5, 7 or 9 the line goes back up to box 2, so the menu is shown again; only `3` reaches box 10, '
+     'where `break` ends the loop.', 640),
+    ('c15-flow-add-line.png', '`add_line()`', 'Three tests guard the file: box 4 the category, boxes 7 and 9 the '
+     'quantity and the price. A No at any of them ends the function at box 13 without writing; only the path '
+     'through box 10 adds a row to `Orders.csv`. The grey boxes are the two messages of refusal.', 420),
+    ('c15-flow-lines-of.png', '`lines_of(order)`', 'Boxes 6 to 9 are the loop over the rows of the file: a row whose '
+     'first field is the order number is kept (box 9). With no file at all, box 3 goes to box 11, and box 12 '
+     'returns the empty list.', 420),
+    ('c15-flow-invoice.png', '`invoice()`', 'Two loops, one after the other. Boxes 9 to 13 go over the lines of '
+     'the order, print each one and add its amount to the total of its category. Boxes 16 to 19 go over the '
+     'categories, add the GST of each and build `to_pay`, printed at box 20.', 420),
+]
+
+
+def flowcharts():
+    t = ['## The flowcharts',
+         'One flowchart for each part of the program, drawn with the box numbers of the book\'s other flowcharts. '
+         'Each one was checked by walking it box by box with the same typed values as the runs below: it prints '
+         'what the program prints and leaves the same file.']
+    for name, what, how, width in FLOWS:
+        ok((FLOW / name).exists(), ('flowchart missing', name))
+        t += [f'**{what}.** {how}',
+              f'![Flowchart: {what.replace("`", "")} of invoice.py](../../assets/images/ch15/{name}){{ width="{width}" }}']
+    return t
+
+
 def page_csv():
     for ln in CSV_PROGRAM.split('\n'):
         ok(len(ln) <= 72, ('csv line', ln))
@@ -203,7 +232,7 @@ def page_csv():
          'starts with, [Orders.csv](../../assets/project/Orders.csv){ download="Orders.csv" }. Put both in one '
          'folder and run `invoice.py` (F5 in IDLE).',
          '## The program', box(CSV_PROGRAM, 'python').rstrip(),
-         '## The file at the start', box(ORDERS).rstrip(),
+         '## The file at the start', box(ORDERS).rstrip()] + flowcharts() + [
          '## The run of the book', 'The same eleven entries as section 15.2, one after another:', box(out).rstrip(),
          '`Orders.csv` after the run:', box(after).rstrip(),
          '## Every row of the test table, run on its own',
@@ -500,8 +529,8 @@ def page_ideas(srv):
     t = ['# Twelve ideas for the project',
          '*Chapter 15 · Section 15.3 · Each idea of Table 15.3 of the book, with the data to keep (its file or table, '
          'with a few rows), the menu, the first two steps of its plan, and the chapters it uses. Every table was '
-         'made in MySQL 8.4 and every file checked by Python 3.12. Take an idea only as a start: change it for a real '
-         'user you have met.*',
+         'made in MySQL 8.4 and every file checked by Python 3.12. Each idea has a page of its own with Steps 1 and 2 '
+         'solved, run and drawn as a flowchart. Take an idea only as a start: change it for a real user you have met.*',
          '| Idea | Kept in | Chapters |\n|---|---|---|\n' + ''.join(
              f'| [{idea[0]}](#{i + 1}-{re.sub(r"[^a-z0-9]+", "-", idea[0].lower()).strip("-")}) | '
              f'{ {"binary": "a binary file", "csv": "a CSV file", "mysql": "MySQL", "text": "a text file", "text+csv": "a text file and a CSV file"}[idea[3]]} | {idea[1]} |\n'
@@ -518,7 +547,11 @@ def page_ideas(srv):
             t += [f'`{data[0]}` holds, one `pickle.dump()` for each:', box('\n'.join(map(repr, data[1])), 'python').rstrip()]
         else:
             t += [f'`{data[0]}`:', box(data[1]).rstrip()]
-        t += [f'**The menu.** {menu}.', f'**Step 1.** {s1}', f'**Step 2.** {s2}', f'**Make it yours.** {more}']
+        start = f'ideas/{i:02d}-{re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")}.md'
+        ok((D / start).exists(), (name, 'its start, made by tools/ch15_ideas.py', start))
+        t += [f'**The menu.** {menu}.', f'**Step 1.** {s1}', f'**Step 2.** {s2}', f'**Make it yours.** {more}',
+              f'**Steps 1 and 2, solved and run:** [{name}: a start]({start}), with the program, its data, a run, '
+              f'the flowchart of Step 2 and a test table to fill in.']
     t += ['---', '*The rates, fees and fines in these ideas are only examples. A project is your own work: plan the '
           'rest of the steps yourself (section 15.1).*']
     (D / 'twelve-ideas.md').write_text('\n\n'.join(t) + '\n', encoding='utf-8', newline='\n')

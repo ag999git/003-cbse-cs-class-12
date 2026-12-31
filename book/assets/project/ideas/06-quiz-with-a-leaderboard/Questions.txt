@@ -1,0 +1,2 @@
+Which file mode adds at the end?|r|w|a|a
+What does pop() take?|the first|the top|every one|the top

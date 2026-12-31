@@ -119,6 +119,25 @@ def check_15(md):
         ok(read(P15 / 'report-template.md') != '', 'the report template')
         ideas = re.findall(r'^## (.+)$', read(P15 / 'twelve-ideas.md'), re.M)
         ok(len(ideas) == 12, ('twelve ideas', len(ideas)))
+        # Chapter 15 v4 (P15-1, P15-5): "Its flowchart is online"; the ideas with flowcharts and two steps solved
+        if 'flowchart' in text.lower():
+            pics = re.findall(r'!\[[^\]]*\]\(\.\./\.\./assets/images/ch15/([^)]+)\)', csv_v)
+            ok(len(pics) == 4 and '## The flowcharts' in csv_v, ('the flowcharts of invoice.py', pics))
+            for p in pics:
+                ok((BOOK / 'assets' / 'images' / 'ch15' / p).exists(), ('a flowchart missing', p))
+        if re.search(r'two steps solved|first two steps solved|steps 1 and 2', text, re.I):
+            starts = sorted((P15 / 'ideas').glob('[01][0-9]-*.md'))
+            ok(len(starts) == 12, ('a start for every idea', len(starts)))
+            links = re.findall(r'\]\((ideas/\d\d-[a-z0-9-]+\.md)\)', read(P15 / 'twelve-ideas.md'))
+            ok(sorted(links) == sorted(f'ideas/{s.name}' for s in starts), ('each idea links to its start', links))
+            for s in starts:
+                page = read(s)
+                for h in ('## The start program', '## A run', '## The flowchart of', '## The test table'):
+                    ok(h in page, (s.name, h))
+                pic = re.search(r'!\[[^\]]*\]\(\.\./\.\./\.\./assets/images/ch15/([^)]+)\)', page)
+                ok(pic and (BOOK / 'assets' / 'images' / 'ch15' / pic[1]).exists(), (s.name, 'its flowchart'))
+                for d in re.findall(r'\]\(\.\./\.\./\.\./(assets/project/ideas/[^)]+)\)', page):
+                    ok((BOOK / d).exists(), (s.name, 'a download missing', d))
 
 
 def check_16(md):

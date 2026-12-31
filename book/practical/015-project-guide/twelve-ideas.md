@@ -1,6 +1,6 @@
 # Twelve ideas for the project
 
-*Chapter 15 · Section 15.3 · Each idea of Table 15.3 of the book, with the data to keep (its file or table, with a few rows), the menu, the first two steps of its plan, and the chapters it uses. Every table was made in MySQL 8.4 and every file checked by Python 3.12. Take an idea only as a start: change it for a real user you have met.*
+*Chapter 15 · Section 15.3 · Each idea of Table 15.3 of the book, with the data to keep (its file or table, with a few rows), the menu, the first two steps of its plan, and the chapters it uses. Every table was made in MySQL 8.4 and every file checked by Python 3.12. Each idea has a page of its own with Steps 1 and 2 solved, run and drawn as a flowchart. Take an idea only as a start: change it for a real user you have met.*
 
 | Idea | Kept in | Chapters |
 |---|---|---|
@@ -39,6 +39,8 @@
 
 **Make it yours.** The fine for each day late, kept as one constant at the top, so that the librarian can change it.
 
+**Steps 1 and 2, solved and run:** [Library returns: a start](ideas/01-library-returns.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 2. Canteen orders
 
 *For the school canteen. Chapters 3, 6.*
@@ -61,6 +63,8 @@ Time,Item,Qty,Price
 **Step 2.** Write `item_totals()`, which adds up the amount of each item in a dictionary, as section 6.7 counts.
 
 **Make it yours.** The item sold most, and the busiest half hour.
+
+**Steps 1 and 2, solved and run:** [Canteen orders: a start](ideas/02-canteen-orders.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
 
 ## 3. Report cards
 
@@ -96,6 +100,8 @@ INSERT INTO MARKS VALUES (1, 'Aarav', 'Science', 82, 91, 95),
 
 **Make it yours.** The rank of each student in the class, by `ORDER BY` the total.
 
+**Steps 1 and 2, solved and run:** [Report cards: a start](ideas/03-report-cards.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 4. Clinic appointments
 
 *For a doctor's clinic. Chapters 11, 13.*
@@ -130,6 +136,8 @@ INSERT INTO APPOINTMENT VALUES
 
 **Make it yours.** A message when a day is full, and the first free slot.
 
+**Steps 1 and 2, solved and run:** [Clinic appointments: a start](ideas/04-clinic-appointments.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 5. Stock and reorder list
 
 *For a small shop. Chapters 3, 6.*
@@ -152,6 +160,8 @@ INSERT INTO APPOINTMENT VALUES
 
 **Make it yours.** A purchase that raises the stock, and the value of the stock.
 
+**Steps 1 and 2, solved and run:** [Stock and reorder list: a start](ideas/05-stock-and-reorder-list.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 6. Quiz with a leaderboard
 
 *For a class quiz. Chapters 4, 5, 6.*
@@ -172,6 +182,8 @@ What does pop() take?|the first|the top|every one|the top
 **Step 2.** Write `play()`: ask each question, count the right answers, and add `[name, score]` to `Scores.csv`.
 
 **Make it yours.** A time limit for each answer, and the questions in a random order (`random.shuffle()`).
+
+**Steps 1 and 2, solved and run:** [Quiz with a leaderboard: a start](ideas/06-quiz-with-a-leaderboard.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
 
 ## 7. Bus pass register
 
@@ -207,6 +219,8 @@ INSERT INTO BUSPASS VALUES
 
 **Make it yours.** The passes of a route, and the amount of each kind.
 
+**Steps 1 and 2, solved and run:** [Bus pass register: a start](ideas/07-bus-pass-register.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 8. Expense tracker
 
 *For a family, or a student. Chapters 3, 6.*
@@ -230,6 +244,8 @@ Date,Category,Amount,Note
 
 **Make it yours.** A monthly limit for each category, and a warning when it is passed.
 
+**Steps 1 and 2, solved and run:** [Expense tracker: a start](ideas/08-expense-tracker.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 9. Gym members
 
 *For a gym. Chapters 3, 6.*
@@ -251,6 +267,8 @@ Date,Category,Amount,Note
 **Step 2.** Write `due(month)`: the members whose "paid till" comes before the month typed. Strings of the form YYYY-MM compare in the order of the months, so `"2026-11" < "2026-12"` is `True`.
 
 **Make it yours.** The fee of each plan, and the amount the gym should collect this month.
+
+**Steps 1 and 2, solved and run:** [Gym members: a start](ideas/09-gym-members.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
 
 ## 10. Room booking
 
@@ -298,6 +316,8 @@ INSERT INTO BOOKING VALUES (1, 102, 'Farah', '2027-01-15');
 
 **Make it yours.** The bill of a stay: the rate times the number of nights.
 
+**Steps 1 and 2, solved and run:** [Room booking: a start](ideas/10-room-booking.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
+
 ## 11. Undo for notes
 
 *For anyone who keeps notes. Chapters 5, 7.*
@@ -318,6 +338,8 @@ Return the library book
 **Step 2.** Before each change, push a copy of the list (`notes[:]`) on the stack; Undo pops it and saves it (Chapter 7).
 
 **Make it yours.** Redo, with a second stack.
+
+**Steps 1 and 2, solved and run:** [Undo for notes: a start](ideas/11-undo-for-notes.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
 
 ## 12. Electricity bills
 
@@ -341,6 +363,8 @@ B-201,5600,5880
 **Step 2.** Write `all_bills()`, which reads the file and prints each house, its units and its bill.
 
 **Make it yours.** The slabs in a list at the top, so that new rates are one change.
+
+**Steps 1 and 2, solved and run:** [Electricity bills: a start](ideas/12-electricity-bills.md), with the program, its data, a run, the flowchart of Step 2 and a test table to fill in.
 
 ---
 
