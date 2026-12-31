@@ -57,6 +57,12 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0606 | Online | More on 6.6 | 6.6 | **Online for 6.6.** | unit-1/006-ch06-binary-and-csv-files/more-6-6-csv-and-writer.md |
 | 0607 | Online | More on 6.7 | 6.7 | **Online for 6.7.** | unit-1/006-ch06-binary-and-csv-files/more-6-7-csv-reader.md |
 | 0608 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/006-ch06-binary-and-csv-files/questions/index.md |
+| 0701 | Online | More on 7.1 | 7.1 | **Online for 7.1.** | unit-1/007-ch07-stack/more-7-1-data-structures-and-the-stack.md |
+| 0702 | Online | More on 7.2 | 7.2 | **Online for 7.2.** | unit-1/007-ch07-stack/more-7-2-the-operations.md |
+| 0703 | Online | More on 7.3 | 7.3 | **Online for 7.3.** | unit-1/007-ch07-stack/more-7-3-a-stack-with-a-list.md |
+| 0704 | Online | More on 7.4 | 7.4 | **Online for 7.4.** | unit-1/007-ch07-stack/more-7-4-the-stack-as-functions.md |
+| 0705 | Online | More on 7.5 | 7.5 | **Online for 7.5.** | unit-1/007-ch07-stack/more-7-5-the-papers-programs.md |
+| 0706 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/007-ch07-stack/questions/index.md |
 | 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
 | 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |

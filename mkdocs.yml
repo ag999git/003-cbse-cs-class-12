@@ -36,6 +36,7 @@ extra_javascript:
   - assets/javascripts/ch04-blocks.js
   - assets/javascripts/ch05-seeit.js
   - assets/javascripts/ch06-seeit.js
+  - assets/javascripts/ch07-seeit.js
 markdown_extensions:
   - admonition
   - attr_list
@@ -104,6 +105,12 @@ plugins:
         'q/0606.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-6-csv-and-writer.md'
         'q/0607.md': 'unit-1/006-ch06-binary-and-csv-files/more-6-7-csv-reader.md'
         'q/0608.md': 'unit-1/006-ch06-binary-and-csv-files/questions/index.md'
+        'q/0701.md': 'unit-1/007-ch07-stack/more-7-1-data-structures-and-the-stack.md'
+        'q/0702.md': 'unit-1/007-ch07-stack/more-7-2-the-operations.md'
+        'q/0703.md': 'unit-1/007-ch07-stack/more-7-3-a-stack-with-a-list.md'
+        'q/0704.md': 'unit-1/007-ch07-stack/more-7-4-the-stack-as-functions.md'
+        'q/0705.md': 'unit-1/007-ch07-stack/more-7-5-the-papers-programs.md'
+        'q/0706.md': 'unit-1/007-ch07-stack/questions/index.md'
         'q/1001.md': 'unit-3/010-ch10-database-concepts/more-10-1-why-databases.md'
         'q/1002.md': 'unit-3/010-ch10-database-concepts/more-10-2-relational-model.md'
         'q/1003.md': 'unit-3/010-ch10-database-concepts/more-10-3-keys.md'

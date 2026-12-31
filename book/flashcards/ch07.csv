@@ -1,0 +1,22 @@
+Data structure,"a way of keeping data together so that a program can use it well: a list, a dictionary, a stack. (7.1)"
+LIFO,the rule of a stack: the item added last is the first to come out. (7.1)
+Linear,"a data structure whose items stand in one line, one after another. (7.1)"
+Overflow,a push on a stack that is full: there is no room. (7.2)
+Peek,give the top item without taking it off. (7.2)
+Pop,take the top item off the stack and give it back. (7.2)
+Push,put an item on the top of the stack. (7.2)
+Stack,a linear data structure in which items are added and removed at one end only. (7.1)
+Top,the end of a stack where items are added and removed; the item there is the top item. (7.1)
+Underflow,a pop or a peek on an empty stack: there is nothing to give. (7.2)
+Push x (with a list),stack.append(x): None; x is the new top (7.3)
+Pop (with a list),"stack.pop(): the top item, which is taken off (IndexError on []) (7.3)"
+Peek (with a list),"stack[-1]: the top item, which stays (IndexError on []) (7.3)"
+Is it empty? (with a list),len(stack) == 0: True or False (7.3)
+Size (with a list),len(stack): the number of items (7.3)
+Display from the top (with a list),"stack[::-1]: a new list, top first; stack is not changed (7.3)"
+Memory line: before a pop or a peek?,"Test, then pop: len(stack) == 0 first, or the empty list stops the program with IndexError."
+"Memory line: where does ""Stack Empty"" go?","After the loop, once: at the level of while, not inside it."
+Memory line: one end or two?,"One end, a stack: append() with pop(). Two ends, a queue: append() with pop(0)."
+Memory line: S = S.append(x)?,"It loses the stack: append() gives None, and S becomes None."
+Memory line: show it without deleting?,Read a copy from the top: for item in stack[::-1]:.
+Memory line: brackets?,"( pushes, ) pops one; a ) with nothing to pop, or a ( left at the end, means they do not match."

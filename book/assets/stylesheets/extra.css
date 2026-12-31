@@ -498,3 +498,42 @@ table.c1tr-tab td, table.c1tr-tab th { padding: .15rem .3rem; }
 .c08svg .part { fill: #B04E0C; stroke: #fff; } .c08svg .came { stroke: #1F5FA8; stroke-width: 5; } .c08svg .went { stroke: #B04E0C; stroke-width: 5; }
 .c08svg .hill { fill: #CFE3C8; stroke: #5B8C4F; stroke-width: 2; } .c08svg .ground { stroke: #5B8C4F; stroke-width: 3; } .c08svg .mast { stroke: #262626; stroke-width: 4; }
 .c08svg .dish { fill: #1F5FA8; stroke: #262626; stroke-width: 2; } .c08svg .dish.off { fill: #fff; } .c08svg .beam { stroke: #B04E0C; stroke-width: 4; stroke-dasharray: 10 5; } .c08svg .ring { fill: none; stroke: #1F5FA8; stroke-width: 1.5; opacity: .55; }
+
+/* Chapter 7 See it pages (31 Dec 2026, online plan O7-4): the stack standing up, index 0 at the bottom and [-1] marked
+   at the top; the height graph; the characters of an expression, the one just read lit; Figure 7.5 shown one path at
+   a time. Fixed fills keep dark text, so both light and dark modes stay readable. */
+.c07-two { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
+.c07-two > div { flex: 1 1 14rem; min-width: 0; }
+.c07-stack { display: inline-block; min-width: 11rem; margin: .4em 0; }
+.c07-cell { position: relative; width: 7rem; margin-left: 1.6rem; border: 1px solid #C55A11; border-bottom: none;
+  background: #FDF2EA; color: #262626; text-align: center; padding: .25em 0; font-size: .8rem; }
+.c07-cell code { background: transparent; color: #262626; }
+.c07-cell.c07-top { background: #F8CBAD; font-weight: bold; }
+.c07-cell.c07-under { outline: 2px solid #C00000; }
+.c07-idx { position: absolute; left: -1.6rem; width: 1.3rem; text-align: right; font-size: .65rem; color: #7F7F7F;
+  font-family: var(--md-code-font-family); }
+.c07-tag { position: absolute; left: 7.4rem; white-space: nowrap; font-size: .7rem; color: #C55A11; font-weight: bold; }
+.c07-base { width: 8.4rem; margin-left: .9rem; border-top: 3px solid #262626; }
+.c07-none { width: 7rem; margin-left: 1.6rem; text-align: center; font-size: .75rem; font-style: italic; color: #7F7F7F;
+  padding: .4em 0; }
+.c07-note { font-size: .8rem; font-style: italic; color: #C55A11; }
+.c07-err { font-size: .8rem; color: #C00000; }
+.c07-err code { color: #C00000; }
+input.c07-own { font-family: var(--md-code-font-family); font-size: .8rem; padding: .15em .4em; border: 1px solid #C55A11;
+  border-radius: 4px; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+svg.c07-graph { display: block; width: 100%; max-width: 32rem; height: auto; background: #fff; border-radius: .3rem; }
+.c07-axis { stroke: #7F7F7F; stroke-width: 1; }
+.c07-line { fill: none; stroke: #C55A11; stroke-width: 2.5; }
+.c07-dot { fill: #C55A11; }
+.c07-gl { font: 11px Consolas, monospace; fill: #7F7F7F; text-anchor: end; }
+.md-typeset table.c07-log { font-size: .72rem; }
+.md-typeset table.c07-log tr:first-child td { font-weight: bold; }
+.c07-chars { font-family: var(--md-code-font-family); font-size: 1rem; margin: .5em 0; display: flex; flex-wrap: wrap; gap: 2px; }
+.c07-ch { display: inline-block; min-width: 1.5em; text-align: center; padding: .2em .1em; border: 1px solid #F8CBAD;
+  color: #7F7F7F; }
+.c07-ch.c07-read { color: inherit; }
+.c07-ch.c07-now { background: #C55A11; color: #fff; font-weight: bold; border-color: #C55A11; }
+.c07-pic { display: none; }
+[data-md-color-scheme="slate"] .c07-note { color: #F4B183; }
+[data-md-color-scheme="slate"] .c07-err, [data-md-color-scheme="slate"] .c07-err code { color: #ff8a80; }
+[data-md-color-scheme="slate"] .c07-base { border-top-color: #e0e0e0; }
