@@ -63,6 +63,16 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 0704 | Online | More on 7.4 | 7.4 | **Online for 7.4.** | unit-1/007-ch07-stack/more-7-4-the-stack-as-functions.md |
 | 0705 | Online | More on 7.5 | 7.5 | **Online for 7.5.** | unit-1/007-ch07-stack/more-7-5-the-papers-programs.md |
 | 0706 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-1/007-ch07-stack/questions/index.md |
+| 0801 | Online | More on 8.1 | 8.1 | **Online for 8.1.** | unit-2/010-ch08-networks-1/more-8-1-server-client-lan-wan.md |
+| 0802 | Online | More on 8.2 | 8.2 | **Online for 8.2.** | unit-2/010-ch08-networks-1/more-8-2-story-of-the-internet.md |
+| 0803 | Online | More on 8.3 | 8.3 | **Online for 8.3.** | unit-2/010-ch08-networks-1/more-8-3-five-components.md |
+| 0804 | Online | More on 8.4 | 8.4 | **Online for 8.4.** | unit-2/010-ch08-networks-1/more-8-4-capacity-and-time.md |
+| 0805 | Online | More on 8.5 | 8.5 | **Online for 8.5.** | unit-2/010-ch08-networks-1/more-8-5-valid-or-not.md |
+| 0806 | Online | More on 8.6 | 8.6 | **Online for 8.6.** | unit-2/010-ch08-networks-1/more-8-6-two-ways-to-send.md |
+| 0807 | Online | More on 8.7 | 8.7 | **Online for 8.7.** | unit-2/010-ch08-networks-1/more-8-7-cables-in-colour.md |
+| 0808 | Online | More on 8.8 | 8.8 | **Online for 8.8.** | unit-2/010-ch08-networks-1/more-8-8-which-medium.md |
+| 0809 | Online | More on 8.9 | 8.9 | **Online for 8.9.** | unit-2/010-ch08-networks-1/more-8-9-which-device.md |
+| 0810 | Practice | Practise and revise | Questions | **Practise and revise online:** | unit-2/010-ch08-networks-1/index.md#practise-and-revise |
 | 1001 | Online | More on 10.1 | 10.1 | **Online for 10.1.** | unit-3/010-ch10-database-concepts/more-10-1-why-databases.md |
 | 1002 | Online | More on 10.2 | 10.2 | **Online for 10.2.** | unit-3/010-ch10-database-concepts/more-10-2-relational-model.md |
 | 1003 | Online | More on 10.3 | 10.3 | **Online for 10.3.** | unit-3/010-ch10-database-concepts/more-10-3-keys.md |
