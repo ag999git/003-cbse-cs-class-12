@@ -250,7 +250,7 @@ B. Differentiate between a syntax error and a logical error, with an example of 
     180 None
     ```
 
-    B. A **syntax error** breaks the rules of Python, so the program does not start: `if price > 500` without its colon. A **logical error** lets the program run but gives a wrong answer: `average = total / count + 1` for `total / (count + 1)`, or `count` that should be `len(marks)`. *(1 mark each, with its example)*
+    B. A **syntax error** breaks the rules of Python, so the program does not start: `if price > 500` without its colon. A **logical error** lets the program run but gives a wrong answer: `average = m1 + m2 / 2` divides only `m2` by 2, so marks 80 and 60 give 110.0, not 70.0; the line should be `average = (m1 + m2) / 2`. *(1 mark each, with its example)*
 
 **23.** The program below should count the phones priced 10000 or more. Rewrite it after removing all the errors, and underline each correction. [2]
 

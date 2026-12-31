@@ -2,8 +2,8 @@
 Papers 2 and 3 are not printed in the book, so each page has the whole paper, with "Show the answer" under each
 question (the marking scheme's answer, folded), the PDF of the paper in the book's look, the slot table of its
 blueprint, and the files and MySQL tables its questions use.
-Read from 01-chapters/model-papers/model-paper-N-v1.md (made by run_code_blocks.py and run_sql_blocks_v2.py, so every
-output there was made by running the code), model-paper-N-blueprint-v1.md, model-paper-N-v1.pdf and tools/mpN-*.sql.
+Read from the newest 01-chapters/model-papers/model-paper-N-vK.md (Paper 3: v2, 31 Dec) (made by run_code_blocks.py and run_sql_blocks_v2.py, so every
+output there was made by running the code), model-paper-N-blueprint-v1.md, the same version's PDF and tools/mpN-*.sql.
 The data files are taken from the paper's own file boxes; the SQL files are run in MySQL 8.4 on the book's server.
 Writes book/model-papers/paper-2.md, paper-3.md and their files in book/assets/model-papers/.
 Run: py -3.12 -X utf8 tools/mp_papers_23.py"""
@@ -24,6 +24,12 @@ from ch11_common import PROJECT, R, ROOT, Server  # noqa: E402
 MP = PROJECT / '01-chapters' / 'model-papers'
 D = ROOT / 'book' / 'model-papers'
 DL = ROOT / 'book' / 'assets' / 'model-papers'
+
+
+def newest(n):
+    """The newest made version of Model paper n: model-paper-n-vK.md."""
+    fs = sorted(MP.glob(f'model-paper-{n}-v*.md'), key=lambda f: int(f.stem.rsplit('-v', 1)[1]))
+    return fs[-1]
 FAILS = []
 CHECKS = [0]
 
@@ -178,7 +184,7 @@ def scheme_answers(scheme):
 
 def page_of(n):
     cfg = PAPERS[n]
-    md = (MP / f'model-paper-{n}-v1.md').read_text(encoding='utf-8')
+    md = newest(n).read_text(encoding='utf-8')
     paper, scheme = md.split('::: newpage', 1)
     ok('## Marking scheme' in scheme and '## Marking scheme' not in paper, 'the paper, then the scheme')
     ans = scheme_answers(scheme)
@@ -307,7 +313,7 @@ def downloads(n, md):
             made.append(out_name)
         R.empty_server()
     pdf = f'model-paper-{n}.pdf'
-    shutil.copyfile(MP / f'model-paper-{n}-v1.pdf', DL / pdf)
+    shutil.copyfile(newest(n).with_suffix('.pdf'), DL / pdf)
     made.append(pdf)
     return made, shown, counts, sqls
 
