@@ -49,7 +49,7 @@ def box(x, y, w, h, fc=PANEL, ec=GREY, lw=0.7, ls='-', z=1, r=0.04):
 
 
 def save(fig, name):
-    fig.savefig(IMG / name, dpi=200)
+    fig.savefig(IMG / name, dpi=600)          # 600 dpi (Anurag, 31 Dec 2026; it was 200)
     plt.close(fig)
     return name
 

@@ -25,7 +25,7 @@ for f in ('calibri.ttf', 'calibrib.ttf', 'consola.ttf', 'consolab.ttf'):
     font_manager.fontManager.addfont('C:/Windows/Fonts/' + f)
 plt.rcParams['font.family'] = 'Calibri'
 MONO = 'Consolas'
-DPI = 220
+DPI = 600                       # Anurag, 31 Dec 2026 (it was 220)
 MARKED = []
 ax = None
 
@@ -49,7 +49,7 @@ def save(fig, name):
     fig.savefig(p, dpi=DPI, facecolor='white')
     plt.close(fig)
     # letters of 8.3 px or more (mark() sizes them for 300 dpi): readable when zoomed on a screen
-    where, pt = mark(p, dpi=300)
+    where, pt = mark(p, dpi=DPI)
     good, how = verify(p)
     ok(good, (name, how))
     # the clean copy goes out of the website (book/ is published): to clean-images/ch02/, which git ignores
