@@ -472,3 +472,29 @@ table.c1tr-tab td, table.c1tr-tab th { padding: .15rem .3rem; }
 .c06-line.c06-cur { background: #F8CBAD; color: #262626; }
 .md-typeset table.c06-vars { margin: .3em 0; }
 [data-md-color-scheme="slate"] .c06-line.c06-read { background: #3a2a20; }
+
+/* Chapter 8, networks (31 Dec 2026): questions answered with a button, and the bars of "How long will it take?" */
+.c08pick { margin: .2rem 0 .3rem; }
+.c08pick button, .c08score button { font-size: .75rem; padding: .3rem .8rem; margin: .2rem .4rem .2rem 0; border-radius: .3rem; cursor: pointer;
+  background: transparent; color: var(--md-default-fg-color); border: 1px solid #B04E0C; }
+.c08pick button.right { background: #2E7D32; border-color: #2E7D32; color: #fff; }
+.c08pick button.wrong { background: #B71C1C; border-color: #B71C1C; color: #fff; }
+.c08say { font-size: .8rem; font-weight: bold; }
+.c08score span { margin-right: .6rem; }
+.c08score { border-top: 2px solid #C55A11; padding-top: .5rem; }
+.c11box label { display: inline-block; margin-right: 1rem; }
+.c08bar { display: grid; grid-template-columns: 6.5rem 1fr 9rem; gap: .6rem; align-items: center; margin: .3rem 0; font-size: .75rem; }
+.c08track div { height: .9rem; background: #F8CBAD; border: 1px solid #B04E0C; box-sizing: border-box; }
+.c08track div.now { background: #B04E0C; }
+@media (max-width: 30em) { .c08bar { grid-template-columns: 5.2rem 1fr 5.5rem; } }
+.c08big { min-height: 3.2em; margin: .3rem 0; }
+.c13two > div.wide { flex: 3 1 18rem; }
+.c08svg { display: block; width: 100%; max-width: 38rem; height: auto; margin: .3rem auto; background: #fff; border-radius: .3rem; }
+.c08svg text { font: 15px Roboto, Calibri, sans-serif; text-anchor: middle; fill: #262626; }
+.c08svg text.in, .c08svg text.name { font-weight: bold; } .c08svg text.small { font-size: 14px; } .c08svg text.num { font-weight: bold; fill: #fff; font-size: 14px; }
+.c08svg text.cross { font-size: 30px; font-weight: bold; fill: #B71C1C; }
+.c08svg .link { stroke: #8A8A8A; stroke-width: 2; } .c08svg .kept { stroke: #F0A070; stroke-width: 11; } .c08svg .bad { stroke: #B71C1C; stroke-width: 2; stroke-dasharray: 5 7; }
+.c08svg .node { fill: #D6E6F5; stroke: #1F5FA8; stroke-width: 2; } .c08svg .phone, .c08svg .pc { fill: #fff; stroke: #262626; stroke-width: 2; } .c08svg .pc.got { fill: #DDEFDD; stroke: #2E7D32; }
+.c08svg .part { fill: #B04E0C; stroke: #fff; } .c08svg .came { stroke: #1F5FA8; stroke-width: 5; } .c08svg .went { stroke: #B04E0C; stroke-width: 5; }
+.c08svg .hill { fill: #CFE3C8; stroke: #5B8C4F; stroke-width: 2; } .c08svg .ground { stroke: #5B8C4F; stroke-width: 3; } .c08svg .mast { stroke: #262626; stroke-width: 4; }
+.c08svg .dish { fill: #1F5FA8; stroke: #262626; stroke-width: 2; } .c08svg .dish.off { fill: #fff; } .c08svg .beam { stroke: #B04E0C; stroke-width: 4; stroke-dasharray: 10 5; } .c08svg .ring { fill: none; stroke: #1F5FA8; stroke-width: 1.5; opacity: .55; }

@@ -1,0 +1,30 @@
+LAN (local area network),"a network inside one place, such as a home, a school or an office (8.1)"
+WAN (wide area network),"a network that joins places far apart, such as cities or countries (8.1)"
+ISP (Internet service provider),the company that connects you to the Internet (8.1)
+ARPANET (Advanced Research Projects Agency Network),"the first large network of computers, begun in the USA in 1969 (8.2)"
+NSFNET (National Science Foundation Network),a faster network that joined universities from 1986 (8.2)
+Protocol,the set of rules that the devices follow to communicate (8.3)
+Bandwidth,"the range of frequencies that a medium can carry, that is, the highest minus the lowest. Its unit is the hertz (Hz) (8.4)"
+Data transfer rate (bit rate),the number of bits sent in one second. Its unit is bits per second (bps) (8.4)
+IP address (Internet Protocol address),the number that identifies a device on a network (8.5)
+MAC address (Media Access Control address),the number that the maker gives to a network card (8.5)
+Circuit switching,one path is reserved for the two sides before they begin (8.6)
+Packet switching,"the message is cut into packets, and each packet is sent by itself (8.6)"
+Interference,unwanted signals from outside that disturb the data (8.7)
+Line of sight,a straight path between two antennas with nothing in the way (8.8)
+"Ethernet card (NIC, network interface card)",the part of a computer that takes the network cable (8.9)
+RJ45 (Registered Jack 45),the plug on the end of the network cable (8.9)
+Wi-Fi card,the part that joins a phone or a computer to a network without a cable (8.9)
+Modem (modulator–demodulator),changes digital signals to analog and back (8.9)
+Repeater,makes a weak signal strong again (8.9)
+Hub,joins the computers of a LAN; sends data to all of them (8.9)
+Switch,joins the computers of a LAN; sends data only to the computer it is meant for (8.9)
+Router,joins different networks and chooses the way for each packet (8.9)
+Gateway,the entry and exit point of a network; it can join networks that use different protocols (8.9)
+Name the five components of data communication,"Sender, receiver, message, medium, protocol (8.3)"
+How long does a file take? The two steps,1. Change the bytes to bits: × 8. 2. Divide by the data transfer rate (8.4)
+When is an IPv4 address valid?,"When it has exactly four numbers, each from 0 to 255 (8.5)"
+"The three wired media, from the cheapest to the most expensive","Twisted pair, coaxial cable, optical fibre (8.7)"
+"The three wireless media, from the lowest frequency to the highest","Radio waves, microwaves, infrared (8.8)"
+Which waves need no line of sight?,Radio waves: they go out in all directions (8.8)
+A copper cable is longer than 100 metres. What does it need?,A repeater (8.9)
