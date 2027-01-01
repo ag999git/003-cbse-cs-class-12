@@ -26,6 +26,8 @@ CHAPTERS = {
                 ('flowcharts.md', 'The flowcharts of the 15 programs of Table 14.2', '14.2'),
             ]),
             ('Keeping the file (14.4)', [
+                ('practical-book.md', 'Your practical file: the whole report file ready to print and fill in by '
+                 'hand, in A4, long paper and Letter, with a size guide and filled-in examples', '14.4'),
                 ('file-template.md', 'The file template: cover, certificate, index and blank entries, as Word and '
                  'PDF', '14.4'),
             ]),

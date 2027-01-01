@@ -552,3 +552,22 @@ svg.c07-graph { display: block; width: 100%; max-width: 32rem; height: auto; bac
 .c09u code { background: transparent; color: #262626; padding: 0; overflow-wrap: anywhere; font-size: .85rem; } .c09u span { font-size: .7rem; } .c09u.protocol { background: #FFF3C4; border-color: #8A6A00; } .c09u.domain { background: #D6E6F5; border-color: #1F5FA8; } .c09u.path { background: #DDEFDD; border-color: #2E7D32; }
 .c09say { min-height: 5em; } .c09net .maybe { stroke: #8A8A8A; stroke-width: 2; stroke-dasharray: 3 5; } .c09plan .wire { stroke: #1F5FA8; stroke-width: 5; } .c09part:hover .maybe, .c09part:focus-visible .maybe { stroke: #B04E0C; stroke-width: 4; }
 .c09plan .metres { font-size: 14px; paint-order: stroke; stroke: #fff; stroke-width: 6px; } .c09plan .metres.on { font-weight: bold; } .c09plan text { pointer-events: none; } .c09judge { min-height: 8em; }
+/* practical book: start (made by tools/ch14_practical_book.py) */
+.pb-cards { display: flex; gap: .8rem; flex-wrap: wrap; margin: .6rem 0 1rem; }
+.md-typeset a.pb-card { flex: 1 1 11rem; box-sizing: border-box; border: 2px solid #ddd; border-radius: .5rem;
+  padding: .6rem .8rem; color: inherit; line-height: 1.5; }
+.md-typeset a.pb-card:hover { border-color: #C55A11; }
+.md-typeset a.pb-card.pb-main { border-color: #C55A11; background: #FDF3EC; }
+.pb-card b { font-size: 1.05em; }
+.pb-tag { display: inline-block; background: #C55A11; color: #fff; border-radius: .6rem; padding: 0 .5rem;
+  font-size: .75em; margin-left: .4rem; vertical-align: .1em; }
+.pb-dim { opacity: .75; font-size: .9em; }
+.pb-parts { display: flex; gap: .8rem; flex-wrap: wrap; margin: .6rem 0 1rem; }
+.pb-part { flex: 1 1 12rem; border: 1px solid #e3e3e3; border-top: 4px solid #C55A11; border-radius: .5rem;
+  padding: .6rem .8rem; line-height: 1.5; }
+.pb-ex { font-style: italic; opacity: .8; font-size: .92em; }
+.pb-svg { background: #fff; border-radius: .4rem; padding: .4rem; overflow-x: auto; }
+[data-md-color-scheme="slate"] .md-typeset a.pb-card { border-color: #555; }
+[data-md-color-scheme="slate"] .md-typeset a.pb-card.pb-main { border-color: #e07b39; background: #3a2418; }
+[data-md-color-scheme="slate"] .pb-part { border-color: #555; border-top-color: #e07b39; }
+/* practical book: end */

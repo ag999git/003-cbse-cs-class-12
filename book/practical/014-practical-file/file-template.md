@@ -18,4 +18,6 @@
 - [The template as a PDF](../../assets/practical/practical-file-template.pdf): print it and fill it in by hand. Print pages 1 to 5 once, pages 6 to 8 for each program, and pages 9 to 11 for each SQL set.
 - [The template as a Word file](../../assets/practical/practical-file-template.docx): fill it in on the computer. For each new entry copy its three pages to the end of the file. Part E has plain lines here: type programs and queries in the font Consolas, with 4 spaces for each indent.
 
+**Writing your file by hand?** [Your practical file](practical-book.md) is the whole report file ready to print: every entry of Table 14.2 with its problem printed, in A4, long paper and Letter, with filled-in examples.
+
 **Before you start.** Ask your teacher which form your school wants: handwritten or printed, with or without a certificate page; CBSE fixes no form. The template changes nothing in what each part holds: section 14.2 of the book shows one entry in full, and Table 14.3 says what each part holds and why the examiner looks for it.

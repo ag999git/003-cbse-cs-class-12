@@ -115,6 +115,7 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 1402 | Online | Practical workbook | 14.2 | **Online for 14.2.** | practical/014-practical-file/index.md |
 | 1403 | Online | File template | 14.4 | **Online for 14.4.** | practical/014-practical-file/file-template.md |
 | 1404 | Practice | Practice slips | 14.5 | **Online for 14.5.** | practical/014-practical-file/practice-slips/index.md |
+| 1405 | Download | Your practical file | 14 | **Your practical file, ready to print.** | practical/014-practical-file/practical-book.md |
 | 1501 | Online | The project online | 15.2 | **Online for 15.2.** | practical/015-project-guide/index.md |
 | 1601 | Practice | The viva bank | Chapter 16 | **Online for Chapter 16.** | practical/016-viva-bank/index.md |
 | 1801 | Online | Get started | Appendix A | **Online for Appendix A.** | get-started/index.md |

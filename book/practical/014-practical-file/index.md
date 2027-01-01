@@ -15,6 +15,7 @@
 
 | Online page | Tag | In the book |
 |---|---|---|
+| [Your practical file: the whole report file ready to print and fill in by hand, in A4, long paper and Letter, with a size guide and filled-in examples](practical-book.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | 14.4 |
 | [The file template: cover, certificate, index and blank entries, as Word and PDF](file-template.md) | <span class="syl-tag syl-tag--syllabus">In syllabus</span> | 14.4 |
 
 ## The lab test (14.5)
