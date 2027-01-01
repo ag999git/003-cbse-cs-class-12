@@ -119,5 +119,7 @@ Rows are added by `tools/qr_build.py` rules, only after a chapter's text and onl
 | 1501 | Online | The project online | 15.2 | **Online for 15.2.** | practical/015-project-guide/index.md |
 | 1601 | Practice | The viva bank | Chapter 16 | **Online for Chapter 16.** | practical/016-viva-bank/index.md |
 | 1801 | Online | Get started | Appendix A | **Online for Appendix A.** | get-started/index.md |
+| 1901 | Online | Flashcards | Last page | **More than a book.** | flashcards/index.md |
+| 1902 | Online | Model papers | Last page | **More than a book.** | model-papers/index.md |
 
 Retired: none.

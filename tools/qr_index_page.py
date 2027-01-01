@@ -4,7 +4,7 @@ under the label printed beneath it, with a link to the page it opens. For reader
 
 Made from qr/register.md (the same table that makes the codes) and from the printed chapters: a code is listed only
 if its {qr:ID} is in the current version of a chapter (50-tools/build-and-check/chapters-v1.txt in the book folder)
-or of a back-matter piece (BACK; 1801 added 1 Jan 2027),
+or of a back-matter piece (BACK; 1801 added 1 Jan 2027; the last page's 1901 and 1902 the same day),
 and every code printed must be in the register, its target page must exist.
 Run from the repository root:  py -3.10 tools/qr_index_page.py
 """
@@ -16,7 +16,8 @@ BOOK = ROOT / 'book'
 PROJECT = ROOT.parent.parent
 SITE = 'ag999git.github.io/003-cbse-cs-class-12'
 # the back-matter pieces that print a QR code: number (after the chapters), heading, file in 01-chapters
-BACK = [(18, 'Appendix A · Get Python and MySQL ready', 'back-matter/get-ready-v1.md')]
+BACK = [(18, 'Appendix A · Get Python and MySQL ready', 'back-matter/get-ready-v1.md'),
+        (19, 'The last page · More than a book', 'back-matter/last-page-v1-orange.html')]   # 1901, 1902 (1 Jan 2027)
 
 
 def sources():

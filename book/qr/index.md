@@ -202,4 +202,11 @@ The address of this page, as printed in the book: **ag999git.github.io/003-cbse-
 |---|---|---|
 | 1801 | **Get started** (online) | [Start here: set up Python](../get-started/index.md) |
 
-113 codes in all.
+## The last page: More than a book
+
+| Code | Label printed under the code | Opens |
+|---|---|---|
+| 1901 | **Flashcards** (online) | [Flashcards](../flashcards/index.md) |
+| 1902 | **Model papers** (online) | [Model papers](../model-papers/index.md) |
+
+115 codes in all.
