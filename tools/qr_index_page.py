@@ -1,91 +1,80 @@
 """The page "QR codes, section by section" (book/qr/index.md, address .../qr/): every QR code printed in the book,
 under the label printed beneath it, with a link to the page it opens. For readers who open the pages without a phone.
+(1 Jan 2027, by Anurag's daughter, with F9 of the front matter; adapted from the Class XI site's qr_index_page.py.)
 
 Made from qr/register.md (the same table that makes the codes) and from the printed chapters: a code is listed only
-if its {qr:ID} is in the final markdown of the book (Chapters 1-20 v51, 21 v3, 22 v2, 23 v3, the appendices).
-Run:  py -3.10 tools/qr_index_page.py
+if its {qr:ID} is in the current version of a chapter (50-tools/build-and-check/chapters-v1.txt in the book folder),
+and every code printed must be in the register, its target page must exist.
+Run from the repository root:  py -3.10 tools/qr_index_page.py
 """
-import pathlib, re
+import re
+from pathlib import Path
 
-ROOT = pathlib.Path(__file__).resolve().parents[1]
-BOOK = ROOT / "book"
-PROJ = ROOT.parents[1] / "01-all-chapters-of-cbse-11"
-SITE = "ag999git.github.io/003-cbse-cs-class-12"
+ROOT = Path(__file__).resolve().parents[1]
+BOOK = ROOT / 'book'
+PROJECT = ROOT.parent.parent
+SITE = 'ag999git.github.io/003-cbse-cs-class-12'
 
-# Class XII: set SOURCES to the chapter files with QR codes when the first chapter has them (26 Dec 2026)
-SOURCES = [] + [
-    PROJ / "back-matter" / "get-python-ready-v1.md",
-    PROJ / "back-matter" / "model-paper-1-v2.md",
-]
+
+def sources():
+    out = []
+    for line in (PROJECT / '50-tools' / 'build-and-check' / 'chapters-v1.txt').read_text(encoding='utf-8').splitlines():
+        if line.strip():
+            folder, name, head, num = line.split('|')
+            f = PROJECT / '01-chapters' / folder / f'{name}.md'
+            assert f.exists(), f
+            out.append((int(num), head, f))
+    return sorted(out)
 
 
 def register():
     rows = []
-    for ln in (ROOT / "qr" / "register.md").read_text(encoding="utf-8").splitlines():
-        m = re.match(r"\| (\d{4}) \|", ln)
-        if m:
-            c = [x.strip() for x in ln.strip().strip("|").split("|")]
+    for ln in (ROOT / 'qr' / 'register.md').read_text(encoding='utf-8').splitlines():
+        c = [x.strip() for x in ln.strip().strip('|').split('|')]
+        if len(c) == 6 and re.fullmatch(r'\d{4}', c[0]):
             rows.append(dict(id=c[0], kind=c[1], name=c[2], section=c[3], target=c[5]))
     return rows
 
 
-LATE = ["Summary", "Questions", "Questions with answers", "Glossary", "End"]
-
-
 def order(r):
-    sec = r["section"].split(" (")[0]
-    if sec == "Start":
-        return (0, (), r["id"])
-    m = re.fullmatch(r"(\d+)\.(\d+)", sec)
-    if m:
-        return (1, (int(m.group(1)), int(m.group(2))), r["id"])
-    return (2, (LATE.index(sec) if sec in LATE else 99,), r["id"])
+    m = re.match(r'(\d+)\.(\d+)', r['section'])
+    return ((int(m[1]), int(m[2])) if m else (99, 0), r['id'])
 
 
-def chapter_title(cid):
-    if cid == "24":
-        return "Appendix C: Model paper 1"
-    for d in list(BOOK.glob("unit-*/0*")) + list(BOOK.glob("practical/0*")):
-        if d.name.startswith(f"0{cid}-"):
-            t = re.search(r"^# (.+)$", (d / "index.md").read_text(encoding="utf-8"), re.M).group(1)
-            return t.replace(": online", "").replace("Chapter 22 Project Guide", "Chapter 22: Project Guide") \
-                    .replace("Chapter 23 Viva Question Bank", "Chapter 23: Viva Question Bank") \
-                    .replace("Practical File", "Chapter 21: Practical File")
-    raise SystemExit(f"no chapter folder for {cid}")
+def page_title(target):
+    t = (BOOK / target.split('#')[0]).read_text(encoding='utf-8')
+    m = re.search(r'^# (.+)$', t, re.M)
+    return m.group(1).strip() if m else target
 
 
 def main():
-    sources = list(dict.fromkeys(SOURCES))
-    printed = set()
-    for f in sources:
-        assert f.exists(), f
-        printed |= set(re.findall(r"\{qr:(\d{4})\}", f.read_text(encoding="utf-8")))
-    rows = [r for r in register() if r["id"] in printed]
-    assert {r["id"] for r in rows} == printed, printed - {r["id"] for r in rows}
-    ex = next(r["id"] for r in rows if r["name"] == "More on 12.4")
-    out = ["# QR codes, section by section", "",
-           "Every QR code in the book opens a page of this site. **Without a phone?** You can open the same pages here, "
-           "on any computer or laptop: find the chapter, then the label printed under the code (for example "
-           "*More on 12.4*), and click it.", "",
-           f"The address of this page, as printed in the book: **{SITE}/qr**. Each code also has a short address "
-           f"of its own: {SITE}/q/ followed by the four digits in the first column (the code labelled *More on 12.4* "
-           f"is {SITE}/q/{ex}).", ""]
-    seen = 0
-    for cid in sorted({r["id"][:2] for r in rows}):
-        out += [f"## {chapter_title(cid)}", "", "| Code | Label printed under the code | Opens |", "|---|---|---|"]
-        for r in sorted([r for r in rows if r["id"][:2] == cid], key=order):
-            tgt = BOOK / r["target"]
-            assert tgt.exists(), r
-            title = re.search(r"^# (.+)$", tgt.read_text(encoding="utf-8"), re.M)
-            title = title.group(1).strip() if title else r["name"]
-            out.append(f"| {r['id']} | **{r['name']}** ({r['kind'].lower()}) | [{title}](../{r['target']}) |")
-            seen += 1
-        out.append("")
-    out += [f"{seen} codes in all.", ""]
-    (BOOK / "qr").mkdir(exist_ok=True)
-    (BOOK / "qr" / "index.md").write_text("\n".join(out), encoding="utf-8")
-    print(len(sources), "printed files;", seen, "codes listed")
+    reg = {r['id']: r for r in register()}
+    out = ['# QR codes, section by section', '',
+           'Every QR code in the book opens a page of this site. **Without a phone?** You can open the same pages here, '
+           'on any computer or laptop: find the chapter, then the label printed under the code (for example '
+           '*More on 5.1*), and click it.', '',
+           f'The address of this page, as printed in the book: **{SITE}/qr**. Each code also has a short address of its '
+           f'own: {SITE}/q/ followed by the four digits in the first column (the code labelled *More on 5.1* is '
+           f'{SITE}/q/0501).', '']
+    total = 0
+    for num, head, f in sources():
+        ids = list(dict.fromkeys(re.findall(r'\{qr:(\d{4})\}', f.read_text(encoding='utf-8'))))
+        if not ids:
+            continue
+        missing = [i for i in ids if i not in reg]
+        assert not missing, (f.name, missing)
+        out += [f'## {head.replace(" · ", ": ")}', '', '| Code | Label printed under the code | Opens |', '|---|---|---|']
+        for r in sorted((reg[i] for i in ids), key=order):
+            assert (BOOK / r['target'].split('#')[0]).exists(), r
+            out.append(f"| {r['id']} | **{r['name']}** ({r['kind'].lower()}) | [{page_title(r['target'])}](../{r['target']}) |")
+            total += 1
+        out.append('')
+    assert reg['0501']['name'] == 'More on 5.1'
+    out += [f'{total} codes in all.', '']
+    (BOOK / 'qr' / 'index.md').write_text('\n'.join(out), encoding='utf-8')
+    print(total, 'codes listed')
+    return total
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

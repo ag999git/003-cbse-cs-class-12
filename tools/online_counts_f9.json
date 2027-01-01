@@ -1,0 +1,260 @@
+{
+ "chapters": [
+  {
+   "ch": 1,
+   "questions": 80,
+   "cards": 26,
+   "interactive": 2,
+   "interactive_pages": [
+    "see-it-operator-lab.md",
+    "see-it-trace-it-yourself.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": false,
+   "from_class_xi": true,
+   "report_file": false,
+   "more_pages": 9
+  },
+  {
+   "ch": 2,
+   "questions": 93,
+   "cards": 16,
+   "interactive": 1,
+   "interactive_pages": [
+    "practice-trace-it-yourself.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": false,
+   "from_class_xi": true,
+   "report_file": false,
+   "more_pages": 6
+  },
+  {
+   "ch": 3,
+   "questions": 98,
+   "cards": 27,
+   "interactive": 2,
+   "interactive_pages": [
+    "see-it-function-lab.md",
+    "see-it-step-through.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 10
+  },
+  {
+   "ch": 4,
+   "questions": 60,
+   "cards": 22,
+   "interactive": 2,
+   "interactive_pages": [
+    "practice-trace-it-yourself.md",
+    "see-it-which-blocks-run.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 6
+  },
+  {
+   "ch": 5,
+   "questions": 70,
+   "cards": 28,
+   "interactive": 3,
+   "interactive_pages": [
+    "practice-trace-it-yourself.md",
+    "see-it-the-file-pointer.md",
+    "see-it-which-mode.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": true,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 8
+  },
+  {
+   "ch": 6,
+   "questions": 80,
+   "cards": 24,
+   "interactive": 3,
+   "interactive_pages": [
+    "practice-trace-it-yourself.md",
+    "see-it-the-binary-file.md",
+    "see-it-the-csv-reader.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": true,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 8
+  },
+  {
+   "ch": 7,
+   "questions": 60,
+   "cards": 22,
+   "interactive": 3,
+   "interactive_pages": [
+    "practice-trace-it-yourself.md",
+    "see-it-matching-parentheses.md",
+    "see-it-the-stack.md"
+   ],
+   "notebook": true,
+   "glossary": true,
+   "exam_bytes": true,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 5
+  },
+  {
+   "ch": 8,
+   "questions": 60,
+   "cards": 30,
+   "interactive": 5,
+   "interactive_pages": [
+    "more-8-4-capacity-and-time.md",
+    "more-8-5-valid-or-not.md",
+    "more-8-6-two-ways-to-send.md",
+    "more-8-8-which-medium.md",
+    "more-8-9-which-device.md"
+   ],
+   "notebook": false,
+   "glossary": false,
+   "exam_bytes": false,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 9
+  },
+  {
+   "ch": 9,
+   "questions": 60,
+   "cards": 32,
+   "interactive": 5,
+   "interactive_pages": [
+    "more-9-1-pan-lan-man-wan.md",
+    "more-9-2-break-a-cable.md",
+    "more-9-3-which-protocol.md",
+    "more-9-4-take-a-url-apart.md",
+    "more-9-5a-draw-your-own-layout.md"
+   ],
+   "notebook": false,
+   "glossary": false,
+   "exam_bytes": false,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 6
+  },
+  {
+   "ch": 10,
+   "questions": 36,
+   "cards": 21,
+   "interactive": 0,
+   "interactive_pages": [],
+   "notebook": false,
+   "glossary": false,
+   "exam_bytes": false,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": false,
+   "more_pages": 4
+  },
+  {
+   "ch": 11,
+   "questions": 70,
+   "cards": 43,
+   "interactive": 3,
+   "interactive_pages": [
+    "more-11-2-data-types-and-constraints.md",
+    "more-11-8-in-between-like.md",
+    "try-a-select-query.md"
+   ],
+   "notebook": false,
+   "glossary": false,
+   "exam_bytes": false,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": true,
+   "more_pages": 11
+  },
+  {
+   "ch": 12,
+   "questions": 60,
+   "cards": 25,
+   "interactive": 2,
+   "interactive_pages": [
+    "more-12-4-cartesian-product.md",
+    "try-groups-and-joins.md"
+   ],
+   "notebook": false,
+   "glossary": false,
+   "exam_bytes": false,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": true,
+   "more_pages": 7
+  },
+  {
+   "ch": 13,
+   "questions": 60,
+   "cards": 25,
+   "interactive": 2,
+   "interactive_pages": [
+    "more-13-3-fetching.md",
+    "more-13-4-commit.md"
+   ],
+   "notebook": false,
+   "glossary": false,
+   "exam_bytes": false,
+   "data_files": false,
+   "from_class_xi": false,
+   "report_file": true,
+   "more_pages": 6
+  }
+ ],
+ "site": {
+  "get_started": [
+   "connect-python-to-mysql",
+   "first-program-in-idle",
+   "google-colab",
+   "install-mysql",
+   "install-mysql-workbench",
+   "install-python",
+   "jupyter",
+   "mysql-first-ten-minutes",
+   "mysql-when-things-go-wrong",
+   "mysql-workbench",
+   "vs-code",
+   "when-things-go-wrong",
+   "where-does-my-code-run",
+   "where-will-i-type-sql"
+  ],
+  "model_papers": [
+   "paper-1",
+   "paper-2",
+   "paper-3"
+  ],
+  "viva_cards": 214,
+  "practical": [
+   "014-practical-file",
+   "015-project-guide",
+   "016-viva-bank"
+  ]
+ }
+}
