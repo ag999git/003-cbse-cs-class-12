@@ -3,7 +3,8 @@ under the label printed beneath it, with a link to the page it opens. For reader
 (1 Jan 2027, by Anurag's daughter, with F9 of the front matter; adapted from the Class XI site's qr_index_page.py.)
 
 Made from qr/register.md (the same table that makes the codes) and from the printed chapters: a code is listed only
-if its {qr:ID} is in the current version of a chapter (50-tools/build-and-check/chapters-v1.txt in the book folder),
+if its {qr:ID} is in the current version of a chapter (50-tools/build-and-check/chapters-v1.txt in the book folder)
+or of a back-matter piece (BACK; 1801 added 1 Jan 2027),
 and every code printed must be in the register, its target page must exist.
 Run from the repository root:  py -3.10 tools/qr_index_page.py
 """
@@ -14,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BOOK = ROOT / 'book'
 PROJECT = ROOT.parent.parent
 SITE = 'ag999git.github.io/003-cbse-cs-class-12'
+# the back-matter pieces that print a QR code: number (after the chapters), heading, file in 01-chapters
+BACK = [(18, 'Appendix A · Get Python and MySQL ready', 'back-matter/get-ready-v1.md')]
 
 
 def sources():
@@ -24,6 +27,10 @@ def sources():
             f = PROJECT / '01-chapters' / folder / f'{name}.md'
             assert f.exists(), f
             out.append((int(num), head, f))
+    for num, head, rel in BACK:                  # the back matter (not in chapters-v1.txt)
+        f = PROJECT / '01-chapters' / rel
+        assert f.exists(), f
+        out.append((num, head, f))
     return sorted(out)
 
 

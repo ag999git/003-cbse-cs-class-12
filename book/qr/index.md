@@ -195,4 +195,10 @@ The address of this page, as printed in the book: **ag999git.github.io/003-cbse-
 |---|---|---|
 | 1601 | **The viva bank** (practice) | [Chapter 16: Viva questions](../practical/016-viva-bank/index.md) |
 
-111 codes in all.
+## Appendix A: Get Python and MySQL ready
+
+| Code | Label printed under the code | Opens |
+|---|---|---|
+| 1801 | **Get started** (online) | [Start here: set up Python](../get-started/index.md) |
+
+112 codes in all.
